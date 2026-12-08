@@ -4,14 +4,14 @@
 # Python dependencies for gcommon automation scripts
 
 # Required for setup_dependabot_all_repos.py
-PyYAML>=6.0.3
+PyYAML>=6.0.4
 PyJWT[crypto]>=2.15.1
 cryptography>=41.0.7
 requests>=2.34.2
 
 # Assembles CHANGELOG.md from changelog.d/ fragments (see changelog.d/README.md)
-scriv>=1.8.0
+scriv>=1.8.2
 
 # Transitive deps pinned to patched versions (Dependabot alerts #5, #3, #4, #29, #30)
 urllib3>=2.8.0
-idna>=3.20
+idna>=3.21
