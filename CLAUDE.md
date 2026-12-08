@@ -37,7 +37,8 @@ Key files:
 This repository uses direct-edit documentation workflow:
 
 - Edit documentation directly in target files
-- Always update version headers when making changes
+- Do not bump version headers in normal PRs; headers are bumped only at release
+  (new files start at 1.0.0)
 - Do not use legacy doc-update scripts (create-doc-update.sh,
   doc_update_manager.py)
 - Follow semantic versioning for version numbers

@@ -35,7 +35,7 @@ Copilot customization.
   `.vscode/copilot/`.
 - **ALWAYS check before doing:** Before creating files, running operations, or executing scripts, always check current state first. Make all scripts and operations idempotent by checking if the desired state already exists before making changes.
 - **USE VS CODE TASKS FIRST:** ALWAYS use VS Code tasks when available instead of manual terminal commands. Tasks provide consistent logging, error handling, and automation. Only fall back to manual commands when no appropriate task exists.
-- **🚨 CRITICAL: Always increment file header versions when modifying any file.** When you change any file with a version header, you MUST update the version number according to semantic versioning rules (patch for fixes/typos, minor for features/additions, major for breaking changes). This is mandatory for all files including documentation, templates, workflows, and configuration files.
+- **🚨 CRITICAL: Do NOT bump file header versions in normal PRs.** New files get a full header starting at `1.0.0`. Existing headers' `version:` and `last-edited:` lines are updated only as part of a release (see "Version Update Requirements"). A version line every PR rewrites is a merge conflict between any two PRs touching the same file. On a header merge conflict, take the base branch's side.
 
 For more details and the full system, see
 [copilot-instructions.md](../copilot-instructions.md).
@@ -268,8 +268,10 @@ containing:
 
 ## Version Update Requirements
 
-**When modifying any file with a version header, ALWAYS update the version
-number:**
+**Header versions are bumped only at release, never in a normal PR.** New
+files start at `1.0.0`. When a release is cut, every file changed since the
+previous release gets one bump (automated where the repo has it, e.g.
+audiobook-organizer's `scripts/bump_release_headers.py`), using:
 
 - **Patch version** (x.y.Z): Bug fixes, typos, minor formatting changes
 - **Minor version** (x.Y.z): New features, significant content additions,
@@ -284,7 +286,8 @@ number:**
 - Change template structure: `1.2.3` → `2.0.0`
 
 **This applies to all files with version headers including documentation,
-templates, and configuration files.**
+templates, and configuration files.** Tools (changelog/TODO collectors,
+generators) must not bump headers outside the release either.
 
 ## VS Code Tasks Implementation Details
 

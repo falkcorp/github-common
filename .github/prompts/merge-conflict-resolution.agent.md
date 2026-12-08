@@ -43,7 +43,7 @@ documentation." tools: ['vscode', 'read', 'search', 'edit', 'execute', 'github/*
 - Never drop error handling, validation, or security checks without replacement.
 - Do not discard test cases; merge and adapt them to the unified behavior.
 - Avoid blind "theirs/ours" resolutions unless identical intent and lower risk.
-- Keep version headers and metadata in docs/configs; merge changelog entries chronologically.
+- On a file-header `version:`/`last-edited:` conflict, take the base branch's side (headers are bumped only at release). Keep other metadata in docs/configs; merge changelog entries chronologically.
 - If unsure, leave a clear TODO with context instead of guessing.
 
 ## Resolution Playbook (by file type)

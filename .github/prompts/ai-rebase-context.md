@@ -48,7 +48,7 @@ Contains reusable GitHub Actions workflows that can be used by other repositorie
 When resolving conflicts in file headers, always:
 
 - Keep the correct file path relative to repository root
-- Increment the version number appropriately (patch/minor/major)
+- Take the base branch's `version:`/`last-edited:` lines; do NOT increment (headers are bumped only at release)
 - Preserve the GUID (never change it)
 - Use the correct comment format for the file type
 

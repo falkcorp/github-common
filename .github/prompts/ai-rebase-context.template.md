@@ -77,7 +77,7 @@ Examples: .markdownlint.json, .eslintrc.yml, ruff.toml, rustfmt.toml
 <!--
 Document common types of conflicts that occur in this repo and how to resolve them.
 Examples:
-- File Headers: Always preserve GUID, increment version, use correct path
+- File Headers: Always preserve GUID, take the base branch's version (bumped only at release), use correct path
 - Workflow Files: Preserve both logic when possible, maintain YAML indentation
 - Documentation: Combine additions rather than choosing one side
 -->
@@ -87,7 +87,7 @@ Examples:
 <!--
 When resolving conflicts in file headers, always:
 - Keep the correct file path relative to repository root
-- Increment the version number appropriately (patch/minor/major)
+- Take the base branch's `version:`/`last-edited:` lines; do NOT increment (headers are bumped only at release)
 - Preserve the GUID (never change it)
 - Use the correct comment format for the file type
 -->
