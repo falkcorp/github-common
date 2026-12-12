@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-02/t02-part3.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t02-docker-part3-c3d4e5f6-g7h8 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 02 Part 3: Local Testing and Multi-Platform Validation
 
@@ -12,7 +10,6 @@
 ```bash
 #!/bin/bash
 # file: scripts/test-single-platform-build.sh
-# version: 1.0.0
 # guid: test-single-platform-build
 
 set -e
@@ -54,7 +51,6 @@ echo "✅ Single platform build complete"
 ```bash
 #!/bin/bash
 # file: scripts/test-multiplatform-build.sh
-# version: 1.0.0
 # guid: test-multiplatform-build
 
 set -e
@@ -96,7 +92,6 @@ echo "✅ Multi-platform build complete"
 ```bash
 #!/bin/bash
 # file: scripts/test-multiplatform-local-registry.sh
-# version: 1.0.0
 # guid: test-multiplatform-local-registry
 
 set -e
@@ -161,7 +156,6 @@ echo "✅ Multi-platform local registry test complete"
 ```bash
 #!/bin/bash
 # file: scripts/test-buildx-features.sh
-# version: 1.0.0
 # guid: test-buildx-features
 
 set -e
@@ -213,7 +207,6 @@ echo "✅ BuildX features test complete"
 ```bash
 #!/bin/bash
 # file: scripts/test-cache-optimization.sh
-# version: 1.0.0
 # guid: test-cache-optimization
 
 set -e
@@ -276,7 +269,6 @@ echo "✅ Cache optimization test complete"
 ```bash
 #!/bin/bash
 # file: scripts/test-trivy-local.sh
-# version: 1.0.0
 # guid: test-trivy-local
 
 set -e
@@ -348,7 +340,6 @@ echo "✅ Trivy scan complete"
 ```bash
 #!/bin/bash
 # file: scripts/test-grype-scanner.sh
-# version: 1.0.0
 # guid: test-grype-scanner
 
 set -e
@@ -418,7 +409,6 @@ echo "✅ Grype scan complete"
 ```bash
 #!/bin/bash
 # file: scripts/test-sbom-syft.sh
-# version: 1.0.0
 # guid: test-sbom-syft
 
 set -e
@@ -477,7 +467,6 @@ echo "✅ SBOM generation complete"
 ```bash
 #!/bin/bash
 # file: scripts/test-docker-scout-sbom.sh
-# version: 1.0.0
 # guid: test-docker-scout-sbom
 
 set -e
@@ -525,7 +514,6 @@ echo "✅ Docker Scout SBOM complete"
 ```bash
 #!/bin/bash
 # file: scripts/test-arm64-emulation.sh
-# version: 1.0.0
 # guid: test-arm64-emulation
 
 set -e

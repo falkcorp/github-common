@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-02/t02-part6.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t02-docker-part6-f6g7h8i9-j0k1 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 02 Part 6: Troubleshooting and Task Completion
 
@@ -74,7 +72,6 @@ Cache miss on every build, even with no code changes
 ```bash
 #!/bin/bash
 # file: scripts/diagnose-cache-issues.sh
-# version: 1.0.0
 # guid: diagnose-cache-issues
 
 set -e
@@ -167,7 +164,6 @@ Error: denied: permission_denied: write_package
 ```bash
 #!/bin/bash
 # file: scripts/check-registry-auth.sh
-# version: 1.0.0
 # guid: check-registry-auth
 
 set -e

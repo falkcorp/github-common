@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: tests/workflow_scripts/test_maintenance_workflow.py
-# version: 1.0.0
 # guid: 7c8d9e0f-a1b2-4c3d-8e9f-0a1b2c3d4e5f
 
 """Tests for maintenance_workflow helper module."""

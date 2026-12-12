@@ -1,6 +1,5 @@
 #!/bin/bash
 # file: scripts/migrate-instruction-files.sh
-# version: 1.0.1
 # guid: mig12345-e89b-12d3-a456-426614174000
 
 set -euo pipefail

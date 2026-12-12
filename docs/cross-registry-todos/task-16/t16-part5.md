@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-16/t16-part5.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t16-deployment-automation-part5-w0x1y2z3-a4b5 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 16 Part 5: Infrastructure as Code with Terraform and Pulumi
 
@@ -11,7 +9,6 @@
 
 ```hcl
 # file: terraform/providers.tf
-# version: 1.0.0
 # guid: terraform-providers
 
 terraform {
@@ -71,7 +68,6 @@ provider "aws" {
 
 ```hcl
 # file: terraform/variables.tf
-# version: 1.0.0
 # guid: terraform-variables
 
 variable "aws_region" {
@@ -178,7 +174,6 @@ variable "tags" {
 
 ```hcl
 # file: terraform/modules/kubernetes-app/main.tf
-# version: 1.0.0
 # guid: terraform-k8s-app-module
 
 resource "kubernetes_namespace" "app" {
@@ -517,7 +512,6 @@ resource "kubernetes_horizontal_pod_autoscaler_v2" "app" {
 
 ```hcl
 # file: terraform/helm.tf
-# version: 1.0.0
 # guid: terraform-helm-release
 
 resource "helm_release" "ubuntu_autoinstall_agent" {
@@ -563,7 +557,6 @@ resource "helm_release" "ubuntu_autoinstall_agent" {
 
 ```typescript
 // file: pulumi/index.ts
-// version: 1.0.0
 // guid: pulumi-program
 
 import * as pulumi from '@pulumi/pulumi';
@@ -850,7 +843,6 @@ export const ingressHostname = ingress.spec.rules[0].host;
 
 ```yaml
 # file: pulumi/Pulumi.yaml
-# version: 1.0.0
 # guid: pulumi-project
 
 name: ubuntu-autoinstall-agent
@@ -864,7 +856,6 @@ config:
 
 ```yaml
 # file: pulumi/Pulumi.production.yaml
-# version: 1.0.0
 # guid: pulumi-stack-production
 
 config:

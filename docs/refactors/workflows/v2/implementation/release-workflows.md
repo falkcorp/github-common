@@ -1,7 +1,5 @@
 <!-- file: docs/refactors/workflows/v2/implementation/release-workflows.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: b2c3d4e5-f6a7-8b9c-0d1e-2f3a4b5c6d7e -->
-<!-- last-edited: 2026-01-19 -->
 
 # Release Workflows Implementation Guide
 
@@ -115,7 +113,6 @@ Create `.github/workflows/reusable-release-go.yml`:
 
 ```yaml
 # file: .github/workflows/reusable-release-go.yml
-# version: 1.0.0
 
 name: Reusable Go Release
 
@@ -258,7 +255,6 @@ Create `.github/workflows/reusable-release-rust.yml`:
 
 ```yaml
 # file: .github/workflows/reusable-release-rust.yml
-# version: 1.0.0
 
 name: Reusable Rust Release
 

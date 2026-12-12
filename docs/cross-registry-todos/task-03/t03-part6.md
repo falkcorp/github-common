@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-03/t03-part6.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t03-rust-part6-f6g7h8i9-j0k1 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 03 Part 6: Troubleshooting and Task Completion
 
@@ -178,7 +176,6 @@ Use a pre-commit hook to verify version consistency:
 ```bash
 #!/bin/bash
 # file: .git/hooks/pre-commit
-# version: 1.0.0
 
 CARGO_VERSION=$(grep -m1 '^version =' Cargo.toml | sed 's/version = "\(.*\)"/\1/')
 GIT_TAG=$(git describe --tags --exact-match 2>/dev/null | sed 's/^v//')

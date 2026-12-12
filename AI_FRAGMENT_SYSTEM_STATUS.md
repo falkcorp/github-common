@@ -1,7 +1,5 @@
 <!-- file: AI_FRAGMENT_SYSTEM_STATUS.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: 7f2c4e91-8a3d-4b6e-9c15-2d0f8e4a6b73 -->
-<!-- last-edited: 2026-07-19 -->
 
 # Fragment-Assembly System — Status & Handoff
 

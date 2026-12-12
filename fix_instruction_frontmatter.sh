@@ -1,6 +1,5 @@
 #!/bin/bash
 # file: fix_instruction_frontmatter.sh
-# version: 1.0.0
 # guid: f1e2d3c4-b5a6-9e8f-7d6c-5b4a3e2f1d0e
 
 # Fix malformed frontmatter in instruction files across all repositories

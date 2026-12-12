@@ -1,5 +1,4 @@
 # file: examples/workflows/pr-labeler-example.yml
-# version: 1.0.0
 # guid: f6a7b8c9-d0e1-42f3-a4b5-c6d7e8f9a0b1
 
 name: Pull Request Labeler

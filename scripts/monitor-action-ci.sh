@@ -1,6 +1,5 @@
 #!/bin/bash
 # file: scripts/monitor-action-ci.sh
-# version: 1.0.0
 # guid: b2c3d4e5-f6a7-8901-bcde-f12345678901
 
 set -euo pipefail

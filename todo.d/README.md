@@ -1,7 +1,5 @@
 <!-- file: todo.d/README.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: 8a115d15-dddc-4542-8b5b-95fe2af64516 -->
-<!-- last-edited: 2026-07-19 -->
 
 # TODO fragments (`todo.d/`)
 
@@ -44,7 +42,7 @@ fragments) — adding a task is optional, not something to enforce on every PR.
   of `TODO.md` — those are low-collision and gain nothing from fragments.
 - **One fragment per logical task** (or per tight cluster of related subtasks).
 - Fragments are **exempt from the file-header rule** — do not add the
-  `file`/`version`/`guid` header. The body is folded into `TODO.md` verbatim, so
+  `file`/`guid` header. The body is folded into `TODO.md` verbatim, so
   a header would leak into the assembled document. They are also excluded from
   markdownlint and prettier via `.markdownlintignore` / `.prettierignore`.
 - A fragment that is **entirely HTML comments** is treated as an intentional
@@ -55,7 +53,7 @@ fragments) — adding a task is optional, not something to enforce on every PR.
 
 - [`scripts/assemble_todo.py`](../scripts/assemble_todo.py) inserts every
   fragment body directly below the `<!-- todo-insert-here -->` marker in
-  `TODO.md`, bumps that file's `version:` header, and `git rm`s the consumed
+  `TODO.md` and `git rm`s the consumed
   fragments so the insertion and removals land in one commit.
 - [`.github/workflows/todo-collect.yml`](../.github/workflows/todo-collect.yml)
   runs it daily and on `workflow_dispatch`, committing with `[skip ci]`.

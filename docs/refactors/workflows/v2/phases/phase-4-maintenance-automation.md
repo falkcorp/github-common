@@ -1,7 +1,5 @@
 <!-- file: docs/refactors/workflows/v2/phases/phase-4-maintenance-automation.md -->
-<!-- version: 1.1.0 -->
 <!-- guid: f1a2b3c4-d5e6-7f8a-9b0c-1d2e3f4a5b6c -->
-<!-- last-edited: 2026-01-19 -->
 
 # Phase 4: Maintenance Automation
 
@@ -63,7 +61,6 @@ Create file: `.github/workflows/scripts/maintenance_workflow.py`
 ```python
 #!/usr/bin/env python3
 # file: .github/workflows/scripts/maintenance_workflow.py
-# version: 1.0.0
 # guid: a1b2c3d4-e5f6-7a8b-9c0d-1e2f3a4b5c6d
 
 """Maintenance workflow helper for automated repository maintenance.
@@ -886,7 +883,6 @@ Create file: `.github/workflows/scripts/tests/test_maintenance_workflow.py`
 ```python
 #!/usr/bin/env python3
 # file: .github/workflows/scripts/tests/test_maintenance_workflow.py
-# version: 1.0.0
 # guid: b2c3d4e5-f6a7-8b9c-0d1e-2f3a4b5c6d7e
 
 """Unit tests for maintenance_workflow module."""
@@ -1180,7 +1176,6 @@ Create file: `.github/workflows/reusable-maintenance.yml`
 
 ```yaml
 # file: .github/workflows/reusable-maintenance.yml
-# version: 1.0.0
 # guid: c3d4e5f6-a7b8-9c0d-1e2f-3a4b5c6d7e8f
 
 name: Reusable Maintenance
@@ -1478,7 +1473,6 @@ Create file: `.github/workflows/maintenance.yml`
 
 ```yaml
 # file: .github/workflows/maintenance.yml
-# version: 1.0.0
 # guid: d4e5f6a7-b8c9-0d1e-2f3a-4b5c6d7e8f9a
 
 name: Repository Maintenance

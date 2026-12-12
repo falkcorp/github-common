@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: scripts/sync-github-labels.py
-# version: 1.2.0
 # guid: b2c3d4e5-f6g7-8901-bcde-f23456789abc
 
 """GitHub Labels Sync Script

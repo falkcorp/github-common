@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-10/t10-part1.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t10-security-scanning-part1-a1b2c3d4-e5f6 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 10 Part 1: Security Scanning Integration Overview
 
@@ -213,7 +211,6 @@ Create `.github/dependabot.yml` for each repository:
 
 ```yaml
 # file: .github/dependabot.yml
-# version: 1.0.0
 # guid: dependabot-config
 
 version: 2
@@ -369,7 +366,6 @@ Enable via repository settings:
 ```bash
 #!/bin/bash
 # file: scripts/enable-secret-scanning.sh
-# version: 1.0.0
 # guid: enable-secret-scanning
 
 # Enable secret scanning for a repository
@@ -412,7 +408,6 @@ Create `.github/workflows/codeql.yml`:
 
 ```yaml
 # file: .github/workflows/codeql.yml
-# version: 1.0.0
 # guid: codeql-workflow
 
 name: 'CodeQL Security Scanning'

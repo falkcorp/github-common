@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: scripts/template_repo/validate_template_repo.py
-# version: 1.0.0
 # guid: 5c1d2e3f-4a5b-6c7d-8e9f-0a1b2c3d4e5f
 
 """Validate that a directory contains no obvious secrets before publishing.

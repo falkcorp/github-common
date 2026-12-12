@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-10/t10-part3.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t10-security-scanning-part3-m3n4o5p6-q7r8 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 10 Part 3: Language-Specific Dependency Scanning
 
@@ -11,7 +9,6 @@
 
 ```yaml
 # file: .github/workflows/rust-security.yml
-# version: 1.0.0
 # guid: rust-security-workflow
 
 name: Rust Security
@@ -188,7 +185,6 @@ jobs:
 
 ```yaml
 # file: .github/workflows/python-security.yml
-# version: 1.0.0
 # guid: python-security-workflow
 
 name: Python Security
@@ -334,7 +330,6 @@ jobs:
 
 ```yaml
 # file: .github/workflows/npm-security.yml
-# version: 1.0.0
 # guid: npm-security-workflow
 
 name: npm Security
@@ -463,7 +458,6 @@ jobs:
 
 ```yaml
 # file: .github/workflows/go-security.yml
-# version: 1.0.0
 # guid: go-security-workflow
 
 name: Go Security
@@ -585,7 +579,6 @@ Create a unified workflow that calls language-specific reusable workflows:
 
 ```yaml
 # file: .github/workflows/security-scan.yml
-# version: 1.0.0
 # guid: security-scan-unified
 
 name: Security Scan

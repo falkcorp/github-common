@@ -1,6 +1,5 @@
 #!/bin/bash
 # file: scripts/validate-and-tag-actions.sh
-# version: 1.0.0
 # guid: 8a3c4567-e89b-12d3-a456-426614174001
 
 set -euo pipefail

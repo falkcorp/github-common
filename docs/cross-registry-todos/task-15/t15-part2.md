@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-15/t15-part2.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t15-performance-monitoring-part2-w9x0y1z2-a3b4 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 15 Part 2: JavaScript Instrumentation and System Metrics
 
@@ -11,7 +9,6 @@
 
 ````typescript
 // file: src/metrics.ts
-// version: 1.0.0
 // guid: typescript-metrics-implementation
 
 import { Registry, Counter, Histogram, Gauge, Summary } from 'prom-client';
@@ -206,7 +203,6 @@ export function trackCustomMetric(
 
 ````typescript
 // file: src/tracing.ts
-// version: 1.0.0
 // guid: typescript-tracing-implementation
 
 import { NodeSDK } from '@opentelemetry/sdk-node';
@@ -345,7 +341,6 @@ export function getCurrentTraceContext(): Record<string, string> {
 
 ```yaml
 # file: configs/node-exporter.yml
-# version: 1.0.0
 # guid: node-exporter-configuration
 
 # Node Exporter systemd service
@@ -387,7 +382,6 @@ WantedBy=multi-user.target
 ```python
 #!/usr/bin/env python3
 # file: scripts/collect-system-metrics.py
-# version: 1.0.0
 # guid: system-metrics-collector
 
 """
@@ -600,7 +594,6 @@ if __name__ == '__main__':
 
 ```yaml
 # file: configs/pyroscope-agent.yml
-# version: 1.0.0
 # guid: pyroscope-agent-configuration
 
 # Pyroscope agent configuration
@@ -640,7 +633,6 @@ tags:
 ```python
 #!/usr/bin/env python3
 # file: src/profiling.py
-# version: 1.0.0
 # guid: python-profiling-integration
 
 """
@@ -736,7 +728,6 @@ if __name__ == "__main__":
 
 ````typescript
 // file: src/profiling.ts
-// version: 1.0.0
 // guid: typescript-profiling-integration
 
 import Pyroscope from '@pyroscope/nodejs';

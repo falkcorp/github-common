@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-13/t13-part5.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t13-testing-automation-part5-p4q5r6s7-t8u9 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 13 Part 5: Test Automation Workflows and CI/CD Integration
 
@@ -11,7 +9,6 @@
 
 ```yaml
 # file: .github/workflows/automated-testing.yml
-# version: 2.0.0
 # guid: automated-testing-workflow
 
 name: Automated Testing Suite
@@ -546,7 +543,6 @@ jobs:
 
 ```yaml
 # file: .github/workflows/test-notifications.yml
-# version: 1.0.0
 # guid: test-notifications-workflow
 
 name: Test Notifications
@@ -622,7 +618,6 @@ jobs:
 ```python
 #!/usr/bin/env python3
 # file: tests/fixtures/generator.py
-# version: 1.0.0
 # guid: test-fixture-generator
 
 """Test fixture generator for creating realistic test data"""

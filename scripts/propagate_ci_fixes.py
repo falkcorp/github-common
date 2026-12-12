@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: scripts/propagat    # Source linter configs are now in root directory\n    source_linters = GHCOMMON_PATH_ci_fixes.py
-# version: 1.0.0
 # guid: 8a7b6c5d-4e3f-2a1b-9c8d-7e6f5a4b3c2d
 
 """Copy fixed CI workflow and Super Linter configs from ghcommon to all repositories.
@@ -75,42 +74,6 @@ def copy_super_linter_configs(target_repo: Path):
     return configs_copied
 
 
-def increment_version_in_ci(target_repo: Path):
-    """Increment the version in the CI workflow file header."""
-    ci_file = target_repo / ".github/workflows/ci.yml"
-
-    if not ci_file.exists():
-        return False
-
-    try:
-        with open(ci_file) as f:
-            content = f.read()
-
-        # Look for version line and increment patch version
-        lines = content.split("\n")
-        for i, line in enumerate(lines):
-            if line.startswith("# version:"):
-                # Extract version and increment patch
-                version_str = line.split(": ")[1]
-                major, minor, patch = map(int, version_str.split("."))
-                new_version = f"{major}.{minor}.{patch + 1}"
-                lines[i] = f"# version: {new_version}"
-
-                # Write back to file
-                with open(ci_file, "w") as f:
-                    f.write("\n".join(lines))
-
-                print(f"✅ Incremented CI workflow version to {new_version} in {target_repo.name}")
-                return True
-
-        print(f"⚠️ No version header found in CI workflow for {target_repo.name}")
-        return False
-
-    except Exception as e:
-        print(f"❌ Error updating version in {target_repo.name}: {e}")
-        return False
-
-
 def main():
     """Main function to propagate CI fixes to all repositories."""
     print("🚀 Propagating CI fixes from ghcommon to all repositories...")
@@ -139,9 +102,6 @@ def main():
 
         # Copy Super Linter configs
         configs_copied = copy_super_linter_configs(repo_path)
-
-        # Increment version
-        increment_version_in_ci(repo_path)
 
         if ci_copied and configs_copied >= 2:
             success_count += 1

@@ -1,5 +1,4 @@
 # file: .github/workflows/reusable-issue-automation.yml
-# version: 1.0.3
 # guid: reusable-issue-automation-2025-09-24-core-workflow
 
 name: Reusable Issue Automation Workflow

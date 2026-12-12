@@ -1,6 +1,5 @@
 #!/bin/bash
 # file: .github/workflows/scripts/detect-languages.sh
-# version: 1.2.1
 # guid: 8a9b0c1d-2e3f-4a5b-6c7d-8e9f0a1b2c3d
 
 set -euo pipefail

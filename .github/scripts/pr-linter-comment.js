@@ -1,6 +1,5 @@
 #!/usr/bin/env node
 // file: .github/scripts/pr-linter-comment.js
-// version: 1.0.0
 // guid: abcd1234-efgh-5678-ijkl-abcd12345678
 
 /**

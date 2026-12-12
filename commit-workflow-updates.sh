@@ -1,6 +1,5 @@
 #!/bin/bash
 # file: commit-workflow-updates.sh
-# version: 2.0.2
 # guid: 123e4567-e89b-12d3-a456-426614174001
 
 set -e
@@ -37,7 +36,6 @@ create_github_structure() {
     echo "   📝 Creating copilot-instructions.md..."
     cat >.github/copilot-instructions.md <<'EOF'
 <!-- file: .github/copilot-instructions.md -->
-<!-- version: 2.0.0 -->
 <!-- guid: 4d5e6f7a-8b9c-0d1e-2f3a-4b5c6d7e8f9a -->
 
 # Copilot/AI Agent Coding Instructions System
@@ -51,7 +49,7 @@ customization best practices.
 This repository no longer uses doc-update scripts. Follow these rules instead:
 
 - Edit documentation directly in the files within this repository.
-- Keep the required file header (file path, version, guid) and bump the version on any change.
+- Keep the required file header (file path and guid only; no version or last-edited lines).
 - Do not use create-doc-update.sh or related scripts; they are retired.
 - Follow \`.github/instructions/general-coding.instructions.md\` and language-specific instruction files for rules.
 - Prefer VS Code tasks for git operations (Git Add All, Git Commit, Git Push).
@@ -107,7 +105,6 @@ EOF
     echo "   📝 Creating general-coding.instructions.md..."
     cat >.github/instructions/general-coding.instructions.md <<'EOF'
 <!-- file: .github/instructions/general-coding.instructions.md -->
-<!-- version: 1.2.0 -->
 <!-- guid: 1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d -->
 <!-- DO NOT EDIT: This file is managed centrally in ghcommon repository -->
 <!-- To update: Create an issue/PR in jdfalk/ghcommon -->
@@ -151,7 +148,6 @@ containing:
 
 - The exact relative file path from the repository root (e.g.,
   `# file: path/to/file.py`)
-- The file's semantic version (e.g., `# version: 1.1.0`)
 - The file's GUID (e.g., `# guid: 123e4567-e89b-12d3-a456-426614174000`)
 
 **Header format varies by language/file type:**
@@ -159,84 +155,60 @@ containing:
 - **Markdown:**
   ```markdown
   <!-- file: path/to/file.md -->
-  <!-- version: 1.1.0 -->
   <!-- guid: 123e4567-e89b-12d3-a456-426614174000 -->
   ```
 - **Python:**
   ```python
   #!/usr/bin/env python3
   # file: path/to/file.py
-  # version: 1.1.0
   # guid: 123e4567-e89b-12d3-a456-426614174000
   ```
 - **Go:**
   ```go
   // file: path/to/file.go
-  // version: 1.1.0
   // guid: 123e4567-e89b-12d3-a456-426614174000
   ```
 - **JavaScript/TypeScript:**
   ```js
   // file: path/to/file.js
-  // version: 1.1.0
   // guid: 123e4567-e89b-12d3-a456-426614174000
   ```
 - **Shell (bash/sh):**
   ```bash
   #!/bin/bash
   # file: path/to/script.sh
-  # version: 1.1.0
   # guid: 123e4567-e89b-12d3-a456-426614174000
   ```
   (Header must come after the shebang line)
 - **CSS:**
   ```css
   /* file: path/to/file.css */
-  /* version: 1.1.0 */
   /* guid: 123e4567-e89b-12d3-a456-426614174000 */
   ```
 - **R:**
   ```r
   # file: path/to/file.R
-  # version: 1.1.0
   # guid: 123e4567-e89b-12d3-a456-426614174000
   ```
 - **JSON:**
   ```jsonc
   // file: path/to/file.json
-  // version: 1.1.0
   // guid: 123e4567-e89b-12d3-a456-426614174000
   ```
 - **TOML:**
   ```toml
   [section]
   # file: path/to/file.toml
-  # version: 1.1.0
   # guid: 123e4567-e89b-12d3-a456-426614174000
   ```
   (Header must be inside a section as TOML doesn't support top-level comments)
 
 **All files must include this header in the correct format for their type.**
 
-## Version Update Requirements
+## No Version Lines
 
-**When modifying any file with a version header, ALWAYS update the version
-number:**
-
-- **Patch version** (x.y.Z): Bug fixes, typos, minor formatting changes
-- **Minor version** (x.Y.z): New features, significant content additions,
-  template changes
-- **Major version** (X.y.z): Breaking changes, structural overhauls, format
-  changes
-
-**Examples:**
-
-- Fix typo: `1.2.3` → `1.2.4`
-- Add new section: `1.2.3` → `1.3.0`
-- Change template structure: `1.2.3` → `2.0.0`
-
-**This applies to all files with version headers including documentation,
-templates, and configuration files.**
+File headers carry no `version:` or `last-edited:` line. Git history is the
+version record.
 
 ## Documentation Update System
 
@@ -297,7 +269,6 @@ EOF
     echo "   📝 Creating AGENTS.md..."
     cat >.github/AGENTS.md <<'EOF'
 <!-- file: .github/AGENTS.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: 3c4d5e6f-7a8b-9c0d-1e2f-3a4b5c6d7e8f -->
 
 # AGENTS.md
@@ -337,7 +308,6 @@ EOF
     echo "   📝 Creating labeler.yml..."
     cat >.github/labeler.yml <<'EOF'
 # file: .github/labeler.yml
-# version: 1.0.0
 # guid: 5a6b7c8d-9e0f-1234-5678-90abcdef1234
 
 # Documentation
@@ -517,7 +487,6 @@ EOF
     echo "   📝 Creating pull request template..."
     cat >.github/PULL_REQUEST_TEMPLATE.md <<'EOF'
 <!-- file: .github/PULL_REQUEST_TEMPLATE.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: 6b7c8d9e-0f12-3456-789a-bcdef0123456 -->
 
 ## Summary

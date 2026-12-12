@@ -1,5 +1,4 @@
 # file: .github/linters/.python-black
-# version: 1.0.0
 # guid: d1e2f3a4-b5c6-789d-ef01-23456789abcd
 
 [tool.black]

@@ -1,7 +1,5 @@
 <!-- file: WORKFLOW_SCRIPT_USAGE_MAP.md -->
-<!-- version: 1.0.1 -->
 <!-- guid: 2b3c4d5e-6f7a-8b9c-0d1e-2f3a4b5c6d7e -->
-<!-- last-edited: 2026-10-16 -->
 
 # Workflow Script Usage Mapping
 

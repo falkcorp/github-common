@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: scripts/repo-sync.py
-# version: 1.1.0
 # guid: 9a8b7c6d-5e4f-3d2c-1b0a-9c8b7a6d5e4f
 
 """Repository Synchronization Tool

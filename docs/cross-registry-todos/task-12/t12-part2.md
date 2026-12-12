@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-12/t12-part2.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t12-dependency-management-part2-g9h0i1j2-k3l4 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 12 Part 2: Python and JavaScript Dependency Management
 
@@ -11,7 +9,6 @@
 
 ```toml
 # file: pyproject.toml
-# version: 1.0.0
 # guid: python-project-config
 
 [build-system]
@@ -137,7 +134,6 @@ exclude_lines = [
 
 ```text
 # file: requirements.txt
-# version: 1.0.0
 # guid: python-requirements
 
 # Core dependencies with exact versions for reproducibility
@@ -160,7 +156,6 @@ shellingham==1.5.4
 
 ```text
 # file: requirements-dev.txt
-# version: 1.0.0
 # guid: python-dev-requirements
 
 -r requirements.txt
@@ -188,7 +183,6 @@ bandit[toml]==1.7.5
 
 ```yaml
 # file: .github/workflows/python-security-audit.yml
-# version: 1.0.0
 # guid: python-security-audit-workflow
 
 name: Python Security Audit
@@ -486,7 +480,6 @@ jobs:
 
 ```yaml
 # file: .github/workflows/npm-security-audit.yml
-# version: 1.0.0
 # guid: npm-security-audit-workflow
 
 name: NPM Security Audit

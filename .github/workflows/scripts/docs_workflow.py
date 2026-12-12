@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: .github/workflows/scripts/docs_workflow.py
-# version: 1.0.1
 # guid: e4f5a6b7-c8d9-0e1f-2a3b-4c5d6e7f8a9b
 
 """Documentation generation workflow helper.

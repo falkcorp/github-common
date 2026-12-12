@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 # file: .github/workflows/scripts/release_workflow.py
-# version: 2.3.0
 # guid: dc14e86d-ff9a-4317-88de-23e0e48651d2
-# last-edited: 2026-10-16
 """Helper utilities for reusable release workflows."""
 
 from __future__ import annotations

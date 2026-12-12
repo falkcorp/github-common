@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-18/t18-part3.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t18-final-integration-part3-c9d0e1f2-g3h4 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 18 Part 3: Comprehensive Troubleshooting Guide
 
@@ -391,7 +389,6 @@ kubectl rollout restart deployment/api-service -n production
 
 ```bash
 # file: docs/troubleshooting/k8s-commands.sh
-# version: 1.0.0
 # guid: k8s-diagnostic-commands
 
 #!/bin/bash
@@ -439,7 +436,6 @@ k-check-config() {
 
 ```promql
 # file: docs/troubleshooting/prometheus-queries.md
-# version: 1.0.0
 # guid: prometheus-troubleshooting-queries
 
 # Error rate by service
@@ -477,7 +473,6 @@ rabbitmq_queue_messages_ready{queue="tasks"}
 
 ```logql
 # file: docs/troubleshooting/loki-queries.md
-# version: 1.0.0
 # guid: loki-troubleshooting-queries
 
 # All error logs

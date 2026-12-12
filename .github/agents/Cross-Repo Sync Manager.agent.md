@@ -80,14 +80,14 @@ limits:
 
 style-alignment:
 
-- Repository Setup Instructions: File headers, version increments, symlink structure.
+- Repository Setup Instructions: File headers (file and guid only), symlink structure.
 - Sync strategy: Push to main for trusted repos, create PRs for review-required repos.
 - Exclusions: Skip .gitignore, LICENSE, README.md, repository-specific configs.
-- File headers: Maintain version numbers, GUIDs, and file paths during sync.
+- File headers: Maintain GUIDs and file paths during sync; never add version lines.
 - VS Code integration: Ensure .vscode/copilot/ symlinks point to .github/instructions/.
 - Workflow sync: Validate reusable workflow compatibility with calling workflows.
 - Reporting: Generate markdown reports with sync timestamp, file counts, repository links.
 
 handoffs:
 
-- label: Execute Sync agent: agent prompt: 'Execute sync to target repositories with version bumps.'
+- label: Execute Sync agent: agent prompt: 'Execute sync to target repositories.'

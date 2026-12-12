@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: analyze-dependencies.py
-# version: 1.1.0
 # guid: 9b7e2c3d-4f5a-6b7c-8d9e-0f1a2b3c4d5e
 """Comprehensive dependency analyzer for the ghcommon repository.
 

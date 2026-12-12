@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: scripts/update-repository-automation.py
-# version: 1.2.0
 # guid: 7f8a9b0c-1d2e-3f4a-5b6c-7d8e9f0a1b2c
 
 """Repository Automation Update Script

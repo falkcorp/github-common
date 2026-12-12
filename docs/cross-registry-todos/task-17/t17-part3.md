@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-17/t17-part3.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t17-observability-logging-part3-s3t4u5v6-w7x8 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 17 Part 3: Log Correlation with Traces and Context Propagation
 
@@ -11,7 +9,6 @@
 
 ```rust
 // file: src/tracing/correlation.rs
-// version: 1.0.0
 // guid: rust-trace-correlation
 
 use opentelemetry::{
@@ -167,7 +164,6 @@ pub async fn trace_context_middleware<B>(
 
 ```python
 # file: tracing/correlation.py
-# version: 1.0.0
 # guid: python-trace-correlation
 
 from opentelemetry import trace
@@ -298,7 +294,6 @@ class TraceContextMiddleware(BaseHTTPMiddleware):
 
 ```typescript
 // file: src/tracing/correlation.ts
-// version: 1.0.0
 // guid: typescript-trace-correlation
 
 import { NodeTracerProvider } from '@opentelemetry/sdk-trace-node';
@@ -458,7 +453,6 @@ Purpose:
 
 ```rust
 // file: src/tracing/propagation.rs
-// version: 1.0.0
 // guid: rust-trace-propagation
 
 use reqwest::{Client, Request};
@@ -522,7 +516,6 @@ impl TracedClient {
 
 ```yaml
 # file: config/grafana/datasources.yml
-# version: 1.0.0
 # guid: grafana-datasource-correlation
 
 apiVersion: 1
@@ -579,7 +572,6 @@ datasources:
 
 ```rust
 // file: src/metrics/exemplars.rs
-// version: 1.0.0
 // guid: rust-metrics-exemplars
 
 use prometheus::{Histogram, HistogramOpts};

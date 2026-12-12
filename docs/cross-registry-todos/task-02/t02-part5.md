@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-02/t02-part5.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t02-docker-part5-e5f6g7h8-i9j0 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 02 Part 5: Optimization and Advanced Configuration
 
@@ -11,7 +9,6 @@
 
 ```dockerfile
 # file: Dockerfile.optimized
-# version: 1.0.0
 # guid: dockerfile-optimized
 
 # Build stage
@@ -71,7 +68,6 @@ ENTRYPOINT ["/app/app"]
 
 ```dockerfile
 # file: Dockerfile.cached
-# version: 1.0.0
 # guid: dockerfile-cached
 
 FROM node:18-alpine
@@ -105,7 +101,6 @@ CMD ["npm", "start"]
 
 ```dockerfile
 # file: Dockerfile.minimal
-# version: 1.0.0
 # guid: dockerfile-minimal
 
 # Using distroless base image (minimal attack surface)
@@ -127,7 +122,6 @@ ENTRYPOINT ["/app/binary"]
 
 ````yaml
 # file: .github/workflows/release-docker-enhanced.yml
-# version: 1.0.0
 # guid: release-docker-enhanced
 
 name: Release Docker (Enhanced)
@@ -414,7 +408,6 @@ jobs:
 ```bash
 #!/bin/bash
 # file: scripts/setup-cosign.sh
-# version: 1.0.0
 # guid: setup-cosign
 
 set -e
@@ -450,7 +443,6 @@ echo "✅ Cosign setup complete"
 ```bash
 #!/bin/bash
 # file: scripts/sign-image.sh
-# version: 1.0.0
 # guid: sign-image
 
 set -e
@@ -481,7 +473,6 @@ echo "✅ Image signed"
 ```bash
 #!/bin/bash
 # file: scripts/verify-signature.sh
-# version: 1.0.0
 # guid: verify-signature
 
 set -e
@@ -524,7 +515,6 @@ echo "✅ Signature verified"
 ```bash
 #!/bin/bash
 # file: scripts/verify-provenance.sh
-# version: 1.0.0
 # guid: verify-provenance
 
 set -e
@@ -570,7 +560,6 @@ echo "✅ Provenance verified"
 ```bash
 #!/bin/bash
 # file: scripts/setup-image-monitoring.sh
-# version: 1.0.0
 # guid: setup-image-monitoring
 
 set -e
@@ -581,7 +570,6 @@ echo "=== Setting Up Image Monitoring ==="
 cat > .github/monitoring/check-image-health.sh << 'EOF'
 #!/bin/bash
 # file: .github/monitoring/check-image-health.sh
-# version: 1.0.0
 # guid: check-image-health
 
 set -e
@@ -633,7 +621,6 @@ echo "✅ Monitoring setup complete"
 
 ```yaml
 # file: .github/workflows/image-health-check.yml
-# version: 1.0.0
 # guid: image-health-check
 
 name: Image Health Check

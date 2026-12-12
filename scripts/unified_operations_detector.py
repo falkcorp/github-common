@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: scripts/unified_operations_detector.py
-# version: 1.0.0
 # guid: 8b9c0d1e-2f3a-4b5c-6d7e-8f9a0b1c2d3e
 
 """Unified Operations Detector

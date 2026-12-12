@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 # file: .github/scripts/sync-release-handle-manual-release.py
-# version: 1.0.1
 # guid: b8c9d0e1-f2a3-4b5c-6d7e-8f9a0b1c2d3e
-# last-edited: 2026-10-05
 
 """Handle manual release version calculation.
 

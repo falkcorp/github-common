@@ -1,5 +1,4 @@
 // file: testdata/go/calculator_test.go
-// version: 2.0.0
 // guid: 3d4f5a6b-7c8d-9e0f-1a2b-3c4d5e6f7a8b
 
 package main

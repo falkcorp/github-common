@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-17/t17-part1.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t17-observability-logging-part1-i2j3k4l5-m6n7 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 17 Part 1: Structured Logging Standards Across All Languages
 
@@ -77,7 +75,6 @@
 
 ```rust
 // file: src/logging.rs
-// version: 1.0.0
 // guid: rust-logging-config
 
 use tracing::{info, warn, error, debug, Level};
@@ -201,7 +198,6 @@ pub async fn log_http_request<T>(
 
 ```rust
 // file: src/middleware/logging.rs
-// version: 1.0.0
 // guid: rust-actix-logging-middleware
 
 use actix_web::{
@@ -335,7 +331,6 @@ where
 
 ```python
 # file: logging_config.py
-# version: 1.0.0
 # guid: python-logging-config
 
 import logging
@@ -483,7 +478,6 @@ class log_context:
 
 ```python
 # file: middleware/logging.py
-# version: 1.0.0
 # guid: python-fastapi-logging-middleware
 
 import time

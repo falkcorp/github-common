@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-01/t01-part6.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t01-yaml-fix-part6-f6g7h8i9-j0k1 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 01 Part 6: Troubleshooting and Lessons Learned
 
@@ -27,7 +25,6 @@ restore-keys: |
 ```bash
 #!/bin/bash
 # file: scripts/fix-reappearing-hyphens.sh
-# version: 1.0.0
 # guid: fix-reappearing-hyphens
 
 set -e
@@ -70,7 +67,6 @@ Cache not found for input keys: Linux-cargo-1.70-abc123
 ```bash
 #!/bin/bash
 # file: scripts/diagnose-cache-mismatch.sh
-# version: 1.0.0
 # guid: diagnose-cache-mismatch
 
 set -e
@@ -157,7 +153,6 @@ restore-keys: |
 ```bash
 #!/bin/bash
 # file: scripts/fix-yamllint-errors.sh
-# version: 1.0.0
 # guid: fix-yamllint-errors
 
 set -e
@@ -198,7 +193,6 @@ echo "✅ Automated fixes complete"
 ```bash
 #!/bin/bash
 # file: scripts/diagnose-workflow-trigger.sh
-# version: 1.0.0
 # guid: diagnose-workflow-trigger
 
 set -e
@@ -262,7 +256,6 @@ Warning: Cache size of 12 GB exceeds the 10 GB limit. Cache will not be saved.
 ```bash
 #!/bin/bash
 # file: scripts/check-cache-size.sh
-# version: 1.0.0
 # guid: check-cache-size
 
 set -e
@@ -344,7 +337,6 @@ path: |
 
 ```yaml
 # file: .yamllint
-# version: 1.0.0
 # guid: yamllint-config
 
 extends: default
@@ -461,7 +453,6 @@ git push origin main
 ```bash
 #!/bin/bash
 # file: scripts/emergency-rollback.sh
-# version: 1.0.0
 # guid: emergency-rollback
 
 set -e
@@ -526,7 +517,6 @@ echo "✅ Rollback PR created"
 ```bash
 #!/bin/bash
 # file: scripts/verify-rollback.sh
-# version: 1.0.0
 # guid: verify-rollback
 
 set -e

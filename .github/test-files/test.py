@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: .github/test-files/test.py
-# version: 1.0.0
 # guid: b7c8d9e0-f1a2-3b4c-5d6e-7f8a9b0c1d2e
 
 """Test Python File.

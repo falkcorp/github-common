@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: scripts/cleanup-summary.py
-# version: 1.0.0
 # guid: 1a2b3c4d-5e6f-7890-abcd-ef1234567890
 
 """GitHub Project Management Scripts Cleanup Summary

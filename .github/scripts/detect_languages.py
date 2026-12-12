@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 # file: .github/scripts/detect_languages.py
-# version: 1.2.1
 # guid: 4f6c9d88-2d4b-4a1e-9c61-3e0b2b9a7f11
-# last-edited: 2026-10-05
 """Detect project languages and emit key=value lines for GitHub Actions outputs.
 
 Enhanced to respect `.github/workflow-config.yaml` for language versions,

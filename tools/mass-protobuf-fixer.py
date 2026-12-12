@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: tools/mass-protobuf-fixer.py
-# version: 1.0.1
 # guid: 9f8e7d6c-5b4a-3f9e-8d7c-6b5a4f3e2d1c
 
 """Mass protobuf import cycle and unused import fixer.

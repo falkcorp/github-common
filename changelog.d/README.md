@@ -1,7 +1,5 @@
 <!-- file: changelog.d/README.md -->
-<!-- version: 1.1.0 -->
 <!-- guid: 8d3a1f26-4c7b-4e59-b0a2-6f1d9c8e5a34 -->
-<!-- last-edited: 2026-07-16 -->
 
 # Changelog fragments (`changelog.d/`)
 
@@ -56,7 +54,7 @@ the new stable version.
 - One fragment per logical change. Use several category sections in one fragment
   only when a single change genuinely spans them.
 - Fragments are **exempt from the file-header rule** — do not add the
-  `file`/`version`/`guid` header (it would leak into `CHANGELOG.md`).
+  `file`/`guid` header (it would leak into `CHANGELOG.md`).
 
 ## How assembly works
 

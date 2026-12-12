@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 # file: .github/scripts/sync-release-run-semantic-release.py
-# version: 1.0.1
 # guid: b3c4d5e6-f7a8-b9c0-d1e2-f3a4b5c6d7e8
-# last-edited: 2026-10-05
 
 """Run semantic-release with proper environment and configuration."""
 

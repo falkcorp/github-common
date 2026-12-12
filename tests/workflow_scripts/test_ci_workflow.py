@@ -1,7 +1,5 @@
 # file: tests/workflow_scripts/test_ci_workflow.py
-# version: 1.0.1
 # guid: be8f15eb-d640-417d-8c19-bb923f338f54
-# last-edited: 2026-10-20
 
 import argparse
 import json

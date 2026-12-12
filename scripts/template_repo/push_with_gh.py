@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: scripts/template_repo/push_with_gh.py
-# version: 1.1.0
 # guid: a1b2c3d4-e5f6-7890-abcd-ef0123456789
 
 """Optionally initialize a local git repository and publish it to GitHub using the

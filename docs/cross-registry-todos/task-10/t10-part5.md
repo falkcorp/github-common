@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-10/t10-part5.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t10-security-scanning-part5-y5z6a7b8-c9d0 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 10 Part 5: Infrastructure-as-Code Security Scanning
 
@@ -9,7 +7,6 @@
 
 ```yaml
 # file: .github/workflows/checkov.yml
-# version: 1.0.0
 # guid: checkov-workflow
 
 name: Checkov IaC Security
@@ -138,7 +135,6 @@ Create `.checkov/policies/custom_policy.py`:
 ```python
 #!/usr/bin/env python3
 # file: .checkov/policies/custom_policy.py
-# version: 1.0.0
 # guid: checkov-custom-policy
 
 from checkov.common.models.enums import CheckResult, CheckCategories
@@ -171,7 +167,6 @@ check = RequireTagsCheck()
 
 ```yaml
 # file: .github/workflows/tfsec.yml
-# version: 1.0.0
 # guid: tfsec-workflow
 
 name: tfsec Terraform Security
@@ -244,7 +239,6 @@ Create `.tfsec/config.yml`:
 
 ```yaml
 # file: .tfsec/config.yml
-# version: 1.0.0
 # guid: tfsec-config
 
 minimum_severity: MEDIUM
@@ -274,7 +268,6 @@ custom_checks:
 
 ```yaml
 # file: .github/workflows/terrascan.yml
-# version: 1.0.0
 # guid: terrascan-workflow
 
 name: Terrascan IaC Security
@@ -341,7 +334,6 @@ jobs:
 
 ```yaml
 # file: .github/workflows/kube-score.yml
-# version: 1.0.0
 # guid: kube-score-workflow
 
 name: kube-score Kubernetes Security
@@ -421,7 +413,6 @@ jobs:
 
 ```yaml
 # file: .github/workflows/hadolint.yml
-# version: 1.0.0
 # guid: hadolint-workflow
 
 name: Hadolint Dockerfile Security
@@ -486,7 +477,6 @@ Create `.hadolint.yaml`:
 
 ```yaml
 # file: .hadolint.yaml
-# version: 1.0.0
 # guid: hadolint-config
 
 ignored:
@@ -518,7 +508,6 @@ override:
 
 ```yaml
 # file: .github/workflows/iac-security.yml
-# version: 1.0.0
 # guid: iac-security-unified
 
 name: IaC Security

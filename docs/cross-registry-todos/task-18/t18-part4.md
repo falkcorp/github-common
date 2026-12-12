@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-18/t18-part4.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t18-final-integration-part4-i5j6k7l8-m9n0 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 18 Part 4: On-Call Playbooks and Incident Response
 
@@ -11,7 +9,6 @@
 
 ```yaml
 # file: config/oncall/rotation.yaml
-# version: 1.0.0
 # guid: oncall-rotation-config
 
 oncall_schedule:
@@ -545,7 +542,6 @@ kubectl apply -f security-patches/
 
 ```python
 # file: scripts/auto_escalate.py
-# version: 1.0.0
 # guid: auto-escalation-logic
 
 from datetime import datetime, timedelta

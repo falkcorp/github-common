@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-01/t01-part3.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t01-yaml-fix-part3-c3d4e5f6-g7h8 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 01 Part 3: Testing and Validation
 
@@ -12,7 +10,6 @@
 ```bash
 #!/bin/bash
 # file: scripts/test-cache-baseline.sh
-# version: 1.0.0
 # guid: test-cache-baseline
 
 set -e
@@ -89,7 +86,6 @@ sys     0m0.456s
 ```bash
 #!/bin/bash
 # file: scripts/test-yaml-validation.sh
-# version: 1.0.0
 # guid: test-yaml-validation
 
 set -e
@@ -144,7 +140,6 @@ echo "✅ YAML validation complete"
 ```bash
 #!/bin/bash
 # file: scripts/test-gh-actions-syntax.sh
-# version: 1.0.0
 # guid: test-gh-actions-syntax
 
 set -e
@@ -185,7 +180,6 @@ echo "✅ GitHub Actions validation complete"
 ```bash
 #!/bin/bash
 # file: scripts/test-cache-patterns.sh
-# version: 1.0.0
 # guid: test-cache-patterns
 
 set -e
@@ -318,7 +312,6 @@ Trying restore key: Linux-cargo
 ```bash
 #!/bin/bash
 # file: scripts/test-workflow-dispatch.sh
-# version: 1.0.0
 # guid: test-workflow-dispatch
 
 set -e
@@ -365,7 +358,6 @@ echo "✅ Workflow dispatch test complete"
 ```bash
 #!/bin/bash
 # file: scripts/test-cache-performance.sh
-# version: 1.0.0
 # guid: test-cache-performance
 
 set -e
@@ -497,7 +489,6 @@ Restore time: 12s
 ```bash
 #!/bin/bash
 # file: scripts/test-e2e-build.sh
-# version: 1.0.0
 # guid: test-e2e-build
 
 set -e
@@ -550,7 +541,6 @@ echo "✅ End-to-end build test complete"
 ```bash
 #!/bin/bash
 # file: scripts/test-regression.sh
-# version: 1.0.0
 # guid: test-regression
 
 set -e

@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 # file: .github/scripts/sync-workflow-modernizer.py
-# version: 1.0.2
 # guid: e1f2a3b4-c5d6-7e8f-9a0b-1c2d3e4f5a6b
-# last-edited: 2026-10-05
 
 """Workflow Modernization Script.
 

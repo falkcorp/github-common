@@ -1,6 +1,5 @@
 #!/usr/bin/env node
 // file: .github/scripts/process-conflicted-prs.js
-// version: 1.0.0
 // guid: 87654321-dcba-hgfe-lkji-987654321abc
 
 /**

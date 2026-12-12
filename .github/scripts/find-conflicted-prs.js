@@ -1,6 +1,5 @@
 #!/usr/bin/env node
 // file: .github/scripts/find-conflicted-prs.js
-// version: 1.0.0
 // guid: 12345678-abcd-efgh-ijkl-123456789abc
 
 /**

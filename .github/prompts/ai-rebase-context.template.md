@@ -1,7 +1,5 @@
 <!-- file: .github/prompts/ai-rebase-context.template.md -->
-<!-- version: 1.1.0 -->
 <!-- guid: 9c8d7e6f-5a4b-3c2d-1e0f-9a8b7c6d5e4f -->
-<!-- last-edited: 2026-01-19 -->
 
 # Repository Context for AI Rebase
 
@@ -14,7 +12,7 @@ prompts. Copy this template to your repository and customize it with project-spe
 - Use **copilot-agent-util** tool for safe git operations (available at
   <https://github.com/jdfalk/copilot-agent-util-rust/releases/latest>)
 - Use **direct-edit workflow** for documentation (no doc-update scripts)
-- All files require versioned headers with file path, version, and GUID
+- All files require headers with file path and GUID only (no version or last-edited)
 
 ## Project Overview
 
@@ -34,9 +32,8 @@ Key coding standards and patterns used in this repository.
 Reference your .github/instructions/ files here.
 Example:
 - Follow conventional commit message format: type(scope): description
-- Use proper file headers with path, version, and GUID (see general-coding.instructions.md)
+- Use proper file headers with path and GUID only (see general-coding.instructions.md)
 - Follow language-specific guidelines in .github/instructions/[language].instructions.md
-- Use semantic versioning for all files
 -->
 
 ## Key Files to Reference
@@ -87,7 +84,7 @@ Examples:
 <!--
 When resolving conflicts in file headers, always:
 - Keep the correct file path relative to repository root
-- Take the base branch's `version:`/`last-edited:` lines; do NOT increment (headers are bumped only at release)
+- Drop any `version:`/`last-edited:` line either side still has (headers carry only `file:` and `guid:`)
 - Preserve the GUID (never change it)
 - Use the correct comment format for the file type
 -->

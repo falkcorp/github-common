@@ -1,5 +1,4 @@
 # file: .github/workflows/test-super-linter.yml
-# version: 1.1.2
 # guid: test-super-linter-workflow-2025-05-24-initial
 
 name: Test Super Linter Configuration
@@ -86,13 +85,13 @@ jobs:
             exit 1
           fi
 
-      - name: Check config file versions
+      - name: Check config file headers
         run: |
-          echo "=== Configuration File Versions ==="
+          echo "=== Configuration File Headers ==="
           for file in super-linter-*.env; do
             if [ -f "$file" ]; then
               echo "File: $file"
-              grep -E "^# version:" "$file" || echo "No version header found"
+              grep -E "^# guid:" "$file" || echo "No guid header found"
               echo ""
             fi
           done

@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: tools/protobuf-cycle-fixer.py
-# version: 1.0.1
 # guid: 8f7e6d5c-4b3a-2f9e-8d7c-6b5a4f3e2d1c
 
 """Automated protobuf import cycle detection and resolution tool.

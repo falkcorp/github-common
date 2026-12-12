@@ -1,7 +1,5 @@
 <!-- file: docs/SUPER_LINTER_STRATEGY.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: f7a8b9c0-d1e2-3f4a-5b6c-7d8e9f0a1b2c -->
-<!-- last-edited: 2026-01-19 -->
 
 # Super Linter Configuration Strategy
 
@@ -26,7 +24,7 @@ ghcommon follows these core principles for Super Linter configuration:
 1. **Explicit is better than implicit**: Always set `*_CONFIG_FILE` variables explicitly
 2. **Root directory pattern**: Store all linter configs in repository root
 3. **Never use symlinks**: Symlinks cause path resolution issues in Docker containers
-4. **Version everything**: All configuration files must have version headers
+4. **Header everything**: All configuration files must have `file`/`guid` headers
 5. **Document thoroughly**: Configuration decisions must be documented
 
 ## Root Directory Pattern
@@ -236,7 +234,6 @@ CI validation configuration (read-only checks):
 
 ```bash
 # file: super-linter-ci.env
-# version: 1.1.3
 # guid: a1b2c3d4-e5f6-7a8b-9c0d-1e2f3a4b5c6d
 
 # Core Configuration
@@ -269,7 +266,6 @@ PR automation configuration (auto-fix mode):
 
 ```bash
 # file: super-linter-pr.env
-# version: 1.0.0
 # guid: c3d4e5f6-7a8b-9c0d-1e2f-3a4b5c6d7e8f
 
 # Core Configuration
@@ -303,28 +299,14 @@ JAVASCRIPT_ES_CONFIG_FILE=.eslintrc.yml
 
 ## Versioning and Maintenance
 
-### Version Headers
+### File Headers
 
-All configuration files must include version headers:
+All configuration files must include a `file`/`guid` header (no version line):
 
 ```bash
 # file: super-linter-ci.env
-# version: 1.1.3
 # guid: a1b2c3d4-e5f6-7a8b-9c0d-1e2f3a4b5c6d
 ```
-
-### Version Update Rules
-
-**When modifying configuration files, ALWAYS update the version number:**
-
-- **Patch version** (x.y.Z): Bug fixes, typo corrections, comment updates
-  - Example: `1.1.2` → `1.1.3` (fix incorrect path)
-
-- **Minor version** (x.Y.z): New validators, config additions, feature changes
-  - Example: `1.1.3` → `1.2.0` (add new language support)
-
-- **Major version** (X.y.z): Breaking changes, structural overhauls, pattern changes
-  - Example: `1.2.0` → `2.0.0` (move from .github/linters/ to root)
 
 ### Synchronization Across Repositories
 

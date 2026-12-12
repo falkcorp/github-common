@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: tests/workflow_scripts/test_automation_workflow.py
-# version: 1.2.0
 # guid: d9f5c8b3-2c4d-4e5f-9a7b-3c2d1f0e1a2b
 
 """Tests for automation_workflow helper module."""

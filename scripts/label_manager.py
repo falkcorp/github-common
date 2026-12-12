@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 """# file: scripts/label_manager.py
-# version: 1.0.0
 # guid: a8b9c0d1-e2f3-4567-8901-234567890abc
 
 GitHub label management script for standardizing labels across repositories.

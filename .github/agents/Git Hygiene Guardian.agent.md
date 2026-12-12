@@ -48,7 +48,7 @@ purpose:
 - Validate branch naming conventions (feature/, fix/, chore/, docs/ prefixes).
 - Check pull request descriptions against template requirements (summary, changes, testing).
 - Verify commit atomicity (single logical change per commit) and appropriate file grouping.
-- Validate file header versions increment on modifications (patch/minor/major).
+- Validate file headers carry `file:` and `guid:` only (no `version:`/`last-edited:` lines).
 - Detect commit message quality issues (vague descriptions, missing context, typos).
 - Ensure commits are signed and verified (GPG or SSH signing).
 - Generate git workflow documentation and team best practices guides.
@@ -58,7 +58,7 @@ typical-inputs:
 - commitRange: git range to validate (HEAD~5..HEAD, main..feature-branch)
 - prNumber: pull request number for description validation
 - checkSigning: boolean to verify commit signatures
-- validateHeaders: boolean to check file header version increments
+- validateHeaders: boolean to check file headers (file and guid only)
 - templatePath: path to PR description template for validation
 - strictMode: boolean for stricter enforcement vs. suggestions
 
@@ -68,7 +68,7 @@ typical-outputs:
 - branchNameIssues: branches not following naming conventions with proposed renames
 - prDescriptionGaps: missing required sections in PR descriptions
 - atomicityWarnings: commits with unrelated file changes or mixed concerns
-- versioningErrors: modified files without version header updates
+- headerErrors: files with a missing header or a leftover version/last-edited line
 - signatureStatus: unsigned commits with signing setup instructions
 
 limits:
@@ -87,7 +87,7 @@ style-alignment:
 - Branch naming: type/description-with-hyphens (feature/add-user-auth, fix/memory-leak).
 - PR descriptions: Summary, Changes Made (with conventional headers), Testing, Breaking Changes,
   Related Issues.
-- File headers: Always increment version on modification (see general-coding.instructions.md).
+- File headers: `file` and `guid` only, never a version (see general-coding.instructions.md).
 - Commit signing: GPG or SSH, verify with git log --show-signature.
 
 handoffs:

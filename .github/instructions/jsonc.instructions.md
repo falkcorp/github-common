@@ -1,7 +1,5 @@
 <!-- file: .github/instructions/json.instructions.md -->
-<!-- version: 1.2.1 -->
 <!-- guid: a7b8c9d0-e1f2-3456-7890-1a2b3c4d5e6f -->
-<!-- last-edited: 2026-01-19 -->
 <!-- DO NOT EDIT: This file is managed centrally in ghcommon repository -->
 <!-- To update: Create an issue/PR in jdfalk/ghcommon -->
 
@@ -54,6 +52,5 @@ are exempt from this requirement and do not require a file header. For standard
 
 ```jsonc
 // file: path/to/file.jsonc
-// version: 1.0.0
 // guid: 123e4567-e89b-12d3-a456-426614174000
 ```

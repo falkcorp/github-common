@@ -1,6 +1,5 @@
 # file: testdata/README.md
 
-# version: 1.0.0
 
 # guid: 5a7f9d2c-4b3e-4e51-9f2f-2c3d4a5b6c7d
 

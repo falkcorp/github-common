@@ -1,7 +1,5 @@
 # file: .github/templates/dependabot.template.yml
-# version: 1.1.0
 # guid: 606986d1-5509-49ea-84cc-6ee708b7c244
-# last-edited: 2026-07-16
 #
 # Instructions:
 # 1. Copy this template to .github/dependabot.yml

@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: scripts/pin-actions-to-hashes.py
-# version: 1.0.0
 # guid: a1b2c3d4-e5f6-7890-abcd-ef1234567890
 
 """Pin all GitHub Actions to specific commit hashes with version comments.
@@ -148,7 +147,6 @@ def write_version_reference(versions: dict[str, tuple[str, str]]):
     ref_file = script_dir.parent / "ACTION_VERSIONS.md"
 
     content = """<!-- file: ACTION_VERSIONS.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: b2c3d4e5-f6a7-8901-bcde-f12345678901 -->
 
 # GitHub Actions Version Reference

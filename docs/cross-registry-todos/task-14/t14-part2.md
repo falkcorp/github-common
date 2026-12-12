@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-14/t14-part2.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t14-documentation-automation-part2-s4t5u6v7-w8x9 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 14 Part 2: Python and JavaScript Documentation
 
@@ -11,7 +9,6 @@
 
 ```python
 # file: docs/conf.py
-# version: 1.0.0
 # guid: sphinx-configuration
 
 """Sphinx configuration for ghcommon documentation."""
@@ -151,7 +148,6 @@ todo_include_todos = True
 ```python
 #!/usr/bin/env python3
 # file: scripts/workflow_debugger.py
-# version: 2.0.0
 # guid: python-docstring-example
 
 """
@@ -582,7 +578,6 @@ class WorkflowDebugger:
 
 ````typescript
 // file: src/workflow-parser.ts
-// version: 1.0.0
 // guid: typescript-documentation-example
 
 /**

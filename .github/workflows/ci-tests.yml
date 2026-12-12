@@ -1,7 +1,5 @@
 # file: .github/workflows/ci-tests.yml
-# version: 1.2.3
 # guid: ci-tests-workflow-2025-automation
-# last-edited: 2026-11-06
 
 name: CI Self Tests
 

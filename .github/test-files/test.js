@@ -1,5 +1,4 @@
 // file: .github/test-files/test.js
-// version: 1.0.0
 // guid: d9e0f1a2-b3c4-5d6e-7f8a-9b0c1d2e3f4a
 
 /**

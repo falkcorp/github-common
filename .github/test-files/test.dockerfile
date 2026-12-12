@@ -1,5 +1,4 @@
 # file: .github/test-files/test.dockerfile
-# version: 1.0.0
 # guid: f1a2b3c4-d5e6-7f8a-9b0c-1d2e3f4a5b6c
 
 # Test Dockerfile

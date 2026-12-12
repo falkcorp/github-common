@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: scripts/unified_github_project_manager_v2.py
-# version: 3.3.1
 # guid: 4a5b6c7d-8e9f-0123-4567-89abcdef0123
 
 """Unified GitHub Project Manager v3

@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-08/t08-part4.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t08-ci-consolidation-part4-e0f1g2h3-i4j5 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 08 Part 4: Remaining Language Jobs & Docker
 
@@ -484,7 +482,6 @@ build-protobuf:
 ```bash
 #!/bin/bash
 # file: scripts/test-consolidated-workflow.sh
-# version: 1.0.0
 # guid: test-consolidated-workflow-script
 
 set -e
@@ -525,7 +522,6 @@ echo "✅ Workflow validation complete!"
 ```bash
 #!/bin/bash
 # file: scripts/compare-workflows.sh
-# version: 1.0.0
 # guid: compare-workflows-script
 
 echo "=== Comparing Old vs New Workflows ==="

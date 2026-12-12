@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: fix_instruction_frontmatter.py
-# version: 1.0.1
 # guid: f1e2d3c4-b5a6-9e8f-7d6c-5b4a3e2f1d0e
 
 """Fix malformed frontmatter in instruction files across all repositories.

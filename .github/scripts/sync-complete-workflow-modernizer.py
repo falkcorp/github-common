@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 # file: .github/scripts/sync-complete-workflow-modernizer.py
-# version: 1.0.1
 # guid: a1b2c3d4-e5f6-a7b8-c9d0-e1f2a3b4c5d6
-# last-edited: 2026-10-05
 
 """Complete workflow modernization script.
 
@@ -179,7 +177,6 @@ class WorkflowModernizer:
         missing_scripts = {
             "sync-release-run-semantic-release.py": '''#!/usr/bin/env python3
 # file: .github/scripts/sync-release-run-semantic-release.py
-# version: 1.0.0
 # guid: b3c4d5e6-f7a8-b9c0-d1e2-f3a4b5c6d7e8
 
 """Run semantic-release with proper environment and configuration."""
@@ -209,7 +206,6 @@ if __name__ == "__main__":
     main()''',
             "sync-release-upload-artifacts.py": '''#!/usr/bin/env python3
 # file: .github/scripts/sync-release-upload-artifacts.py
-# version: 1.0.0
 # guid: c4d5e6f7-a8b9-c0d1-e2f3-a4b5c6d7e8f9
 
 """Upload release artifacts to GitHub release."""

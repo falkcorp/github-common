@@ -1,7 +1,5 @@
 <!-- file: docs/refactors/workflows/v2/implementation/ci-workflows.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: a1b2c3d4-e5f6-7a8b-9c0d-1e2f3a4b5c6d -->
-<!-- last-edited: 2026-01-19 -->
 
 # CI Workflows Implementation Guide
 
@@ -63,7 +61,6 @@ Create `.github/workflow-versions.yml`:
 
 ```yaml
 # file: .github/workflow-versions.yml
-# version: 1.0.0
 
 version_policies:
   # Main branch - latest versions
@@ -405,7 +402,6 @@ Create `.github/linters/super-linter-ci.env`:
 
 ```bash
 # file: .github/linters/super-linter-ci.env
-# version: 1.0.0
 
 # GitHub Super Linter Configuration
 

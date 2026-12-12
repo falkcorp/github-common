@@ -1,6 +1,5 @@
 #!/bin/bash
 # file: scripts/cleanup-notifications.sh
-# version: 1.0.0
 # guid: c3d4e5f6-a7b8-9012-cdef-345678901234
 
 # Simple wrapper script for GitHub notifications cleanup

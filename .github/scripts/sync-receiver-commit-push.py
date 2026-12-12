@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 # file: .github/scripts/sync-receiver-commit-push.py
-# version: 1.0.1
 # guid: e5f6a7b8-c9d0-1e2f-3a4b-5c6d7e8f9a0b
-# last-edited: 2026-10-05
 
 """Commit and push synchronized changes."""
 

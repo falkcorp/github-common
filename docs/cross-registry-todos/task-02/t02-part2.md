@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-02/t02-part2.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t02-docker-part2-b2c3d4e5-f6a7 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 02 Part 2: Workflow Configuration Detection and Analysis
 
@@ -12,7 +10,6 @@
 ```bash
 #!/bin/bash
 # file: scripts/extract-docker-workflow.sh
-# version: 1.0.0
 # guid: extract-docker-workflow
 
 set -e
@@ -48,7 +45,6 @@ echo "✅ Extraction complete"
 ```bash
 #!/bin/bash
 # file: scripts/analyze-workflow-inputs.sh
-# version: 1.0.0
 # guid: analyze-workflow-inputs
 
 set -e
@@ -166,7 +162,6 @@ on:
 ```bash
 #!/bin/bash
 # file: scripts/check-docker-login.sh
-# version: 1.0.0
 # guid: check-docker-login
 
 set -e
@@ -240,7 +235,6 @@ echo "✅ Login check complete"
 ```bash
 #!/bin/bash
 # file: scripts/check-buildx-setup.sh
-# version: 1.0.0
 # guid: check-buildx-setup
 
 set -e
@@ -310,7 +304,6 @@ echo "✅ BuildX check complete"
 ```bash
 #!/bin/bash
 # file: scripts/check-metadata-extraction.sh
-# version: 1.0.0
 # guid: check-metadata-extraction
 
 set -e
@@ -377,7 +370,6 @@ echo "✅ Metadata check complete"
 ```bash
 #!/bin/bash
 # file: scripts/check-build-push.sh
-# version: 1.0.0
 # guid: check-build-push
 
 set -e
@@ -472,7 +464,6 @@ echo "✅ Build and push check complete"
 ```bash
 #!/bin/bash
 # file: scripts/check-trivy-config.sh
-# version: 1.0.0
 # guid: check-trivy-config
 
 set -e
@@ -578,7 +569,6 @@ echo "✅ Trivy check complete"
 ```bash
 #!/bin/bash
 # file: scripts/check-sbom-config.sh
-# version: 1.0.0
 # guid: check-sbom-config
 
 set -e

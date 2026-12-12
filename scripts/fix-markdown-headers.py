@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: scripts/fix-markdown-headers-clean.py
-# version: 1.4.1
 # guid: 4b8e9f2a-3c5d-4e7f-8a9b-1c2d3e4f5a6b
 
 import argparse
@@ -44,18 +43,13 @@ def has_bad_header(content):
         if len(header_lines) >= 3:
             break
 
-    if len(header_lines) < 3:
+    if len(header_lines) < 2:
         return False
 
-    # Check for shell-style header pattern
-    shell_file_pattern = r"^# file: "
-    shell_version_pattern = r"^# version: "
-    shell_guid_pattern = r"^# guid: "
-
-    return (
-        re.match(shell_file_pattern, header_lines[0])
-        and re.match(shell_version_pattern, header_lines[1])
-        and re.match(shell_guid_pattern, header_lines[2])
+    # Shell-style header: "# file:" first, "# guid:" in the next two lines
+    # (a legacy "# version:" line may sit between them).
+    return bool(re.match(r"^# file: ", header_lines[0])) and any(
+        re.match(r"^# guid: ", ln) for ln in header_lines[1:3]
     )
 
 
@@ -81,24 +75,20 @@ def fix_header(content, file_path):
             header_info["guid"] = line
             header_line_indices.append(i)
 
-        if len(header_info) == 3:
-            break
-
-    if len(header_info) != 3:
+    if "file" not in header_info or "guid" not in header_info:
         return content, False
 
     # Extract the header information
     file_match = re.match(r"^# file: (.+)$", header_info["file"])
-    version_match = re.match(r"^# version: (.+)$", header_info["version"])
     guid_match = re.match(r"^# guid: (.+)$", header_info["guid"])
 
-    if not all([file_match, version_match, guid_match]):
+    if not all([file_match, guid_match]):
         return content, False
 
-    # Create new HTML comment header
+    # Create new HTML comment header: file and guid only (a legacy version
+    # line is dropped with the other old header lines).
     new_header = [
         f"<!-- file: {file_match.group(1)} -->",
-        f"<!-- version: {version_match.group(1)} -->",
         f"<!-- guid: {guid_match.group(1)} -->",
     ]
 
@@ -143,13 +133,11 @@ def has_html_comment_header(content):
         break
 
     # Check if we have enough lines left for a header
-    if start_index + 3 > len(lines):
+    if start_index + 2 > len(lines):
         return False
 
-    return (
-        lines[start_index].startswith("<!-- file:")
-        and lines[start_index + 1].startswith("<!-- version:")
-        and lines[start_index + 2].startswith("<!-- guid:")
+    return lines[start_index].startswith("<!-- file:") and lines[start_index + 1].startswith(
+        "<!-- guid:"
     )
 
 
@@ -231,7 +219,6 @@ def generate_header(file_path):
 
     header = [
         f"<!-- file: {rel_path} -->",
-        "<!-- version: 1.0.0 -->",
         f"<!-- guid: {new_guid} -->",
     ]
 

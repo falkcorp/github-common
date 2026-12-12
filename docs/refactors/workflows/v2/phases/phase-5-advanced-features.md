@@ -1,7 +1,5 @@
 <!-- file: docs/refactors/workflows/v2/phases/phase-5-advanced-features.md -->
-<!-- version: 1.2.0 -->
 <!-- guid: a1b2c3d4-e5f6-7a8b-9c0d-1e2f3a4b5c6d -->
-<!-- last-edited: 2026-01-19 -->
 
 # Phase 5: Advanced Features
 
@@ -63,7 +61,6 @@ Create file: `.github/workflows/scripts/automation_workflow.py`
 ```python
 #!/usr/bin/env python3
 # file: .github/workflows/scripts/automation_workflow.py
-# version: 1.0.0
 # guid: b2c3d4e5-f6a7-8b9c-0d1e-2f3a4b5c6d7e
 
 """Advanced automation workflow helper.

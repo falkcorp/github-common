@@ -1,7 +1,5 @@
 <!-- file: docs/refactors/workflows/v2/phases/phase-0-foundation.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: d4e5f6a7-b8c9-0d1e-2f3a-4b5c6d7e8f9a -->
-<!-- last-edited: 2026-01-19 -->
 
 # Phase 0: Foundation
 
@@ -58,7 +56,6 @@ Create file: `.github/workflows/scripts/workflow_common.py`
 ```python
 #!/usr/bin/env python3
 # file: .github/workflows/scripts/workflow_common.py
-# version: 1.0.0
 # guid: e5f6a7b8-c9d0-1e2f-3a4b-5c6d7e8f9a0b
 
 """
@@ -537,7 +534,6 @@ Create file: `.github/workflows/scripts/validate_config.py`
 ```python
 #!/usr/bin/env python3
 # file: .github/workflows/scripts/validate_config.py
-# version: 1.0.0
 # guid: f6a7b8c9-d0e1-2f3a-4b5c-6d7e8f9a0b1c
 
 """
@@ -691,9 +687,7 @@ Create file: `.github/SECURITY_CHECKLIST.md`
 
 ````markdown
 <!-- file: .github/SECURITY_CHECKLIST.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: a1b2c3d4-e5f6-7a8b-9c0d-1e2f3a4b5c6d -->
-<!-- last-edited: 2026-01-19 -->
 
 # Workflow Security Audit Checklist
 
@@ -872,7 +866,6 @@ Create file: `tests/workflow_scripts/test_workflow_common.py`
 ```python
 #!/usr/bin/env python3
 # file: tests/workflow_scripts/test_workflow_common.py
-# version: 1.0.0
 # guid: b2c3d4e5-f6a7-8b9c-0d1e-2f3a4b5c6d7e
 
 """Unit tests for workflow_common module."""
@@ -1069,7 +1062,6 @@ Create file: `tests/workflow_scripts/__init__.py`
 
 ```python
 # file: tests/workflow_scripts/__init__.py
-# version: 1.0.0
 # guid: c3d4e5f6-a7b8-9c0d-1e2f-3a4b5c6d7e8f
 
 """Test package for workflow scripts."""

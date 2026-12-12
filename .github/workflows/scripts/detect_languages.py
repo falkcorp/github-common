@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: .github/workflows/scripts/detect_languages.py
-# version: 1.0.0
 # guid: 7d6f5c4b-3a2f-4b1c-8d9e-0f1a2b3c4d5e
 
 """Detect repository languages for security workflows."""

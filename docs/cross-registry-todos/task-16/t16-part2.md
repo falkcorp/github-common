@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-16/t16-part2.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t16-deployment-automation-part2-e2f3g4h5-i6j7 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 16 Part 2: Helm Chart Configuration and Templating
 
@@ -36,7 +34,6 @@ helm/ubuntu-autoinstall-agent/
 
 ```yaml
 # file: helm/ubuntu-autoinstall-agent/Chart.yaml
-# version: 1.0.0
 # guid: helm-chart-yaml
 
 apiVersion: v2
@@ -71,7 +68,6 @@ annotations:
 
 ```yaml
 # file: helm/ubuntu-autoinstall-agent/values.yaml
-# version: 1.0.0
 # guid: helm-values-yaml
 
 # Default values for ubuntu-autoinstall-agent
@@ -272,7 +268,6 @@ postgresql:
 
 ```yaml
 # file: helm/ubuntu-autoinstall-agent/values-dev.yaml
-# version: 1.0.0
 # guid: helm-values-dev
 
 replicaCount: 1
@@ -317,7 +312,6 @@ postgresql:
 
 ```yaml
 # file: helm/ubuntu-autoinstall-agent/values-staging.yaml
-# version: 1.0.0
 # guid: helm-values-staging
 
 replicaCount: 2
@@ -351,7 +345,6 @@ config:
 
 ```yaml
 # file: helm/ubuntu-autoinstall-agent/values-production.yaml
-# version: 1.0.0
 # guid: helm-values-production
 
 replicaCount: 5
@@ -427,7 +420,6 @@ postgresql:
 ```yaml
 {{/*
 file: helm/ubuntu-autoinstall-agent/templates/_helpers.tpl
-version: 1.0.0
 guid: helm-helpers-tpl
 */}}
 
@@ -520,7 +512,6 @@ Return the appropriate apiVersion for PodDisruptionBudget
 ```yaml
 {{/*
 file: helm/ubuntu-autoinstall-agent/templates/deployment.yaml
-version: 1.0.0
 guid: helm-deployment-template
 */}}
 
@@ -628,7 +619,6 @@ spec:
 ```yaml
 {{/*
 file: helm/ubuntu-autoinstall-agent/templates/hpa.yaml
-version: 1.0.0
 guid: helm-hpa-template
 */}}
 
@@ -674,7 +664,6 @@ spec:
 ```text
 {{/*
 file: helm/ubuntu-autoinstall-agent/templates/NOTES.txt
-version: 1.0.0
 guid: helm-notes-txt
 */}}
 

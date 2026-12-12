@@ -1,6 +1,5 @@
 #!/bin/bash
 # file: scripts/quick-start-guide.sh
-# version: 1.0.0
 # guid: f6a7b8c9-d0e1-2345-fghi-456789012345
 
 # Quick Start Guide - Execute All Steps in Order

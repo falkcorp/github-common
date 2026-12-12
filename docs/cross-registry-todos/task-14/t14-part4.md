@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-14/t14-part4.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t14-documentation-automation-part4-y9z0a1b2-c3d4 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 14 Part 4: Documentation Publishing and Versioning
 
@@ -11,7 +9,6 @@
 
 ```yaml
 # file: .github/workflows/deploy-docs.yml
-# version: 1.0.0
 # guid: deploy-docs-workflow
 
 name: Deploy Documentation
@@ -309,7 +306,6 @@ jobs:
 
 ```yaml
 # file: .readthedocs.yml
-# version: 1.0.0
 # guid: readthedocs-configuration
 
 version: 2
@@ -355,7 +351,6 @@ search:
 ```python
 #!/usr/bin/env python3
 # file: scripts/version-docs.py
-# version: 1.0.0
 # guid: version-docs-script
 
 """
@@ -611,7 +606,6 @@ if __name__ == '__main__':
 ```python
 #!/usr/bin/env python3
 # file: scripts/generate-api-index.py
-# version: 1.0.0
 # guid: api-index-generator
 
 """

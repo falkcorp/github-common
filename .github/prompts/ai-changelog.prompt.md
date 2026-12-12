@@ -1,7 +1,5 @@
 <!-- file: .github/prompts/ai-changelog.prompt.md -->
-<!-- version: 2.1.0 -->
 <!-- guid: 253c622c-7e27-41ad-99f9-d81791d6b251 -->
-<!-- last-edited: 2026-07-16 -->
 
 # AI Changelog Generation Prompt
 

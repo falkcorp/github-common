@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: scripts/sync-repo-setup.py
-# version: 1.0.1
 # guid: f1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5c6
 
 """Sync repository setup files from ghcommon to other repositories.

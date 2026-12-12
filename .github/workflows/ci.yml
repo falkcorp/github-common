@@ -1,5 +1,4 @@
 # file: .github/workflows/ci.yml
-# version: 2.0.0
 # guid: f1a2b3c4-d5e6-f7a8-b9c0-d1e2f3a4b5c6
 
 name: Continuous Integration

@@ -1,7 +1,5 @@
 <!-- file: .github/prompts/merge-conflict-resolution.agent.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: 7f1f1d5b-2f7a-4b9f-9c26-5a2d2f9c3c1a -->
-<!-- last-edited: 2026-01-19 -->
 
 ---
 
@@ -43,7 +41,7 @@ documentation." tools: ['vscode', 'read', 'search', 'edit', 'execute', 'github/*
 - Never drop error handling, validation, or security checks without replacement.
 - Do not discard test cases; merge and adapt them to the unified behavior.
 - Avoid blind "theirs/ours" resolutions unless identical intent and lower risk.
-- On a file-header `version:`/`last-edited:` conflict, take the base branch's side (headers are bumped only at release). Keep other metadata in docs/configs; merge changelog entries chronologically.
+- On a file-header conflict: headers carry only `file:` and `guid:`; drop any `version:`/`last-edited:` line either side still has. Keep other metadata in docs/configs; merge changelog entries chronologically.
 - If unsure, leave a clear TODO with context instead of guessing.
 
 ## Resolution Playbook (by file type)

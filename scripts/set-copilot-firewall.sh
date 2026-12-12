@@ -1,6 +1,5 @@
 #!/bin/bash
 # file: scripts/set-copilot-firewall.sh
-# version: 2.0.0
 # guid: b2c3d4e5-6f7g-8h9i-0j1k-2l3m4n5o6p7q
 # Wrapper script for the Python-based Copilot Firewall Manager
 

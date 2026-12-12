@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 # file: .github/scripts/sync-release-detect-language.py
-# version: 1.2.1
 # guid: a7b8c9d0-e1f2-3a4b-5c6d-7e8f9a0b1c2d
-# last-edited: 2026-10-05
 
 """Detect programming languages and determine if release should be triggered.
 

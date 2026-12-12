@@ -1,5 +1,4 @@
 # file: .github/workflows/release.yml
-# version: 2.0.1
 # guid: 8b4d6c2a-1f5e-4a8b-9c3d-7e2f5a8b1c4d
 
 name: Release

@@ -1,7 +1,5 @@
 <!-- file: docs/refactors/workflows/v2/operations/migration-guide.md -->
-<!-- version: 1.1.0 -->
 <!-- guid: e6f7a8b9-c0d1-2e3f-4a5b-6c7d8e9f0a1b -->
-<!-- last-edited: 2026-01-19 -->
 
 # Migration Guide: v1 to v2 Workflow System
 
@@ -104,7 +102,6 @@ Create feature flag configuration:
 
 ```yaml
 # file: .github/workflow-feature-flags.yml
-# version: 1.0.0
 
 feature_flags:
   # Global v2 system toggle
@@ -178,7 +175,6 @@ Create version policy configuration:
 
 ```yaml
 # file: .github/workflow-versions.yml
-# version: 1.0.0
 
 version_policies:
   # Main branch - latest versions
@@ -297,7 +293,6 @@ Create new v2 CI workflow alongside v1:
 
 ```yaml
 # file: .github/workflows/ci-v2.yml
-# version: 1.0.0
 
 name: CI v2 (Branch-Aware)
 
@@ -435,7 +430,6 @@ Create monitoring dashboard:
 ```python
 #!/usr/bin/env python3
 # file: scripts/monitor-pilot.py
-# version: 1.0.0
 # guid: f7a8b9c0-d1e2-3f4a-5b6c-7d8e9f0a1b2c
 
 """Monitor pilot migration workflow runs."""
@@ -589,7 +583,6 @@ Create rollout monitoring script:
 ```bash
 #!/bin/bash
 # file: scripts/monitor-rollout.sh
-# version: 1.0.0
 # guid: a1b2c3d4-e5f6-7a8b-9c0d-1e2f3a4b5c6d
 
 # Monitor v2 rollout across repositories
@@ -653,7 +646,6 @@ For each repository, create stable branches as needed:
 ```bash
 #!/bin/bash
 # file: scripts/create-stable-branches.sh
-# version: 1.0.0
 # guid: b2c3d4e5-f6a7-8b9c-0d1e-2f3a4b5c6d7e
 
 # Create stable branches for all repositories
@@ -845,7 +837,6 @@ Set up ongoing monitoring with the shared analytics workflow:
 
 ```yaml
 # file: .github/workflows/workflow-analytics.yml
-# version: 1.0.0
 
 name: Workflow Analytics
 

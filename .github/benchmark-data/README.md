@@ -1,6 +1,5 @@
 # file: .github/benchmark-data/README.md
 
-# version: 1.0.0
 
 # guid: benchmark-data-readme-2025-10-automation
 

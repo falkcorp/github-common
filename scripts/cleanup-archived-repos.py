@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: scripts/cleanup-archived-repos.py
-# version: 1.0.1
 # guid: f1a2b3c4-d5e6-7890-abcd-ef1234567890
 
 """GitHub Repository Cleanup Script

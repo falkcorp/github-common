@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-12/t12-part4.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t12-dependency-management-part4-i1j2k3l4-m5n6 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 12 Part 4: Dependabot Configuration and Automated Updates
 
@@ -9,7 +7,6 @@
 
 ```yaml
 # file: .github/dependabot.yml
-# version: 2.0.0
 # guid: dependabot-config-comprehensive
 
 version: 2
@@ -296,7 +293,6 @@ updates:
 
 ```yaml
 # file: .github/workflows/auto-merge-dependabot.yml
-# version: 1.0.0
 # guid: auto-merge-dependabot-workflow
 
 name: Auto-Merge Dependabot PRs
@@ -451,7 +447,6 @@ jobs:
 
 ```yaml
 # file: .github/workflows/dependency-dashboard.yml
-# version: 1.0.0
 # guid: dependency-dashboard-workflow
 
 name: Dependency Dashboard
@@ -637,7 +632,6 @@ jobs:
 
 ```python
 # file: scripts/enforce-dependency-policy.py
-# version: 1.0.0
 # guid: dependency-policy-enforcement
 
 """

@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-10/t10-part2.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t10-security-scanning-part2-g7h8i9j0-k1l2 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 10 Part 2: Container Security Scanning
 
@@ -13,7 +11,6 @@ Create reusable Trivy scanning workflow:
 
 ```yaml
 # file: .github/workflows/reusable-trivy-scan.yml
-# version: 1.0.0
 # guid: reusable-trivy-scan
 
 name: Reusable Trivy Security Scan
@@ -170,7 +167,6 @@ Add Grype as a secondary scanner for comprehensive coverage:
 
 ```yaml
 # file: .github/workflows/reusable-grype-scan.yml
-# version: 1.0.0
 # guid: reusable-grype-scan
 
 name: Reusable Grype Security Scan
@@ -248,7 +244,6 @@ Generate Software Bill of Materials for supply chain transparency:
 
 ```yaml
 # file: .github/workflows/reusable-sbom-generation.yml
-# version: 1.0.0
 # guid: reusable-sbom-generation
 
 name: Reusable SBOM Generation
@@ -376,7 +371,6 @@ Implement defense-in-depth with multiple scanning stages:
 
 ```yaml
 # file: .github/workflows/container-security.yml
-# version: 1.0.0
 # guid: container-security-workflow
 
 name: Container Security

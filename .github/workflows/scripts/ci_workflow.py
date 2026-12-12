@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 # file: .github/workflows/scripts/ci_workflow.py
-# version: 1.3.2
 # guid: d9c2b3a4-5e6f-47a8-9b0c-1d2e3f4a5b6c
-# last-edited: 2026-10-20
 """Helper utilities invoked from GitHub Actions CI workflows."""
 
 from __future__ import annotations

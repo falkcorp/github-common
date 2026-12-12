@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-16/t16-part4.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t16-deployment-automation-part4-q4r5s6t7-u8v9 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 16 Part 4: Progressive Delivery with Canary and Blue-Green Deployments
 
@@ -11,7 +9,6 @@
 
 ```yaml
 # file: k8s/progressive-delivery/canary.yaml
-# version: 1.0.0
 # guid: flagger-canary
 
 apiVersion: flagger.app/v1beta1
@@ -119,7 +116,6 @@ spec:
 
 ```yaml
 # file: k8s/progressive-delivery/metric-template.yaml
-# version: 1.0.0
 # guid: flagger-metric-template
 
 apiVersion: flagger.app/v1beta1
@@ -159,7 +155,6 @@ spec:
 
 ```yaml
 # file: k8s/progressive-delivery/rollout.yaml
-# version: 1.0.0
 # guid: argo-rollout
 
 apiVersion: argoproj.io/v1alpha1
@@ -266,7 +261,6 @@ spec:
 
 ```yaml
 # file: k8s/progressive-delivery/analysis-template.yaml
-# version: 1.0.0
 # guid: argo-analysis-template
 
 apiVersion: argoproj.io/v1alpha1
@@ -335,7 +329,6 @@ spec:
 
 ```yaml
 # file: k8s/progressive-delivery/rollout-bluegreen.yaml
-# version: 1.0.0
 # guid: argo-rollout-bluegreen
 
 apiVersion: argoproj.io/v1alpha1
@@ -414,7 +407,6 @@ spec:
 
 ```yaml
 # file: k8s/progressive-delivery/bluegreen-analysis.yaml
-# version: 1.0.0
 # guid: bluegreen-analysis-template
 
 apiVersion: argoproj.io/v1alpha1
@@ -498,7 +490,6 @@ spec:
 
 ```yaml
 # file: .github/workflows/progressive-deployment.yml
-# version: 1.0.0
 # guid: workflow-progressive-deployment
 
 name: Progressive Deployment
@@ -634,7 +625,6 @@ jobs:
 ```bash
 #!/bin/bash
 # file: scripts/promote-canary.sh
-# version: 1.0.0
 # guid: script-promote-canary
 
 set -euo pipefail
@@ -690,7 +680,6 @@ echo "✅ Canary promoted successfully!"
 ```bash
 #!/bin/bash
 # file: scripts/rollback-deployment.sh
-# version: 1.0.0
 # guid: script-rollback-deployment
 
 set -euo pipefail
