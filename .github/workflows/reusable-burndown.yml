@@ -1,5 +1,4 @@
 # file: .github/workflows/reusable-burndown.yml
-# version: 1.11.1
 # Reusable per-repo burndown workflow — lives in ghcommon, called from every repo.
 #
 # Usage:

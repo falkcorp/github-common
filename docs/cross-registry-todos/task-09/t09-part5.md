@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-09/t09-part5.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t09-ci-migration-part5-e5f6g7h8-i9j0 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 09 Part 5: Monitoring and Performance Analysis
 
@@ -12,7 +10,6 @@ Create a monitoring system to track migration progress across all repositories:
 ```python
 #!/usr/bin/env python3
 # file: scripts/migration-dashboard.py
-# version: 1.0.0
 # guid: migration-dashboard
 
 import json
@@ -159,7 +156,6 @@ Compare CI performance before and after migration:
 ```bash
 #!/bin/bash
 # file: scripts/compare-ci-performance.sh
-# version: 1.0.0
 # guid: compare-ci-performance
 
 set -e
@@ -270,7 +266,6 @@ fi
 ```bash
 #!/bin/bash
 # file: scripts/rollback-migration.sh
-# version: 1.0.0
 # guid: rollback-migration
 
 set -e
@@ -359,7 +354,6 @@ Track key metrics to measure migration success:
 ```python
 #!/usr/bin/env python3
 # file: scripts/migration-metrics.py
-# version: 1.0.0
 # guid: migration-metrics
 
 import json

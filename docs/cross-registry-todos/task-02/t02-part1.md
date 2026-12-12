@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-02/t02-part1.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t02-docker-part1-a1b2c3d4-e5f6 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 02 Part 1: Docker Package Publishing - Overview and Analysis
 
@@ -391,7 +389,6 @@ cosign version           # >= 2.0 (for signing)
 ```bash
 #!/bin/bash
 # file: scripts/install-docker-tools.sh
-# version: 1.0.0
 # guid: install-docker-tools
 
 set -e

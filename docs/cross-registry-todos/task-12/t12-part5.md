@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-12/t12-part5.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t12-dependency-management-part5-j2k3l4m5-n6o7 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 12 Part 5: Dependency Health Monitoring and Vulnerability Alerting
 
@@ -9,7 +7,6 @@
 
 ```python
 # file: scripts/dependency-health-score.py
-# version: 1.0.0
 # guid: dependency-health-score-calculator
 
 """
@@ -289,7 +286,6 @@ if __name__ == "__main__":
 
 ```yaml
 # file: .github/workflows/vulnerability-alerts.yml
-# version: 1.0.0
 # guid: vulnerability-alerts-workflow
 
 name: Vulnerability Alerts
@@ -556,7 +552,6 @@ jobs:
 
 ```yaml
 # file: .github/workflows/dependency-health-monitoring.yml
-# version: 1.0.0
 # guid: dependency-health-monitoring
 
 name: Dependency Health Monitoring

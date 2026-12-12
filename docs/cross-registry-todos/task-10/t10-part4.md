@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-10/t10-part4.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t10-security-scanning-part4-s9t0u1v2-w3x4 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 10 Part 4: Secret Scanning and SAST
 
@@ -13,7 +11,6 @@ Create `.pre-commit-config.yaml` for local secret scanning:
 
 ```yaml
 # file: .pre-commit-config.yaml
-# version: 1.0.0
 # guid: pre-commit-config
 
 repos:
@@ -40,7 +37,6 @@ repos:
 
 ```yaml
 # file: .github/workflows/gitleaks.yml
-# version: 1.0.0
 # guid: gitleaks-workflow
 
 name: Gitleaks Secret Scanning
@@ -116,7 +112,6 @@ Create `.gitleaks.toml` for project-specific rules:
 
 ```toml
 # file: .gitleaks.toml
-# version: 1.0.0
 # guid: gitleaks-config
 
 title = "Gitleaks Configuration"
@@ -175,7 +170,6 @@ regexes = [
 
 ```yaml
 # file: .github/workflows/trufflehog.yml
-# version: 1.0.0
 # guid: trufflehog-workflow
 
 name: TruffleHog Secret Scanning
@@ -244,7 +238,6 @@ jobs:
 
 ```yaml
 # file: .github/workflows/semgrep.yml
-# version: 1.0.0
 # guid: semgrep-workflow
 
 name: Semgrep SAST
@@ -329,7 +322,6 @@ Create `.semgrep/rules.yml` for project-specific patterns:
 
 ```yaml
 # file: .semgrep/rules.yml
-# version: 1.0.0
 # guid: semgrep-custom-rules
 
 rules:
@@ -405,7 +397,6 @@ rules:
 
 ```yaml
 # file: .github/workflows/snyk-code.yml
-# version: 1.0.0
 # guid: snyk-code-workflow
 
 name: Snyk Code SAST
@@ -468,7 +459,6 @@ jobs:
 
 ```yaml
 # file: .github/workflows/sonarcloud.yml
-# version: 1.0.0
 # guid: sonarcloud-workflow
 
 name: SonarCloud Analysis
@@ -520,7 +510,6 @@ Create a unified workflow that aggregates all security scan results:
 
 ```yaml
 # file: .github/workflows/security-dashboard.yml
-# version: 1.0.0
 # guid: security-dashboard-workflow
 
 name: Security Dashboard

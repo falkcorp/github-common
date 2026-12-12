@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-02/t02-part4.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t02-docker-part4-d4e5f6g7-h8i9 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 02 Part 4: CI Integration and ghcr.io Publishing
 
@@ -12,7 +10,6 @@
 ```bash
 #!/bin/bash
 # file: scripts/trigger-docker-release.sh
-# version: 1.0.0
 # guid: trigger-docker-release
 
 set -e
@@ -58,7 +55,6 @@ echo "✅ Workflow complete"
 ```bash
 #!/bin/bash
 # file: scripts/monitor-docker-build.sh
-# version: 1.0.0
 # guid: monitor-docker-build
 
 set -e
@@ -106,7 +102,6 @@ echo "✅ Monitoring complete"
 ```bash
 #!/bin/bash
 # file: scripts/verify-workflow-steps.sh
-# version: 1.0.0
 # guid: verify-workflow-steps
 
 set -e
@@ -152,7 +147,6 @@ echo "✅ Verification complete"
 ```bash
 #!/bin/bash
 # file: scripts/verify-ghcr-package.sh
-# version: 1.0.0
 # guid: verify-ghcr-package
 
 set -e
@@ -204,7 +198,6 @@ echo "✅ Package verification complete"
 ```bash
 #!/bin/bash
 # file: scripts/pull-from-ghcr.sh
-# version: 1.0.0
 # guid: pull-from-ghcr
 
 set -e
@@ -261,7 +254,6 @@ echo "✅ Pull and verification complete"
 ```bash
 #!/bin/bash
 # file: scripts/verify-manifest.sh
-# version: 1.0.0
 # guid: verify-manifest
 
 set -e
@@ -326,7 +318,6 @@ echo "✅ Manifest verification complete"
 ```bash
 #!/bin/bash
 # file: scripts/verify-tags.sh
-# version: 1.0.0
 # guid: verify-tags
 
 set -e
@@ -386,7 +377,6 @@ echo "✅ Tag verification complete"
 ```bash
 #!/bin/bash
 # file: scripts/pull-specific-platform.sh
-# version: 1.0.0
 # guid: pull-specific-platform
 
 set -e
@@ -436,7 +426,6 @@ echo "✅ Platform-specific pull complete"
 ```bash
 #!/bin/bash
 # file: scripts/verify-trivy-results.sh
-# version: 1.0.0
 # guid: verify-trivy-results
 
 set -e
@@ -490,7 +479,6 @@ echo "✅ Trivy results verification complete"
 ```bash
 #!/bin/bash
 # file: scripts/verify-sbom-generation.sh
-# version: 1.0.0
 # guid: verify-sbom-generation
 
 set -e
@@ -543,7 +531,6 @@ echo "✅ SBOM verification complete"
 ```bash
 #!/bin/bash
 # file: scripts/analyze-build-time.sh
-# version: 1.0.0
 # guid: analyze-build-time
 
 set -e

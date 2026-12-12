@@ -1,6 +1,5 @@
 #!/bin/bash
 # file: .github/test-files/test.sh
-# version: 1.0.1
 # guid: a6b7c8d9-e0f1-2a3b-4c5d-6e7f8a9b0c1d
 
 # Test Shell Script

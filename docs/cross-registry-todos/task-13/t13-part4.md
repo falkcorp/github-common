@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-13/t13-part4.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t13-testing-automation-part4-o4p5q6r7-s8t9 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 13 Part 4: Integration, E2E, and Performance Testing
 
@@ -11,7 +9,6 @@
 
 ```rust
 // file: tests/database_integration.rs
-// version: 1.0.0
 // guid: rust-database-integration-test
 
 use ubuntu_autoinstall_agent::{Database, Config};
@@ -145,7 +142,6 @@ async fn test_concurrent_database_operations() -> Result<()> {
 ```python
 #!/usr/bin/env python3
 # file: tests/test_api_integration.py
-# version: 1.0.0
 # guid: python-api-integration-test
 
 """API integration tests using FastAPI TestClient"""
@@ -395,7 +391,6 @@ class TestWorkflowAPIIntegration:
 
 ```typescript
 // file: tests/e2e/workflow-dashboard.spec.ts
-// version: 1.0.0
 // guid: playwright-e2e-test
 
 import { test, expect, Page } from '@playwright/test';
@@ -562,7 +557,6 @@ test.describe('Visual Regression', () => {
 
 ```typescript
 // file: playwright.config.ts
-// version: 1.0.0
 // guid: playwright-configuration
 
 import { defineConfig, devices } from '@playwright/test';
@@ -623,7 +617,6 @@ export default defineConfig({
 
 ```rust
 // file: benches/performance_benchmarks.rs
-// version: 1.0.0
 // guid: rust-performance-benchmark
 
 use criterion::{black_box, criterion_group, criterion_main, Criterion, BenchmarkId};
@@ -711,7 +704,6 @@ criterion_main!(benches);
 ```python
 #!/usr/bin/env python3
 # file: tests/test_performance.py
-# version: 1.0.0
 # guid: python-performance-test
 
 """Performance and load tests"""
@@ -823,7 +815,6 @@ class TestScalability:
 ```python
 #!/usr/bin/env python3
 # file: tests/load/locustfile.py
-# version: 1.0.0
 # guid: locust-load-test
 
 """Load testing with Locust"""

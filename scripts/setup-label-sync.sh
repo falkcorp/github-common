@@ -1,6 +1,5 @@
 #!/bin/bash
 # file: scripts/setup-label-sync.sh
-# version: 1.0.0
 # guid: d1e2f3a4-b5c6-7890-1234-567890123def
 
 # Setup script for label synchronization in repositories

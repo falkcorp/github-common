@@ -1,7 +1,5 @@
 # file: .github/workflows/sync-repos.yml
-# version: 1.0.1
 # guid: f5a72cf8-cb71-4d52-836d-108f37d3945d
-# last-edited: 2026-07-16
 
 name: Sync .github Structure to Repos
 

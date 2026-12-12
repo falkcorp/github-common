@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-13/t13-part3.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t13-testing-automation-part3-n4o5p6q7-r8s9 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 13 Part 3: Test Coverage and CI Automation
 
@@ -11,7 +9,6 @@
 
 ```yaml
 # file: .github/workflows/test-coverage.yml
-# version: 1.0.0
 # guid: test-coverage-workflow
 
 name: Test Coverage
@@ -230,7 +227,6 @@ jobs:
 
 ```yaml
 # file: .github/workflows/ci-tests.yml
-# version: 2.0.0
 # guid: ci-tests-workflow
 
 name: CI Tests
@@ -499,7 +495,6 @@ jobs:
 
 ```yaml
 # file: .pre-commit-config.yaml
-# version: 1.0.0
 # guid: pre-commit-configuration
 
 repos:
@@ -619,7 +614,6 @@ repos:
 ```bash
 #!/bin/bash
 # file: scripts/setup-pre-commit.sh
-# version: 1.0.0
 # guid: setup-pre-commit-script
 
 set -euo pipefail
@@ -651,7 +645,6 @@ echo "To skip hooks for a commit, use: git commit --no-verify"
 
 ```yaml
 # file: .github/workflows/test-reports.yml
-# version: 1.0.0
 # guid: test-reports-workflow
 
 name: Test Reports

@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 # file: .github/scripts/docker-security.py
-# version: 1.0.1
 # guid: e2f3g4h5-i6j7-k8l9-m0n1-o2p3q4r5s6t7
-# last-edited: 2026-10-05
 
 """Docker security scanning utilities for matrix build system.
 

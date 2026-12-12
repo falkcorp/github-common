@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-03/t03-part2.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t03-rust-part2-b2c3d4e5-f6g7 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 03 Part 2: Workflow Configuration and Implementation
 
@@ -174,7 +172,6 @@ Open `.github/workflows/release-rust.yml` and update the version on line 2:
 
 ```yaml
 # file: .github/workflows/release-rust.yml
-# version: 1.8.1
 # guid: a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6
 ```
 
@@ -182,7 +179,6 @@ Open `.github/workflows/release-rust.yml` and update the version on line 2:
 
 ```yaml
 # file: .github/workflows/release-rust.yml
-# version: 1.9.0
 # guid: a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6
 ```
 

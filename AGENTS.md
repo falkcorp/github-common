@@ -1,7 +1,5 @@
 <!-- file: AGENTS.md -->
-<!-- version: 4.0.0 -->
 <!-- guid: 2e7c1a4b-5d3f-4b8c-9e1f-7a6b2c3d4e5f -->
-<!-- last-edited: 2026-06-13 -->
 
 # AGENTS.md
 

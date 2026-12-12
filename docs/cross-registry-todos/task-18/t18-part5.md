@@ -688,7 +688,6 @@ Track unit economics by calculating cost per request/transaction.
 ```python
 #!/usr/bin/env python3
 # file: scripts/calculate_cost_per_request.py
-# version: 1.0.0
 # guid: 7c8d9e0f-1a2b-3c4d-5e6f-7a8b9c0d1e2f
 
 """
@@ -846,7 +845,6 @@ Implement proactive budget monitoring with forecasting and alerts.
 ```python
 #!/usr/bin/env python3
 # file: scripts/budget_forecasting.py
-# version: 1.0.0
 # guid: 8d9e0f1a-2b3c-4d5e-6f7a-8b9c0d1e2f3a
 
 """

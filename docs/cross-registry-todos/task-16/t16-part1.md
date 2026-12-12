@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-16/t16-part1.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t16-deployment-automation-part1-y6z7a8b9-c0d1 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 16 Part 1: Kubernetes Deployment Manifests and Configuration
 
@@ -11,7 +9,6 @@
 
 ```yaml
 # file: k8s/base/namespace.yaml
-# version: 1.0.0
 # guid: k8s-namespace
 
 apiVersion: v1
@@ -28,7 +25,6 @@ metadata:
 
 ```yaml
 # file: k8s/base/deployment.yaml
-# version: 1.0.0
 # guid: k8s-deployment
 
 apiVersion: apps/v1
@@ -137,7 +133,6 @@ spec:
 
 ```yaml
 # file: k8s/base/service.yaml
-# version: 1.0.0
 # guid: k8s-service
 
 apiVersion: v1
@@ -167,7 +162,6 @@ spec:
 
 ```yaml
 # file: k8s/base/ingress.yaml
-# version: 1.0.0
 # guid: k8s-ingress
 
 apiVersion: networking.k8s.io/v1
@@ -206,7 +200,6 @@ spec:
 
 ```yaml
 # file: k8s/base/configmap.yaml
-# version: 1.0.0
 # guid: k8s-configmap
 
 apiVersion: v1
@@ -273,7 +266,6 @@ data:
 
 ```yaml
 # file: k8s/base/secret.yaml.template
-# version: 1.0.0
 # guid: k8s-secret-template
 
 apiVersion: v1
@@ -292,7 +284,6 @@ stringData:
 
 ```yaml
 # file: k8s/base/serviceaccount.yaml
-# version: 1.0.0
 # guid: k8s-serviceaccount
 
 apiVersion: v1
@@ -335,7 +326,6 @@ subjects:
 
 ```yaml
 # file: k8s/base/hpa.yaml
-# version: 1.0.0
 # guid: k8s-hpa
 
 apiVersion: autoscaling/v2
@@ -393,7 +383,6 @@ spec:
 
 ```yaml
 # file: k8s/base/pdb.yaml
-# version: 1.0.0
 # guid: k8s-pdb
 
 apiVersion: policy/v1
@@ -412,7 +401,6 @@ spec:
 
 ```yaml
 # file: k8s/base/networkpolicy.yaml
-# version: 1.0.0
 # guid: k8s-networkpolicy
 
 apiVersion: networking.k8s.io/v1
@@ -468,7 +456,6 @@ spec:
 
 ```yaml
 # file: k8s/base/statefulset-postgres.yaml
-# version: 1.0.0
 # guid: k8s-statefulset-postgres
 
 apiVersion: apps/v1
@@ -562,7 +549,6 @@ spec:
 
 ```yaml
 # file: k8s/base/pvc.yaml
-# version: 1.0.0
 # guid: k8s-pvc
 
 apiVersion: v1
@@ -583,7 +569,6 @@ spec:
 
 ```yaml
 # file: k8s/base/kustomization.yaml
-# version: 1.0.0
 # guid: k8s-kustomization-base
 
 apiVersion: kustomize.config.k8s.io/v1beta1

@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-12/t12-part1.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t12-dependency-management-part1-f8g9h0i1-j2k3 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 12: Dependency Management Automation
 
@@ -210,7 +208,6 @@ graph TD
 
 ```toml
 # file: .cargo/config.toml
-# version: 2.0.0
 # guid: cargo-config-dependency-management
 
 [build]
@@ -264,7 +261,6 @@ registry = "sparse+https://index.crates.io/"
 
 ```toml
 # file: deny.toml
-# version: 1.0.0
 # guid: cargo-deny-config
 
 [advisories]
@@ -342,7 +338,6 @@ allow-git = []
 
 ```yaml
 # file: .github/workflows/cargo-audit.yml
-# version: 1.0.0
 # guid: cargo-audit-workflow
 
 name: Cargo Security Audit

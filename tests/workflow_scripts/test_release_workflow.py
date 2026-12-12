@@ -1,7 +1,5 @@
 # file: tests/workflow_scripts/test_release_workflow.py
-# version: 1.1.0
 # guid: 543b49c0-5c64-4cea-a025-76de25f6b324
-# last-edited: 2026-10-16
 
 import argparse
 import json

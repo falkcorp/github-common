@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-01/t01-part5.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t01-yaml-fix-part5-e5f6g7h8-i9j0 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 01 Part 5: Post-Merge Verification and Monitoring
 
@@ -12,7 +10,6 @@
 ```bash
 #!/bin/bash
 # file: scripts/verify-merge.sh
-# version: 1.0.0
 # guid: verify-merge
 
 set -e
@@ -90,7 +87,6 @@ Current restore-keys configuration:
 ```bash
 #!/bin/bash
 # file: scripts/monitor-first-run.sh
-# version: 1.0.0
 # guid: monitor-first-run
 
 set -e
@@ -133,7 +129,6 @@ echo "✅ Workflow monitoring complete"
 ```bash
 #!/bin/bash
 # file: scripts/analyze-cache-performance.sh
-# version: 1.0.0
 # guid: analyze-cache-performance
 
 set -e
@@ -233,7 +228,6 @@ Analyzing cache performance...
 ```bash
 #!/bin/bash
 # file: scripts/setup-cache-monitoring.sh
-# version: 1.0.0
 # guid: setup-cache-monitoring
 
 set -e
@@ -247,7 +241,6 @@ mkdir -p .github/monitoring
 cat > .github/monitoring/cache-stats.sh << 'EOF'
 #!/bin/bash
 # file: .github/monitoring/cache-stats.sh
-# version: 1.0.0
 # guid: cache-stats-monitor
 
 set -e
@@ -305,7 +298,6 @@ echo "Run: .github/monitoring/cache-stats.sh [days]"
 ```bash
 #!/bin/bash
 # file: scripts/daily-cache-report.sh
-# version: 1.0.0
 # guid: daily-cache-report
 
 set -e
@@ -367,7 +359,6 @@ echo "✅ Daily cache report complete"
 ```bash
 #!/bin/bash
 # file: scripts/benchmark-build-times.sh
-# version: 1.0.0
 # guid: benchmark-build-times
 
 set -e
@@ -449,7 +440,6 @@ Max: 942.0s (15.7m)
 ```bash
 #!/bin/bash
 # file: scripts/setup-cache-alerts.sh
-# version: 1.0.0
 # guid: setup-cache-alerts
 
 set -e
@@ -460,7 +450,6 @@ echo "=== Setting Up Cache Alerts ==="
 cat > .github/monitoring/check-cache-health.sh << 'EOF'
 #!/bin/bash
 # file: .github/monitoring/check-cache-health.sh
-# version: 1.0.0
 # guid: check-cache-health
 
 set -e
@@ -507,7 +496,6 @@ Create a GitHub Action to run health checks:
 
 ```yaml
 # file: .github/workflows/cache-health-check.yml
-# version: 1.0.0
 # guid: cache-health-check-workflow
 
 name: Cache Health Check
@@ -563,7 +551,6 @@ jobs:
 ```bash
 #!/bin/bash
 # file: scripts/update-workflow-docs.sh
-# version: 1.0.0
 # guid: update-workflow-docs
 
 set -e

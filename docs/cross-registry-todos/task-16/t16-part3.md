@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-16/t16-part3.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t16-deployment-automation-part3-k8l9m0n1-o2p3 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 16 Part 3: Kustomize Overlays and GitOps with ArgoCD
 
@@ -48,7 +46,6 @@ k8s/
 
 ```yaml
 # file: k8s/overlays/dev/kustomization.yaml
-# version: 1.0.0
 # guid: kustomize-dev
 
 apiVersion: kustomize.config.k8s.io/v1beta1
@@ -102,7 +99,6 @@ secretGenerator:
 
 ```yaml
 # file: k8s/overlays/dev/deployment-patch.yaml
-# version: 1.0.0
 # guid: kustomize-dev-deployment-patch
 
 apiVersion: apps/v1
@@ -132,7 +128,6 @@ spec:
 
 ```yaml
 # file: k8s/overlays/dev/ingress-patch.yaml
-# version: 1.0.0
 # guid: kustomize-dev-ingress-patch
 
 apiVersion: networking.k8s.io/v1
@@ -165,7 +160,6 @@ spec:
 
 ```yaml
 # file: k8s/overlays/staging/kustomization.yaml
-# version: 1.0.0
 # guid: kustomize-staging
 
 apiVersion: kustomize.config.k8s.io/v1beta1
@@ -215,7 +209,6 @@ secretGenerator:
 
 ```yaml
 # file: k8s/overlays/staging/deployment-patch.yaml
-# version: 1.0.0
 # guid: kustomize-staging-deployment-patch
 
 apiVersion: apps/v1
@@ -252,7 +245,6 @@ spec:
 
 ```yaml
 # file: k8s/overlays/staging/resources-patch.yaml
-# version: 1.0.0
 # guid: kustomize-staging-resources-patch
 
 apiVersion: autoscaling/v2
@@ -283,7 +275,6 @@ spec:
 
 ```yaml
 # file: k8s/overlays/production/kustomization.yaml
-# version: 1.0.0
 # guid: kustomize-production
 
 apiVersion: kustomize.config.k8s.io/v1beta1
@@ -349,7 +340,6 @@ secretGenerator:
 
 ```yaml
 # file: k8s/overlays/production/deployment-patch.yaml
-# version: 1.0.0
 # guid: kustomize-production-deployment-patch
 
 apiVersion: apps/v1
@@ -395,7 +385,6 @@ spec:
 
 ```yaml
 # file: k8s/overlays/production/hpa-patch.yaml
-# version: 1.0.0
 # guid: kustomize-production-hpa-patch
 
 apiVersion: autoscaling/v2
@@ -448,7 +437,6 @@ spec:
 
 ```yaml
 # file: k8s/overlays/production/security-patch.yaml
-# version: 1.0.0
 # guid: kustomize-production-security-patch
 
 apiVersion: networking.k8s.io/v1
@@ -506,7 +494,6 @@ spec:
 
 ```yaml
 # file: k8s/overlays/production/affinity-patch.yaml
-# version: 1.0.0
 # guid: kustomize-production-affinity-patch
 
 - op: add
@@ -537,7 +524,6 @@ spec:
 
 ```yaml
 # file: k8s/components/monitoring/kustomization.yaml
-# version: 1.0.0
 # guid: kustomize-component-monitoring
 
 apiVersion: kustomize.config.k8s.io/v1alpha1
@@ -550,7 +536,6 @@ resources:
 
 ```yaml
 # file: k8s/components/monitoring/servicemonitor.yaml
-# version: 1.0.0
 # guid: kustomize-servicemonitor
 
 apiVersion: monitoring.coreos.com/v1
@@ -571,7 +556,6 @@ spec:
 
 ```yaml
 # file: k8s/components/monitoring/prometheusrule.yaml
-# version: 1.0.0
 # guid: kustomize-prometheusrule
 
 apiVersion: monitoring.coreos.com/v1
@@ -611,7 +595,6 @@ spec:
 
 ```yaml
 # file: k8s/components/istio/kustomization.yaml
-# version: 1.0.0
 # guid: kustomize-component-istio
 
 apiVersion: kustomize.config.k8s.io/v1alpha1
@@ -624,7 +607,6 @@ resources:
 
 ```yaml
 # file: k8s/components/istio/virtualservice.yaml
-# version: 1.0.0
 # guid: kustomize-istio-virtualservice
 
 apiVersion: networking.istio.io/v1beta1
@@ -653,7 +635,6 @@ spec:
 
 ```yaml
 # file: k8s/components/istio/destinationrule.yaml
-# version: 1.0.0
 # guid: kustomize-istio-destinationrule
 
 apiVersion: networking.istio.io/v1beta1
@@ -692,7 +673,6 @@ spec:
 
 ```yaml
 # file: argocd/applications/ubuntu-autoinstall-dev.yaml
-# version: 1.0.0
 # guid: argocd-app-dev
 
 apiVersion: argoproj.io/v1alpha1
@@ -736,7 +716,6 @@ spec:
 
 ```yaml
 # file: argocd/applications/ubuntu-autoinstall-staging.yaml
-# version: 1.0.0
 # guid: argocd-app-staging
 
 apiVersion: argoproj.io/v1alpha1
@@ -772,7 +751,6 @@ spec:
 
 ```yaml
 # file: argocd/applications/ubuntu-autoinstall-production.yaml
-# version: 1.0.0
 # guid: argocd-app-production
 
 apiVersion: argoproj.io/v1alpha1
@@ -823,7 +801,6 @@ spec:
 
 ```yaml
 # file: argocd/projects/production.yaml
-# version: 1.0.0
 # guid: argocd-project-production
 
 apiVersion: argoproj.io/v1alpha1

@@ -1,5 +1,4 @@
 # file: .github/actions/security-summary/action.yml
-# version: 1.0.0
 # guid: a1b2c3d4-e5f6-47a8-9b10-c1d2e3f4a5b6
 
 name: 'Security Summary'

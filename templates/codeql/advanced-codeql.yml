@@ -1,5 +1,4 @@
 # file: templates/codeql/advanced-codeql.yml
-# version: 1.0.0
 # guid: 39345513-6299-446c-ab22-422e5af99459
 
 name: ghcommon-advanced-codeql

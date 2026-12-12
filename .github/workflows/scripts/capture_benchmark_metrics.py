@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: .github/workflows/scripts/capture_benchmark_metrics.py
-# version: 1.0.0
 # guid: 0c1d2e3f-4a5b-6789-0abc-def123456789
 
 """Capture benchmark metrics and emit GitHub Actions outputs."""

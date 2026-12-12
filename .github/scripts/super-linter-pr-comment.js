@@ -1,5 +1,4 @@
 // file: .github/scripts/super-linter-pr-comment.js
-// version: 1.0.0
 // guid: 7e2a1b4c-8d3f-4a6b-9c2e-1f2b3c4d5e6f
 
 /**

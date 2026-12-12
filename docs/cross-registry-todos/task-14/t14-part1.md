@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-14/t14-part1.md -->
-<!-- version: 1.1.0 -->
 <!-- guid: t14-documentation-automation-part1-r4s5t6u7-v8w9 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 14: Documentation Generation and Publishing Automation
 
@@ -156,7 +154,6 @@ graph TD
 
 ```toml
 # file: Cargo.toml
-# version: 2.1.0
 # guid: rustdoc-configuration
 
 [package]
@@ -196,7 +193,6 @@ criterion = "0.5"
 
 ````rust
 // file: src/disk_manager.rs
-// version: 1.0.0
 // guid: rustdoc-example
 
 //! Disk management module for creating and managing virtual disks.
@@ -488,7 +484,6 @@ mod tests {
 ```bash
 #!/bin/bash
 # file: scripts/build-docs.sh
-# version: 1.0.0
 # guid: rustdoc-build-script
 
 set -euo pipefail

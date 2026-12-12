@@ -1,7 +1,5 @@
 <!-- file: docs/refactors/workflows/v2/phases/phase-1-ci-modernization.md -->
-<!-- version: 1.1.0 -->
 <!-- guid: e5f6a7b8-c9d0-1e2f-3a4b-5c6d7e8f9a0b -->
-<!-- last-edited: 2026-01-19 -->
 
 # Phase 1: CI Modernization
 
@@ -90,7 +88,6 @@ Create file: `.github/workflows/scripts/ci_workflow.py`
 ```python
 #!/usr/bin/env python3
 # file: .github/workflows/scripts/ci_workflow.py
-# version: 1.0.0
 # guid: f6a7b8c9-d0e1-2f3a-4b5c-6d7e8f9a0b1c
 
 """
@@ -631,7 +628,6 @@ Create file: `.github/workflows/reusable-ci.yml`
 
 ```yaml
 # file: .github/workflows/reusable-ci.yml
-# version: 1.0.0
 # guid: a1b2c3d4-e5f6-7a8b-9c0d-1e2f3a4b5c6d
 
 name: Reusable CI Workflow
@@ -803,7 +799,6 @@ Create file: `.github/workflows/ci.yml`
 
 ```yaml
 # file: .github/workflows/ci.yml
-# version: 2.0.0
 # guid: b2c3d4e5-f6a7-8b9c-0d1e-2f3a4b5c6d7e
 
 name: CI
@@ -938,7 +933,6 @@ Create file: `tests/workflow_scripts/test_ci_workflow.py`
 ```python
 #!/usr/bin/env python3
 # file: tests/workflow_scripts/test_ci_workflow.py
-# version: 1.0.0
 # guid: c3d4e5f6-a7b8-9c0d-1e2f-3a4b5c6d7e8f
 
 """Unit tests for ci_workflow module."""
@@ -1390,7 +1384,6 @@ Create file: `tests/integration/test_ci_workflow_integration.py`
 ```python
 #!/usr/bin/env python3
 # file: tests/integration/test_ci_workflow_integration.py
-# version: 1.0.0
 # guid: d4e5f6a7-b8c9-0d1e-2f3a-4b5c6d7e8f9a
 
 """Integration tests for CI workflow system."""

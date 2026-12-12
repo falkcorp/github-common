@@ -1,5 +1,4 @@
 # file: .github/repositories.txt
-# version: 1.0.1
 # guid: d6e5f4a3-b2c1-0d9e-8f7a-6b5c4d3e2f10
 #
 # List of repositories to receive syncs from ghcommon

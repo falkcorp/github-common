@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-11/t11-part2.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t11-artifact-management-part2-q3r4s5t6-u7v8 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 11 Part 2: Comprehensive Release Workflow Implementation
 
@@ -11,7 +9,6 @@ Create a reusable release workflow that handles all artifact types:
 
 ```yaml
 # file: .github/workflows/reusable-release.yml
-# version: 1.0.0
 # guid: reusable-release-workflow
 
 name: Reusable Release Workflow
@@ -392,7 +389,6 @@ Create `.cliff.toml` for release notes generation:
 
 ```toml
 # file: cliff.toml
-# version: 1.0.0
 # guid: git-cliff-config
 
 [changelog]

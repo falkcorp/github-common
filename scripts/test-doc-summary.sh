@@ -1,6 +1,5 @@
 #!/bin/bash
 # file: scripts/test-doc-summary.sh
-# version: 1.0.0
 # guid: 12345678-1234-5678-9012-123456789abc
 
 # Test script to demonstrate the improved documentation update summary

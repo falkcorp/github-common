@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 # file: .github/scripts/sync-dispatch-events.py
-# version: 1.1.2
 # guid: b2c3d4e5-f6a7-8b9c-0d1e-2f3a4b5c6d7e
-# last-edited: 2026-10-05
 
 """Dispatch repository events to target repositories for synchronization."""
 

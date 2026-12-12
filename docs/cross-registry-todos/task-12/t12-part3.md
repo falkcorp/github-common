@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-12/t12-part3.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t12-dependency-management-part3-h0i1j2k3-l4m5 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 12 Part 3: Go Dependencies and Docker Base Image Management
 
@@ -11,7 +9,6 @@
 
 ```go
 // file: go.mod
-// version: 1.0.0
 // guid: go-module-config
 
 module github.com/jdfalk/ghcommon
@@ -43,7 +40,6 @@ require (
 
 ```yaml
 # file: .github/workflows/go-security-audit.yml
-# version: 1.0.0
 # guid: go-security-audit-workflow
 
 name: Go Security Audit
@@ -241,7 +237,6 @@ jobs:
 
 ```dockerfile
 # file: Dockerfile
-# version: 2.0.0
 # guid: dockerfile-pinned-versions
 
 # syntax=docker/dockerfile:1.4
@@ -308,7 +303,6 @@ CMD ["--help"]
 
 ```yaml
 # file: .github/workflows/docker-base-image-update.yml
-# version: 1.0.0
 # guid: docker-base-image-update-workflow
 
 name: Docker Base Image Updates
@@ -461,7 +455,6 @@ jobs:
 
 ```yaml
 # file: docker-compose.yml
-# version: 1.0.0
 # guid: docker-compose-config
 
 version: '3.9'
@@ -578,7 +571,6 @@ networks:
 
 ```yaml
 # file: .github/workflows/docker-vulnerability-monitoring.yml
-# version: 1.0.0
 # guid: docker-vulnerability-monitoring
 
 name: Docker Image Vulnerability Monitoring

@@ -1,7 +1,5 @@
 # file: requirements.txt
-# version: 1.3.0
 # guid: f7e6d5c4-b3a2-1098-7654-321fedcba987
-# last-edited: 2026-07-16
 
 # Python dependencies for gcommon automation scripts
 

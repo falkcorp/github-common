@@ -1,7 +1,5 @@
 <!-- file: docs/ENHANCED_SCRIPTS_UPDATE.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: 0b2eae8e-30cf-4f6b-a483-854807120e62 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Enhanced Scripts Update Summary
 

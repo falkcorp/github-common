@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-08/t08-part5.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t08-ci-consolidation-part5-f1g2h3i4-j5k6 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 08 Part 5: Result Aggregation & Migration Guide
 
@@ -258,7 +256,6 @@ gh run watch
 
 ```yaml
 # file: .github/repository-config.yml
-# version: 1.0.0
 # guid: repo-config-example
 
 ci:
@@ -298,7 +295,6 @@ ci:
 
 ```yaml
 # file: .github/workflows/ci.yml
-# version: 2.0.0
 # guid: main-ci-workflow
 
 name: CI
@@ -350,7 +346,6 @@ jobs:
 ```bash
 #!/bin/bash
 # file: scripts/verify-ci-migration.sh
-# version: 1.0.0
 # guid: verify-migration-script
 
 echo "=== Verifying CI Migration ==="
@@ -486,7 +481,6 @@ Security scanning includes:
 ```bash
 #!/bin/bash
 # file: scripts/cleanup-old-workflows.sh
-# version: 1.0.0
 # guid: cleanup-old-workflows-script
 
 echo "=== Cleaning Up Old Workflows ==="

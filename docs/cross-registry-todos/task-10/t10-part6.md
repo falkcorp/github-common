@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-10/t10-part6.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t10-security-scanning-part6-e1f2g3h4-i5j6 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 10 Part 6: Policy Enforcement and Completion
 
@@ -12,7 +10,6 @@
 ```bash
 #!/bin/bash
 # file: scripts/setup-branch-protection.sh
-# version: 1.0.0
 # guid: setup-branch-protection
 
 set -e
@@ -49,9 +46,7 @@ Create `SECURITY.md` for each repository:
 
 ```markdown
 <!-- file: SECURITY.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: security-policy -->
-<!-- last-edited: 2026-01-19 -->
 
 # Security Policy
 
@@ -147,7 +142,6 @@ vulnerabilities.
 ```python
 #!/usr/bin/env python3
 # file: scripts/compliance-dashboard.py
-# version: 1.0.0
 # guid: compliance-dashboard
 
 import json
@@ -271,7 +265,6 @@ if __name__ == '__main__':
 
 ```yaml
 # file: .github/workflows/security-metrics.yml
-# version: 1.0.0
 # guid: security-metrics-workflow
 
 name: Security Metrics Collection
@@ -419,7 +412,6 @@ jobs:
 ```bash
 #!/bin/bash
 # file: scripts/security-setup-all-repos.sh
-# version: 1.0.0
 # guid: security-setup-all-repos
 
 set -e

@@ -1,7 +1,5 @@
 <!-- file: .github/instructions/python.instructions.md -->
-<!-- version: 1.6.0 -->
 <!-- guid: 2a5b7c8d-9e1f-4a2b-8c3d-6e9f1a5b7c8d -->
-<!-- last-edited: 2026-02-09 -->
 <!-- DO NOT EDIT: This file is managed centrally in ghcommon repository -->
 <!-- To update: Create an issue/PR in jdfalk/ghcommon -->
 
@@ -33,7 +31,6 @@ description: |
 - Update `setup.py` files to specify `python_requires=">=3.13.0"`
 - Update `.python-version` files to specify `3.13.0` or higher
 - Use `python --version` to verify your installation meets requirements
-- All Python file headers must use version 1.0.0 or higher (following semantic versioning)
 
 ## Dependency Management
 
@@ -86,7 +83,6 @@ Python:
 ```python
 #!/usr/bin/env python3
 # file: path/to/file.py
-# version: 1.0.0
 # guid: 123e4567-e89b-12d3-a456-426614174000
 ```
 

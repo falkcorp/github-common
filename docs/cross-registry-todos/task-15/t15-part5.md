@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-15/t15-part5.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t15-performance-monitoring-part5-m4n5o6p7-q8r9 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 15 Part 5: Performance Testing and Benchmarking Automation
 
@@ -11,7 +9,6 @@
 
 ```javascript
 // file: tests/performance/load/basic-load.js
-// version: 1.0.0
 // guid: k6-basic-load-test
 
 import http from 'k6/http';
@@ -83,7 +80,6 @@ export function handleSummary(data) {
 
 ```javascript
 // file: tests/performance/load/stress-test.js
-// version: 1.0.0
 // guid: k6-stress-test
 
 import http from 'k6/http';
@@ -136,7 +132,6 @@ export default function () {
 
 ```javascript
 // file: tests/performance/load/spike-test.js
-// version: 1.0.0
 // guid: k6-spike-test
 
 import http from 'k6/http';
@@ -170,7 +165,6 @@ export default function () {
 
 ```yaml
 # file: .github/workflows/performance-testing.yml
-# version: 1.0.0
 # guid: workflow-performance-testing
 
 name: Performance Testing
@@ -275,7 +269,6 @@ jobs:
 
 ```rust
 // file: benches/disk_manager_bench.rs
-// version: 1.0.0
 // guid: criterion-disk-manager-bench
 
 use criterion::{black_box, criterion_group, criterion_main, Criterion, BenchmarkId};
@@ -336,7 +329,6 @@ criterion_main!(benches);
 
 ```rust
 // file: benches/iso_manager_bench.rs
-// version: 1.0.0
 // guid: criterion-iso-manager-bench
 
 use criterion::{criterion_group, criterion_main, Criterion, BenchmarkId};
@@ -385,7 +377,6 @@ criterion_main!(benches);
 
 ```toml
 # file: benches/criterion.toml
-# version: 1.0.0
 # guid: criterion-configuration
 
 [criterion]
@@ -412,7 +403,6 @@ output_directory = "target/criterion"
 
 ```yaml
 # file: .github/workflows/benchmarks.yml
-# version: 1.0.0
 # guid: workflow-rust-benchmarks
 
 name: Rust Benchmarks
@@ -470,7 +460,6 @@ jobs:
 
 ```python
 # file: tests/performance/test_benchmarks.py
-# version: 1.0.0
 # guid: pytest-benchmark-tests
 
 import pytest
@@ -569,7 +558,6 @@ class TestConfigPerformance:
 
 ```ini
 # file: pytest.ini
-# version: 1.0.0
 # guid: pytest-benchmark-config
 
 [pytest]
@@ -598,7 +586,6 @@ benchmark_warmup_iterations = 10000
 ```python
 #!/usr/bin/env python3
 # file: scripts/check-performance-thresholds.py
-# version: 1.0.0
 # guid: performance-threshold-checker
 
 import argparse
@@ -739,7 +726,6 @@ if __name__ == '__main__':
 ```python
 #!/usr/bin/env python3
 # file: scripts/export-k6-metrics.py
-# version: 1.0.0
 # guid: k6-prometheus-exporter
 
 import argparse

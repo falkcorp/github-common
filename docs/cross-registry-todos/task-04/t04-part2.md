@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-04/t04-part2.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t04-go-packages-part2-e5f6a7b8-c9d0 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 04 Part 2: Workflow Header and Environment Updates
 
@@ -50,7 +48,6 @@ After the version header, add documentation:
 
 ```yaml
 # file: .github/workflows/release-go.yml
-# version: 2.2.0
 # guid: [keep existing guid]
 #
 # Changes in 2.2.0:

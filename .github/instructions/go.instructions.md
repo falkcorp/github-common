@@ -1,7 +1,5 @@
 <!-- file: .github/instructions/go.instructions.md -->
-<!-- version: 1.13.0 -->
 <!-- guid: 4a5b6c7d-8e9f-1a2b-3c4d-5e6f7a8b9c0d -->
-<!-- last-edited: 2026-08-30 -->
 <!-- DO NOT EDIT: This file is managed centrally in ghcommon repository -->
 <!-- To update: Create an issue/PR in jdfalk/ghcommon -->
 
@@ -551,7 +549,6 @@ All Go files must begin with a standard header as described in the
 
 ```go
 // file: path/to/file.go
-// version: 1.0.0
 // guid: 123e4567-e89b-12d3-a456-426614174000
 ```
 

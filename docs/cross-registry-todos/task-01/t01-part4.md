@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-01/t01-part4.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t01-yaml-fix-part4-d4e5f6g7-h8i9 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 01 Part 4: Git Workflow and Commit Procedures
 
@@ -12,7 +10,6 @@
 ```bash
 #!/bin/bash
 # file: scripts/create-fix-branch.sh
-# version: 1.0.0
 # guid: create-fix-branch
 
 set -e
@@ -62,7 +59,6 @@ fix/yaml-trailing-hyphens
 ```bash
 #!/bin/bash
 # file: scripts/apply-yaml-fix.sh
-# version: 1.0.0
 # guid: apply-yaml-fix
 
 set -e
@@ -246,7 +242,6 @@ Impact: Low risk, cosmetic changes only
 ```bash
 #!/bin/bash
 # file: scripts/stage-yaml-fix.sh
-# version: 1.0.0
 # guid: stage-yaml-fix
 
 set -e
@@ -345,7 +340,6 @@ fi
 ```bash
 #!/bin/bash
 # file: scripts/push-yaml-fix.sh
-# version: 1.0.0
 # guid: push-yaml-fix
 
 set -e
@@ -419,7 +413,6 @@ origin/fix/yaml-trailing-hyphens
 ```bash
 #!/bin/bash
 # file: scripts/create-pr.sh
-# version: 1.0.0
 # guid: create-pr
 
 set -e
@@ -537,7 +530,6 @@ Detailed bullet list with context
 ```bash
 #!/bin/bash
 # file: scripts/monitor-pr-checks.sh
-# version: 1.0.0
 # guid: monitor-pr-checks
 
 set -e
@@ -623,7 +615,6 @@ Testing: yamllint validated, GH Actions syntax checked
 ```bash
 #!/bin/bash
 # file: scripts/cleanup-after-merge.sh
-# version: 1.0.0
 # guid: cleanup-after-merge
 
 set -e

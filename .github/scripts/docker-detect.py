@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 # file: .github/scripts/docker-detect.py
-# version: 1.0.2
 # guid: d1e2f3g4-h5i6-j7k8-l9m0-n1o2p3q4r5s6
-# last-edited: 2026-10-05
 
 """Docker configuration detection script for matrix build system.
 

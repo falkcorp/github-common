@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: scripts/sync-gitignore.py
-# version: 1.0.0
 # guid: 7b2c0e3d-9f81-4a5e-8c2b-1d4f6e9a3c10
 
 """Append (or replace) a managed block of standard ignore patterns in every

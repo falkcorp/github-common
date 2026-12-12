@@ -1,6 +1,5 @@
 #!/bin/bash
 # file: create-version-tags.sh
-# version: 1.0.0
 # guid: a1b2c3d4-e5f6-7g8h-9i0j-1k2l3m4n5o6p
 
 set -euo pipefail

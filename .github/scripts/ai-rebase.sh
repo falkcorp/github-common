@@ -1,6 +1,5 @@
 #!/bin/bash
 # file: .github/scripts/ai-rebase.sh
-# version: 1.0.0
 # guid: a1b2c3d4-e5f6-7890-abcd-123456789012
 
 # AI-powered rebase functionality extracted from reusable workflow

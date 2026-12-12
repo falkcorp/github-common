@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: scripts/sync-labels-fast.py
-# version: 1.0.0
 # guid: f1a2b3c4-d5e6-f7g8-h901-i234567890jk
 
 """Fast label sync using gh CLI"""

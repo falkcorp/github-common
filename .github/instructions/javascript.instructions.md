@@ -1,7 +1,5 @@
 <!-- file: .github/instructions/javascript.instructions.md -->
-<!-- version: 1.2.1 -->
 <!-- guid: 8e7d6c5b-4a3c-2d1e-0f9a-8b7c6d5e4f3a -->
-<!-- last-edited: 2026-01-19 -->
 <!-- DO NOT EDIT: This file is managed centrally in ghcommon repository -->
 <!-- To update: Create an issue/PR in jdfalk/ghcommon -->
 
@@ -89,7 +87,6 @@ JavaScript:
 
 ```js
 // file: path/to/file.js
-// version: 1.0.0
 // guid: 123e4567-e89b-12d3-a456-426614174000
 ```
 

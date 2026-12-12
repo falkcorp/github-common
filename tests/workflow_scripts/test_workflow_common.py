@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: tests/workflow_scripts/test_workflow_common.py
-# version: 1.0.0
 # guid: 4dcbebd7-74dd-4c5f-9442-7ad2c49ea5a6
 
 """Unit tests for workflow_common helpers."""

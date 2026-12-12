@@ -1,5 +1,4 @@
 // file: .github/test-files/test.go
-// version: 1.0.0
 // guid: c8d9e0f1-a2b3-4c5d-6e7f-8a9b0c1d2e3f
 
 package testfiles

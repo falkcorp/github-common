@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-11/t11-part4.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t11-artifact-management-part4-c5d6e7f8-g9h0 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 11 Part 4: System Package Generation and Distribution
 
@@ -9,7 +7,6 @@
 
 ```yaml
 # file: .github/workflows/release-deb.yml
-# version: 1.0.0
 # guid: release-deb-workflow
 
 name: Release Debian Packages
@@ -155,7 +152,6 @@ jobs:
 
 ```yaml
 # file: .github/workflows/release-rpm.yml
-# version: 1.0.0
 # guid: release-rpm-workflow
 
 name: Release RPM Packages
@@ -269,7 +265,6 @@ jobs:
 
 ```yaml
 # file: .github/workflows/release-homebrew.yml
-# version: 1.0.0
 # guid: release-homebrew-workflow
 
 name: Update Homebrew Formula
@@ -372,7 +367,6 @@ jobs:
 
 ```yaml
 # file: .github/workflows/release-appimage.yml
-# version: 1.0.0
 # guid: release-appimage-workflow
 
 name: Release AppImage
@@ -473,7 +467,6 @@ jobs:
 
 ```yaml
 # file: .github/workflows/release-packages.yml
-# version: 1.0.0
 # guid: release-packages-unified
 
 name: Release All Packages

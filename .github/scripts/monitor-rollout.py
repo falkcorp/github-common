@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 # file: .github/scripts/monitor-rollout.py
-# version: 1.1.2
 # guid: 7f1a3b2c-4d5e-6f7a-8b9c-0d1e2f3a4b5c
-# last-edited: 2026-10-05
 
 """Monitor rollout across target repositories.
 

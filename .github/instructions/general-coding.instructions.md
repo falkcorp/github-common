@@ -1,7 +1,5 @@
 <!-- file: .github/instructions/general-coding.instructions.md -->
-<!-- version: 2.2.0 -->
 <!-- guid: 1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d -->
-<!-- last-edited: 2026-01-19 -->
 <!-- DO NOT EDIT: This file is managed centrally in ghcommon repository -->
 <!-- To update: Create an issue/PR in jdfalk/ghcommon -->
 
@@ -35,7 +33,7 @@ Copilot customization.
   `.vscode/copilot/`.
 - **ALWAYS check before doing:** Before creating files, running operations, or executing scripts, always check current state first. Make all scripts and operations idempotent by checking if the desired state already exists before making changes.
 - **USE VS CODE TASKS FIRST:** ALWAYS use VS Code tasks when available instead of manual terminal commands. Tasks provide consistent logging, error handling, and automation. Only fall back to manual commands when no appropriate task exists.
-- **🚨 CRITICAL: Do NOT bump file header versions in normal PRs.** New files get a full header starting at `1.0.0`. Existing headers' `version:` and `last-edited:` lines are updated only as part of a release (see "Version Update Requirements"). A version line every PR rewrites is a merge conflict between any two PRs touching the same file. On a header merge conflict, take the base branch's side.
+- **🚨 CRITICAL: File headers carry `file:` and `guid:` only.** No `version:` and no `last-edited:` line, in any file, in any repo. Git history is the version record (history is linear). Never add a version or date to a header, and drop one if you find it.
 
 For more details and the full system, see
 [copilot-instructions.md](../copilot-instructions.md).
@@ -166,12 +164,23 @@ When creating automation scripts, configuration tools, or data processing utilit
 ## Required File Header (File Identification)
 
 All source, script, and documentation files MUST begin with a standard header
-containing:
+containing exactly two fields:
 
 - The exact relative file path from the repository root (e.g.,
   `# file: path/to/file.py`)
-- The file's semantic version (e.g., `# version: 1.1.0`)
-- The file's GUID (e.g., `# guid: 123e4567-e89b-12d3-a456-426614174000`)
+- The file's GUID, a stable lowercase UUID (e.g.,
+  `# guid: 123e4567-e89b-12d3-a456-426614174000`)
+
+There is **no `version:` line and no `last-edited:` line**. Git history is the
+version record: every repo enforces a linear history, so `git log --follow
+<file>` answers "what changed and when". Version lines were a merge conflict
+between any two PRs touching the same file, and nothing read them.
+
+- **New file:** `file:` plus a fresh guid (`uuidgen | tr A-Z a-z`).
+- **Rename or move:** update `file:`, keep the guid.
+- **Generators** emit the same two fields. Never put a version, date or
+  timestamp in a generated header.
+- **Fragments** (`changelog.d/`, `todo.d/`) stay headerless.
 
 **Header format varies by language/file type:**
 
@@ -179,9 +188,7 @@ containing:
 
   ```markdown
   <!-- file: path/to/file.md -->
-  <!-- version: 1.1.0 -->
   <!-- guid: 123e4567-e89b-12d3-a456-426614174000 -->
-<!-- last-edited: 2026-01-19 -->
   ```
 
 - **Python:**
@@ -189,7 +196,6 @@ containing:
   ```python
   #!/usr/bin/env python3
   # file: path/to/file.py
-  # version: 1.1.0
   # guid: 123e4567-e89b-12d3-a456-426614174000
   ```
 
@@ -197,7 +203,6 @@ containing:
 
   ```go
   // file: path/to/file.go
-  // version: 1.1.0
   // guid: 123e4567-e89b-12d3-a456-426614174000
   ```
 
@@ -205,7 +210,6 @@ containing:
 
   ```js
   // file: path/to/file.js
-  // version: 1.1.0
   // guid: 123e4567-e89b-12d3-a456-426614174000
   ```
 
@@ -214,7 +218,6 @@ containing:
   ```bash
   #!/bin/bash
   # file: path/to/script.sh
-  # version: 1.1.0
   # guid: 123e4567-e89b-12d3-a456-426614174000
   ```
 
@@ -223,7 +226,6 @@ containing:
 
   ```css
   /* file: path/to/file.css */
-  /* version: 1.1.0 */
   /* guid: 123e4567-e89b-12d3-a456-426614174000 */
   ```
 
@@ -231,7 +233,6 @@ containing:
 
   ```r
   # file: path/to/file.R
-  # version: 1.1.0
   # guid: 123e4567-e89b-12d3-a456-426614174000
   ```
 
@@ -240,7 +241,6 @@ containing:
   ```r
   #!/usr/bin/env Rscript
   # file: path/to/script.R
-  # version: 1.1.0
   # guid: 123e4567-e89b-12d3-a456-426614174000
   ```
 
@@ -249,45 +249,23 @@ containing:
 
   ```jsonc
   // file: path/to/file.json
-  // version: 1.1.0
   // guid: 123e4567-e89b-12d3-a456-426614174000
   ```
+
+  (Strict JSON has no comments: use a `"_header": {"file": ..., "guid": ...}`
+  object where the format allows one, otherwise no header.)
 
 - **TOML:**
 
   ```toml
   [section]
   # file: path/to/file.toml
-  # version: 1.1.0
   # guid: 123e4567-e89b-12d3-a456-426614174000
   ```
 
   (Header must be inside a section as TOML doesn't support top-level comments)
 
 **All files must include this header in the correct format for their type.**
-
-## Version Update Requirements
-
-**Header versions are bumped only at release, never in a normal PR.** New
-files start at `1.0.0`. When a release is cut, every file changed since the
-previous release gets one bump (automated where the repo has it, e.g.
-audiobook-organizer's `scripts/bump_release_headers.py`), using:
-
-- **Patch version** (x.y.Z): Bug fixes, typos, minor formatting changes
-- **Minor version** (x.Y.z): New features, significant content additions,
-  template changes
-- **Major version** (X.y.z): Breaking changes, structural overhauls, format
-  changes
-
-**Examples:**
-
-- Fix typo: `1.2.3` → `1.2.4`
-- Add new section: `1.2.3` → `1.3.0`
-- Change template structure: `1.2.3` → `2.0.0`
-
-**This applies to all files with version headers including documentation,
-templates, and configuration files.** Tools (changelog/TODO collectors,
-generators) must not bump headers outside the release either.
 
 ## VS Code Tasks Implementation Details
 

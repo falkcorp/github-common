@@ -1,13 +1,11 @@
 #!/usr/bin/env python3
 # file: scripts/update_instructions_ignore_blocks.py
-# version: 1.0.1
 # guid: 7f3c9a3e-1b2c-4d5e-8f90-abc123def456
 
 """Batch-update .github/instructions/*.instructions.md files across repositories to:
 1) Wrap the YAML frontmatter (applyTo/description) block with ignore markers:
    <!-- prettier-ignore-start --> / <!-- prettier-ignore-end -->
    <!-- markdownlint-disable --> / <!-- markdownlint-enable -->
-2) Bump the version header (HTML comment: <!-- version: x.y.z -->) by a patch version.
 
 Safety:
 - Skips files already wrapped (detects 'prettier-ignore-start' near frontmatter)
@@ -34,17 +32,6 @@ WORKSPACE_REPOS = [
 
 # Base path to the local workspace repositories (use environment variable or detect from script location)
 ROOT = Path(os.getenv("REPO_BASE_DIR", Path(__file__).parent.parent.parent.resolve()))
-
-
-def bump_version_header(text: str) -> tuple[str, bool]:
-    """Bump <!-- version: x.y.z --> to x.y.(z+1). Returns (new_text, changed)."""
-    m = re.search(r"(<!--\s*version:\s*)(\d+)\.(\d+)\.(\d+)(\s*-->)", text)
-    if not m:
-        return text, False
-    major, minor, patch = int(m.group(2)), int(m.group(3)), int(m.group(4))
-    new = f"{m.group(1)}{major}.{minor}.{patch + 1}{m.group(5)}"
-    start, end = m.span()
-    return text[:start] + new + text[end:], True
 
 
 def already_wrapped(lines: list[str], fm_start_idx: int) -> bool:
@@ -101,9 +88,6 @@ def process_file(path: Path) -> bool:
     changed_any = False
     new_txt, fm_changed = wrap_frontmatter(txt)
     if fm_changed:
-        changed_any = True
-    new_txt, ver_changed = bump_version_header(new_txt)
-    if ver_changed:
         changed_any = True
     if changed_any:
         path.write_text(new_txt, encoding="utf-8")

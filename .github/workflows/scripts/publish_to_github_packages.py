@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: .github/workflows/scripts/publish_to_github_packages.py
-# version: 1.0.0
 # guid: 56c78875-9e49-4f08-bfab-3a6d6a327f65
 
 """Publish build artifacts to GitHub Packages as generic packages."""

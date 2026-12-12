@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-13/t13-part1.md -->
-<!-- version: 1.1.0 -->
 <!-- guid: t13-testing-automation-part1-l4m5n6o7-p8q9 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 13: Testing and Quality Assurance Automation
 
@@ -205,7 +203,6 @@ graph TD
 
 ```toml
 # file: Cargo.toml
-# version: 2.0.0
 # guid: cargo-test-configuration
 
 [package]
@@ -253,7 +250,6 @@ lto = true
 
 ```rust
 // file: src/disk_manager.rs (example)
-// version: 1.0.0
 // guid: rust-unit-test-example
 
 use anyhow::Result;
@@ -366,7 +362,6 @@ mod tests {
 
 ```rust
 // file: tests/integration_test.rs
-// version: 1.0.0
 // guid: rust-integration-test
 
 use ubuntu_autoinstall_agent::{DiskManager, IsoManager, QemuUtils};
@@ -433,7 +428,6 @@ async fn test_async_operations() {
 
 ```rust
 // file: tests/property_tests.rs
-// version: 1.0.0
 // guid: rust-property-test
 
 use proptest::prelude::*;

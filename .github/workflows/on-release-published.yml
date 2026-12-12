@@ -1,5 +1,4 @@
 # file: .github/workflows/on-release-published.yml
-# version: 1.0.0
 # guid: on-release-pub-2026-03-27
 
 name: On Release Published

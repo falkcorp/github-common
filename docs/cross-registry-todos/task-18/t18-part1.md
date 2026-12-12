@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-18/t18-part1.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t18-final-integration-part1-q7r8s9t0-u1v2 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 18 Part 1: Final Integration Overview
 
@@ -97,7 +95,6 @@ graph TD
 
 ```yaml
 # file: docs/integration/data-flow.yaml
-# version: 1.0.0
 # guid: system-data-flow
 
 data_flows:
@@ -198,7 +195,6 @@ data_flows:
 
 ```rust
 // file: docs/integration/dependencies.rs
-// version: 1.0.0
 // guid: service-dependencies
 
 use std::collections::HashMap;
@@ -370,7 +366,6 @@ impl ServiceDependencyMap {
 
 ```python
 # file: tests/integration/test_end_to_end.py
-# version: 1.0.0
 # guid: e2e-integration-tests
 
 import pytest

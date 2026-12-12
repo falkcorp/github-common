@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: scripts/duplicate_cleanup.py
-# version: 1.0.0
 # guid: a7b8c9d0-e1f2-3456-7890-abcdef123456
 """Advanced Duplicate Issue Cleanup Manager
 

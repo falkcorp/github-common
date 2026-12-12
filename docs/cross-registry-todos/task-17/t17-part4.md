@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-17/t17-part4.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t17-observability-logging-part4-y9z0a1b2-c3d4 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 17 Part 4: Log Aggregation Infrastructure
 
@@ -11,7 +9,6 @@
 
 ```yaml
 # file: config/loki/loki-config.yaml
-# version: 1.0.0
 # guid: loki-configuration
 
 auth_enabled: false
@@ -109,7 +106,6 @@ query_range:
 
 ```yaml
 # file: k8s/loki/deployment.yaml
-# version: 1.0.0
 # guid: loki-k8s-deployment
 
 apiVersion: v1
@@ -210,7 +206,6 @@ spec:
 
 ```yaml
 # file: config/promtail/promtail-config.yaml
-# version: 1.0.0
 # guid: promtail-configuration
 
 server:
@@ -345,7 +340,6 @@ scrape_configs:
 
 ```yaml
 # file: k8s/promtail/daemonset.yaml
-# version: 1.0.0
 # guid: promtail-k8s-daemonset
 
 apiVersion: v1
@@ -460,7 +454,6 @@ spec:
 
 ```yaml
 # file: config/elasticsearch/elasticsearch.yml
-# version: 1.0.0
 # guid: elasticsearch-configuration
 
 cluster.name: 'logging-cluster'
@@ -529,7 +522,6 @@ indices.lifecycle.policies:
 
 ```ruby
 # file: config/logstash/pipeline/logs.conf
-# version: 1.0.0
 # guid: logstash-pipeline
 
 input {
@@ -662,7 +654,6 @@ output {
 
 ```yaml
 # file: config/kibana/kibana.yml
-# version: 1.0.0
 # guid: kibana-configuration
 
 server.name: kibana

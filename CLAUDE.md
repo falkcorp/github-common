@@ -1,7 +1,5 @@
 <!-- file: CLAUDE.md -->
-<!-- version: 3.4.0 -->
 <!-- guid: 3c4d5e6f-7a8b-9c0d-1e2f-3a4b5c6d7e8f -->
-<!-- last-edited: 2026-08-19 -->
 
 # CLAUDE.md
 
@@ -37,8 +35,8 @@ Key files:
 This repository uses direct-edit documentation workflow:
 
 - Edit documentation directly in target files
-- Do not bump version headers in normal PRs; headers are bumped only at release
-  (new files start at 1.0.0)
+- File headers carry `file:` and `guid:` only; no `version:` or `last-edited:`
+  lines (git history is the version record)
 - Do not use legacy doc-update scripts (create-doc-update.sh,
   doc_update_manager.py)
 - Follow semantic versioning for version numbers

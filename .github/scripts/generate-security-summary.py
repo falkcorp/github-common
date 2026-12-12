@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 # file: .github/scripts/generate-security-summary.py
-# version: 1.0.1
 # guid: sec-sum-gen-2025-12-07
-# last-edited: 2026-10-05
 
 """Generate security scan summary for GitHub Actions.
 

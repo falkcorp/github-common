@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: tests/workflow_scripts/test_publish_to_github_packages.py
-# version: 1.0.0
 # guid: 6e77a1f8-5c76-41a8-9e3c-9f89cb237a9f
 
 """Tests for publish_to_github_packages workflow helper."""

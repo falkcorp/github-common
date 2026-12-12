@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: tests/workflow_scripts/test_docs_workflow.py
-# version: 1.0.0
 # guid: 2f3a4b5c-6d7e-8f90-a1b2-c3d4e5f60718
 
 """Tests for docs_workflow helper module."""

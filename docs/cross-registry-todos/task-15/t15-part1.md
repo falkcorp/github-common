@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-15/t15-part1.md -->
-<!-- version: 1.1.0 -->
 <!-- guid: t15-performance-monitoring-part1-q4r5s6t7-u8v9 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 15 Part 1: Performance Monitoring and Profiling Strategy
 
@@ -101,7 +99,6 @@ graph TD
 
 ```toml
 # file: Cargo.toml (excerpt)
-# version: 1.0.0
 # guid: rust-metrics-dependencies
 
 [dependencies]
@@ -128,7 +125,6 @@ criterion = { version = "0.5", features = ["html_reports"] }
 
 ```rust
 // file: src/metrics.rs
-// version: 1.0.0
 // guid: rust-metrics-implementation
 
 use prometheus::{
@@ -290,7 +286,6 @@ mod tests {
 
 ```rust
 // file: src/tracing.rs
-// version: 1.0.0
 // guid: rust-tracing-implementation
 
 use opentelemetry::{
@@ -437,7 +432,6 @@ struct Error;
 ```python
 #!/usr/bin/env python3
 # file: src/metrics.py
-# version: 1.0.0
 # guid: python-metrics-implementation
 
 """

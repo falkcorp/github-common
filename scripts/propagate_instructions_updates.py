@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: scripts/propagate_instructions_updates.py
-# version: 1.0.0
 # guid: 9b8a7c6d-5e4f-3a2b-1c9d-8e7f6a5b4c3d
 
 """Propagate updated general coding instructions from ghcommon to all repositories.

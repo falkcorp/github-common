@@ -1,6 +1,5 @@
 #!/bin/bash
 # file: .github/scripts/ci-status.sh
-# version: 1.0.0
 # guid: 9e1a2b3c-4d5e-6f7a-8b9c-0d1e2f3a4b5c
 
 # Standard output/status functions for CI workflows

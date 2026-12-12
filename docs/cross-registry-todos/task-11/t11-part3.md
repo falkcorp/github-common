@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-11/t11-part3.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t11-artifact-management-part3-w9x0y1z2-a3b4 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 11 Part 3: Container Image Release Automation
 
@@ -9,7 +7,6 @@
 
 ````yaml
 # file: .github/workflows/release-docker.yml
-# version: 1.0.0
 # guid: release-docker-workflow
 
 name: Release Docker Images
@@ -217,7 +214,6 @@ jobs:
 
 ```dockerfile
 # file: Dockerfile
-# version: 1.0.0
 # guid: dockerfile-multiarch
 
 # Build stage
@@ -292,7 +288,6 @@ ENTRYPOINT ["/usr/local/bin/app"]
 
 ```yaml
 # file: docker-compose.yml
-# version: 1.0.0
 # guid: docker-compose
 
 version: '3.8'
@@ -336,7 +331,6 @@ networks:
 
 ```yaml
 # file: .github/workflows/cleanup-old-images.yml
-# version: 1.0.0
 # guid: cleanup-old-images-workflow
 
 name: Cleanup Old Container Images
@@ -430,7 +424,6 @@ jobs:
 ```bash
 #!/bin/bash
 # file: scripts/verify-container-release.sh
-# version: 1.0.0
 # guid: verify-container-release
 
 set -e

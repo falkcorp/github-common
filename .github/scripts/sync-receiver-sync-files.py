@@ -2,9 +2,7 @@
 # file: .github/scripts/sync-receiver-sync-files.py
 #!/usr/bin/env python3
 # file: .github/scripts/sync-receiver-sync-files.py
-# version: 3.0.1
 # guid: 8d9e1f2a-3b4c-5d6e-7f8a-9b0c1d2e3f4a
-# last-edited: 2026-10-05
 
 """Sync receiver script for copying files from ghcommon to target repositories.
 

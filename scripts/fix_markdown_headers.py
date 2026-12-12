@@ -1,13 +1,12 @@
 #!/usr/bin/env python3
 # file: scripts/fix_markdown_headers.py
-# version: 1.0.4
 # guid: 2f6a7b8c-1d2e-4f3a-9b5c-6d7e8f9a0b1c
 
 """Find and fix markdown header metadata that uses heading syntax instead of comments.
 
 This script scans all git repositories under ~/repos/github.com/jdfalk for markdown
 files whose metadata headers are written with leading '#' (e.g., '# file: ...').
-It converts those headers to HTML comments, bumps the version patch, removes
+It converts those headers to HTML comments (file and guid only), removes
 markdownlint MD025 disable markers, and can optionally create a branch, commit,
 push, and open a PR for each affected repository.
 
@@ -28,9 +27,8 @@ from dataclasses import dataclass
 from pathlib import Path
 
 BASE_DIR = Path.home() / "repos" / "github.com" / "jdfalk"
-HEADER_KEYS = ("file", "version", "guid")
+HEADER_KEYS = ("file", "guid")
 MDLINT_DISABLE_PATTERN = re.compile(r"markdownlint-(disable|enable).*MD025", re.IGNORECASE)
-VERSION_RE = re.compile(r"(\d+)\.(\d+)\.(\d+)")
 
 
 @dataclass
@@ -47,14 +45,6 @@ class RepoResult:
     branch: str | None = None
     base_branch: str | None = None
     pr_url: str | None = None
-
-
-def bump_patch(version: str) -> str:
-    match = VERSION_RE.fullmatch(version.strip())
-    if not match:
-        return version
-    major, minor, patch = map(int, match.groups())
-    return f"{major}.{minor}.{patch + 1}"
 
 
 def normalize_header(lines: list[str]) -> tuple[list[str], bool]:
@@ -84,7 +74,6 @@ def normalize_header(lines: list[str]) -> tuple[list[str], bool]:
         break
 
     if header and all(k in header for k in HEADER_KEYS):
-        header["version"] = bump_patch(header["version"])
         output.extend([f"<!-- {k}: {header[k]} -->\n" for k in HEADER_KEYS])
         # skip over consumed lines
         lines = lines[idx:]

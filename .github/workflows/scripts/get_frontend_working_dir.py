@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: .github/workflows/scripts/get_frontend_working_dir.py
-# version: 1.0.0
 # guid: 1234abcd-56ef-78ab-90cd-ef1234567890
 
 """Determine frontend working directory from repository config."""

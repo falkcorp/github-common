@@ -1,6 +1,5 @@
 #!/usr/bin/env bash
 # file: scripts/setup-ci-app.sh
-# version: 1.1.0
 # guid: 7e4a8c92-3b1f-4e5d-9a2c-6f8e1b3d4a7c
 #
 # One-shot GitHub App creator for jdfalk CI plumbing.

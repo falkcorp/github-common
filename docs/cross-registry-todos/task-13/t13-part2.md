@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-13/t13-part2.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t13-testing-automation-part2-m4n5o6p7-q8r9 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 13 Part 2: Python and JavaScript Testing Automation
 
@@ -11,7 +9,6 @@
 
 ```toml
 # file: pyproject.toml
-# version: 2.1.0
 # guid: python-test-configuration
 
 [build-system]
@@ -100,7 +97,6 @@ directory = "htmlcov"
 ```python
 #!/usr/bin/env python3
 # file: tests/test_workflow_debugger.py
-# version: 1.0.0
 # guid: python-unit-test-example
 
 """Unit tests for workflow_debugger.py"""
@@ -346,7 +342,6 @@ class TestWorkflowDebuggerProperties:
 ```python
 #!/usr/bin/env python3
 # file: tests/test_async_operations.py
-# version: 1.0.0
 # guid: python-async-test-example
 
 """Async operation tests"""
@@ -420,7 +415,6 @@ class TestAsyncAPIClient:
 
 ```typescript
 // file: vitest.config.ts
-// version: 1.0.0
 // guid: vitest-configuration
 
 import { defineConfig } from 'vitest/config';
@@ -474,7 +468,6 @@ export default defineConfig({
 
 ```typescript
 // file: tests/workflow-parser.test.ts
-// version: 1.0.0
 // guid: javascript-unit-test-example
 
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
@@ -641,7 +634,6 @@ describe('WorkflowParser with Mocks', () => {
 
 ```typescript
 // file: tests/WorkflowStatus.test.tsx
-// version: 1.0.0
 // guid: react-component-test-example
 
 import { describe, it, expect, vi } from 'vitest';

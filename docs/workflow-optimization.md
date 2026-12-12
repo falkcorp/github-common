@@ -652,7 +652,6 @@ additional guidance.
 
 ```yaml
 # file: .github/workflows/reusable-ci.yml
-# version: 1.1.0
 # guid: reusable-ci-2025-09-24-core-workflow
 
 name: Reusable CI Workflow
@@ -1712,7 +1711,6 @@ if __name__ == "__main__":
 
 ```yaml
 # file: .github/workflows/reusable-release.yml
-# version: 2.6.0
 # guid: 7b8c9d0e-1f2a-3b4c-5d6e-7f8a9b0c1d2e
 
 name: Reusable Release Coordinator

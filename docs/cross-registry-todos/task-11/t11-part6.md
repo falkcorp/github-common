@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-11/t11-part6.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t11-artifact-management-part6-e7f8g9h0-i1j2 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 11 Part 6: Release Automation Best Practices and Completion
 
@@ -9,7 +7,6 @@
 
 ```python
 # file: scripts/release-metrics.py
-# version: 1.0.0
 # guid: release-metrics-script
 
 """
@@ -269,7 +266,6 @@ if __name__ == "__main__":
 
 ```yaml
 # file: .github/workflows/generate-release-notes.yml
-# version: 1.0.0
 # guid: generate-release-notes-workflow
 
 name: Generate Release Notes
@@ -411,7 +407,6 @@ jobs:
 ````markdown
 # file: docs/RELEASE_AUTOMATION.md
 
-# version: 1.0.0
 
 # guid: release-automation-docs
 

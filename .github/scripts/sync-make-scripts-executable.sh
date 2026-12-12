@@ -1,6 +1,5 @@
 #!/bin/bash
 # file: .github/scripts/sync-make-scripts-executable.sh
-# version: 1.0.0
 # guid: c9d0e1f2-a3b4-5c6d-7e8f-9a0b1c2d3e4f
 
 set -euo pipefail

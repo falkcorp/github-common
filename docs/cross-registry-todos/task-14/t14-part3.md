@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-14/t14-part3.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t14-documentation-automation-part3-t4u5v6w7-x8y9 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 14 Part 3: Documentation Sites and Changelog Automation
 
@@ -11,7 +9,6 @@
 
 ```toml
 # file: book.toml
-# version: 1.0.0
 # guid: mdbook-configuration
 
 [book]
@@ -79,9 +76,7 @@ create-missing = true
 
 ```markdown
 <!-- file: docs/src/SUMMARY.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: mdbook-summary -->
-<!-- last-edited: 2026-01-19 -->
 
 # Summary
 
@@ -148,7 +143,6 @@ create-missing = true
 
 ```yaml
 # file: mkdocs.yml
-# version: 1.0.0
 # guid: mkdocs-configuration
 
 site_name: ghcommon Documentation
@@ -339,7 +333,6 @@ nav:
 
 ```toml
 # file: cliff.toml
-# version: 1.0.0
 # guid: git-cliff-configuration
 
 [changelog]
@@ -437,7 +430,6 @@ repo = "ghcommon"
 
 ```yaml
 # file: .github/workflows/changelog.yml
-# version: 1.0.0
 # guid: changelog-workflow
 
 name: Generate Changelog
@@ -530,7 +522,6 @@ jobs:
 ```python
 #!/usr/bin/env python3
 # file: scripts/update-readme-badges.py
-# version: 1.0.0
 # guid: readme-badge-generator
 
 """
@@ -671,7 +662,6 @@ if __name__ == '__main__':
 
 ```yaml
 # file: .github/workflows/link-checker.yml
-# version: 1.0.0
 # guid: link-checker-workflow
 
 name: Check Documentation Links

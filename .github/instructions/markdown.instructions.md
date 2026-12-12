@@ -1,7 +1,5 @@
 <!-- file: .github/instructions/markdown.instructions.md -->
-<!-- version: 1.3.0 -->
 <!-- guid: e2f8a5b1-9c4d-4e2f-8a5b-4d9c8a5b1e2f -->
-<!-- last-edited: 2026-07-16 -->
 <!-- DO NOT EDIT: This file is managed centrally in ghcommon repository -->
 <!-- To update: Create an issue/PR in jdfalk/ghcommon -->
 
@@ -115,7 +113,5 @@ Markdown:
 
 ```markdown
 <!-- file: path/to/file.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: 123e4567-e89b-12d3-a456-426614174000 -->
-<!-- last-edited: 2026-01-19 -->
 ```

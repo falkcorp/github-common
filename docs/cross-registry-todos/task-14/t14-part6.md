@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-14/t14-part6.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t14-documentation-automation-part6-k9l0m1n2-o3p4 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 14 Part 6: Documentation Best Practices and Completion
 
@@ -10,7 +8,6 @@
 `````markdown
 # file: DOCUMENTATION.md
 
-# version: 1.0.0
 
 # guid: documentation-guide
 
@@ -386,7 +383,6 @@ Follow these conventions:
 
 ```makefile
 # file: Makefile.docs
-# version: 1.0.0
 # guid: documentation-makefile
 
 .PHONY: docs docs-rust docs-python docs-js docs-guide docs-serve docs-clean
@@ -455,7 +451,6 @@ docs-watch:
 
 ```yaml
 # file: .github/workflows/docs-maintenance.yml
-# version: 1.0.0
 # guid: docs-maintenance-workflow
 
 name: Documentation Maintenance

@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 # file: .github/scripts/sync-release-build-artifacts.py
-# version: 1.0.1
 # guid: f2a3b4c5-d6e7-8f9a-0b1c-2d3e4f5a6b7c
-# last-edited: 2026-10-05
 
 """Build Artifacts Script.
 

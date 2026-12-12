@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-15/t15-part4.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t15-performance-monitoring-part4-i9j0k1l2-m3n4 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 15 Part 4: Grafana Dashboards and Visualization
 
@@ -11,7 +9,6 @@
 
 ```yaml
 # file: configs/grafana/provisioning/datasources/prometheus.yml
-# version: 1.0.0
 # guid: grafana-datasource-prometheus
 
 apiVersion: 1
@@ -43,7 +40,6 @@ datasources:
 
 ```yaml
 # file: configs/grafana/provisioning/dashboards/default.yml
-# version: 1.0.0
 # guid: grafana-dashboard-provisioning
 
 apiVersion: 1

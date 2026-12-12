@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: scripts/create-module-tags.py
-# version: 1.0.0
 # guid: a1b2c3d4-e5f6-7a8b-9c0d-1e2f3a4b5c6d
 
 """Create module-specific Git tags for Go SDK packages.

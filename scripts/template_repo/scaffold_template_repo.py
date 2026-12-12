@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: scripts/template_repo/scaffold_template_repo.py
-# version: 1.7.0
 # guid: 7f2d3a2e-4b5c-8d9e-0f1a-2b3c4d5e6f70
 
 """Scaffold a minimal, public-safe template repository to a target directory.
@@ -77,7 +76,6 @@ limitations under the License.
 
 
 README_TEMPLATE = """<!-- file: README.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: 0f0e0d0c-0b0a-0908-0706-050403020100 -->
 
 # {name}
@@ -95,7 +93,6 @@ This project is licensed under the {license} license. See [LICENSE](LICENSE).
 """
 
 CODE_OF_CONDUCT = """<!-- file: CODE_OF_CONDUCT.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: 11112222-3333-4444-5555-666677778888 -->
 
 # Code of Conduct
@@ -105,7 +102,6 @@ supportive. For issues, contact the maintainers via GitHub issues.
 """
 
 CONTRIBUTING = """<!-- file: CONTRIBUTING.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: 9999aaaa-bbbb-4ccc-8ddd-eeeeffff0000 -->
 
 # Contributing
@@ -119,7 +115,6 @@ We welcome contributions! Please:
 """
 
 SECURITY = """<!-- file: SECURITY.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: 12345678-90ab-cdef-1234-567890abcdef -->
 
 # Security Policy
@@ -129,7 +124,6 @@ workflow on GitHub. Do not open public issues for vulnerabilities.
 """
 
 GITIGNORE = """# file: .gitignore
-# version: 1.0.0
 # guid: 0a1b2c3d-4e5f-6071-8293-a4b5c6d7e8f9
 
 # General
@@ -153,7 +147,6 @@ def render_ci_yaml(include_go: bool, include_python: bool) -> str:
     Always includes Super Linter job; conditionally adds Go/Python test jobs.
     """
     header = """# file: .github/workflows/ci.yml
-# version: 1.1.1
 # guid: bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb
 """
 
@@ -266,7 +259,6 @@ CODEOWNERS = """* @OWNER_USERNAME
 # -------------------------
 
 EDITORCONFIG = """# file: .editorconfig
-# version: 1.0.0
 # guid: 11111111-1111-4111-8111-111111111111
 
 root = true
@@ -287,7 +279,6 @@ indent_style = tab
 """
 
 PRETTIERRC_YAML = """# file: .prettierrc.yaml
-# version: 1.0.0
 # guid: 22222222-2222-4222-8222-222222222222
 
 printWidth: 100
@@ -302,7 +293,6 @@ proseWrap: always
 """
 
 ESLINTRC_YML = """# file: .eslintrc.yml
-# version: 1.0.0
 # guid: 33333333-3333-4333-8333-333333333333
 
 env:
@@ -322,7 +312,6 @@ rules:
 """
 
 MARKDOWNLINT_YAML = """# file: .markdownlint.yaml
-# version: 1.0.0
 # guid: 44444444-4444-4444-8444-444444444444
 
 default: true
@@ -332,7 +321,6 @@ MD025: false # multiple H1 allowed in some docs
 """
 
 YAMLLINT_YAML = """# file: .yamllint.yml
-# version: 1.0.0
 # guid: 55555555-5555-4555-8555-555555555555
 
 extends: default
@@ -346,7 +334,6 @@ rules:
 """
 
 GOLANGCI_YML = """# file: .golangci.yml
-# version: 1.0.0
 # guid: 66666666-6666-4666-8666-666666666666
 
 run:
@@ -368,7 +355,6 @@ issues:
 """
 
 FLAKE8 = """# file: .flake8
-# version: 1.0.0
 # guid: 77777777-7777-4777-8777-777777777777
 
 [flake8]
@@ -381,7 +367,6 @@ extend-ignore = E203,W503
 # -------------------------
 
 COPILOT_INSTRUCTIONS_MD = """<!-- file: .github/copilot-instructions.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: 4d5e6f7a-8b9c-0d1e-2f3a-4b5c6d7e8f9a -->
 
 # Copilot/AI Agent Coding Instructions System
@@ -403,7 +388,6 @@ documentation, and workflow instructions.
 """
 
 GENERAL_CODING_INSTRUCTIONS_MD = """<!-- file: .github/instructions/general-coding.instructions.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: 1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d -->
 
 <!-- prettier-ignore-start -->
@@ -436,7 +420,6 @@ containing file path, version, and GUID as comments.
 """
 
 AGENTS_POINTER = """<!-- file: AGENTS.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: 2e7c1a4b-5d3f-4b8c-9e1f-7a6b2c3d4e5f -->
 
 # AGENTS.md
@@ -454,7 +437,6 @@ AGENTS_POINTER = """<!-- file: AGENTS.md -->
 # -------------------------
 
 COMMIT_MESSAGES_MD = """<!-- file: .github/commit-messages.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: 88888888-8888-4888-8888-888888888888 -->
 
 # Conventional Commit Message Guidelines
@@ -468,7 +450,6 @@ Common types: feat, fix, docs, style, refactor, test, chore, perf, ci, build, re
 """
 
 PULL_REQUEST_DESCRIPTIONS_MD = """<!-- file: .github/pull-request-descriptions.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: 99999999-9999-4999-8999-999999999999 -->
 
 # Pull Request Description Guidelines
@@ -489,7 +470,6 @@ See examples and best practices in this file.
 """
 
 TEST_GENERATION_MD = """<!-- file: .github/test-generation.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa -->
 
 # Test Generation Guidelines
@@ -663,7 +643,6 @@ def plan_go_overlay(opts: Options) -> list[tuple[Path, str]]:
     mod = f"// file: go.mod\n// version: 1.0.0\n// guid: c1e1c1e1-1111-4111-8111-c1e1c1e1c1e1\n\nmodule {module_path(opts)}\n\ngo 1.22\n"
 
     hello_go = """// file: internal/hello/hello.go
-// version: 1.0.0
 // guid: d2e2d2e2-2222-4222-8222-d2e2d2e2d2e2
 
 package hello
@@ -678,7 +657,6 @@ func Greet(name string) string {
 """
 
     hello_test = """// file: internal/hello/hello_test.go
-// version: 1.0.0
 // guid: e3e3e3e3-3333-4333-8333-e3e3e3e3e3e3
 
 package hello
@@ -705,7 +683,6 @@ func TestGreet(t *testing.T) {
 def plan_python_overlay(opts: Options) -> list[tuple[Path, str]]:
     root = opts.target_dir
     req = """# file: requirements-dev.txt
-# version: 1.0.0
 # guid: f4f4f4f4-4444-4444-8444-f4f4f4f4f4f4
 
 pytest>=7,<9
@@ -713,7 +690,6 @@ pytest>=7,<9
 
     sample_py = """#!/usr/bin/env python3
 # file: pkg/sample.py
-# version: 1.0.0
 # guid: a5a5a5a5-5555-4555-8555-a5a5a5a5a5a5
 
 def add(a: int, b: int) -> int:
@@ -722,7 +698,6 @@ def add(a: int, b: int) -> int:
 """
 
     test_py = """# file: tests/test_sample.py
-# version: 1.0.0
 # guid: b6b6b6b6-6666-4666-8666-b6b6b6b6b6b6
 
 import os
@@ -749,7 +724,6 @@ def test_add():
 
 def render_dependabot_yaml(opts: Options) -> str:
     header = """# file: .github/dependabot.yml
-# version: 1.0.0
 # guid: abcdabcd-abcd-4abc-8abc-abcdabcdabcd
 """
     lines = [
@@ -783,7 +757,6 @@ def plan_release_workflows(opts: Options) -> list[tuple[Path, str]]:
 
     if opts.with_go:
         go_rel = """# file: .github/workflows/release-go.yml
-# version: 1.0.0
 # guid: c7c7c7c7-7777-4777-8777-c7c7c7c7c7c7
 
 name: Release (Go)
@@ -821,7 +794,6 @@ jobs:
 
     if opts.with_python:
         py_rel = """# file: .github/workflows/release-python.yml
-# version: 1.0.0
 # guid: d8d8d8d8-8888-4888-8888-d8d8d8d8d8d8
 
 name: Release (Python)
@@ -854,7 +826,6 @@ jobs:
         out.append((root / ".github" / "workflows" / "release-python.yml", py_rel))
 
     readme = """# file: .github/workflows/README.md
-# version: 1.0.0
 # guid: e9e9e9e9-9999-4999-8999-e9e9e9e9e9e9
 
 # Release Workflows
@@ -874,7 +845,6 @@ Disable or delete workflows you don't need.
 
 def render_changelog(opts: Options) -> str:
     return f"""<!-- file: CHANGELOG.md -->
-<!-- version: 0.1.0 -->
 <!-- guid: c4a4ce10-0000-4000-8000-000000000001 -->
 
 # Changelog
@@ -894,7 +864,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 def render_todo(opts: Options) -> str:
     return f"""<!-- file: TODO.md -->
-<!-- version: 0.1.0 -->
 <!-- guid: 1010d010-0000-4000-8000-000000000001 -->
 
 # {opts.name} — TODO
@@ -919,7 +888,6 @@ _(empty)_
 
 def render_claudemd(opts: Options) -> str:
     return f"""<!-- file: CLAUDE.md -->
-<!-- version: 0.1.0 -->
 <!-- guid: c1a4dec0-0000-4000-8000-000000000001 -->
 
 # CLAUDE.md
@@ -947,7 +915,6 @@ All detailed agent instructions live in `.github/`. This file is a pointer.
 
 def render_workflow_config(opts: Options) -> str:
     return """# file: .github/workflow-config.yaml
-# version: 1.0.0
 # guid: c0fc0f1f-0000-4000-8000-000000000001
 #
 # Per-repo knobs for the reusable workflows in jdfalk/ghcommon. Toggle features
@@ -971,7 +938,6 @@ def render_reusable_ci(opts: Options) -> str:
     # rewrites this to a pinned SHA on the next CI run.
     ref = opts.reusable_workflows_ref or "main"
     return f"""# file: .github/workflows/ci.yml
-# version: 1.0.0
 # guid: c0c4ce11-0000-4000-8000-000000000001
 #
 # Thin caller of jdfalk/ghcommon/.github/workflows/reusable-ci.yml.
@@ -1011,7 +977,6 @@ jobs:
 def render_reusable_security(opts: Options) -> str:
     ref = opts.reusable_workflows_ref or "main"
     return f"""# file: .github/workflows/security.yml
-# version: 1.0.0
 # guid: c0c4ce12-0000-4000-8000-000000000001
 
 name: Security
@@ -1100,7 +1065,6 @@ RUN python3 -m pip install --no-cache-dir --upgrade pip \\
 """
 
     dockerfile = f"""# file: Dockerfile
-# version: 1.0.0
 # guid: f0c1ker0-0000-4000-8000-000000000001
 #
 # Extends a GitHub Actions-style Ubuntu base with the project's runtime
@@ -1159,7 +1123,6 @@ WORKDIR /workspace
 
 
 DOCKERIGNORE = """# file: .dockerignore
-# version: 1.0.0
 # guid: f0c1ker0-0000-4000-8000-000000000002
 
 .git
@@ -1174,7 +1137,6 @@ node_modules
 
 def render_docker_build_workflow(opts: Options) -> str:
     return """# file: .github/workflows/build-image.yml
-# version: 1.0.0
 # guid: f0c1ker0-0000-4000-8000-000000000003
 #
 # Build and publish a multi-arch container image to GHCR.

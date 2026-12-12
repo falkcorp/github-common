@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: .github/workflows/scripts/generate_security_summary.py
-# version: 1.0.0
 # guid: e1f2a3b4-c5d6-47e8-9f10-1a2b3c4d5e6f
 
 """Generate security scan summary for GitHub Actions."""

@@ -1,6 +1,5 @@
 #!/bin/bash
 # file: .github/workflows/scripts/generate-changelog.sh
-# version: 1.0.1
 # guid: 1d2e3f4a-5b6c-7d8e-9f0a-1b2c3d4e5f6a
 
 set -euo pipefail

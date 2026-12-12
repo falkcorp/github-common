@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: .github/workflows/scripts/generate_release_summary.py
-# version: 1.1.0
 # guid: 9346b0d8-53f0-4a7e-95ff-bae25b782f6d
 
 """Generate GitHub Actions release summary from environment variables."""

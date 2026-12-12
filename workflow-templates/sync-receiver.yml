@@ -1,5 +1,4 @@
 # file: .github/workflows/sync-receiver.yml
-# version: 1.0.0
 # guid: f7g8h9i0-j1k2-l3m4-n5o6-p7q8r9s0t1u2
 
 name: Sync Receiver

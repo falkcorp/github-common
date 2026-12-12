@@ -1,7 +1,5 @@
 <!-- file: docs/refactors/workflows/v2/phases/phase-3-documentation-automation.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: d3e4f5a6-b7c8-9d0e-1f2a-3b4c5d6e7f8a -->
-<!-- last-edited: 2026-01-19 -->
 
 # Phase 3: Documentation Automation
 
@@ -64,7 +62,6 @@ Create file: `.github/workflows/scripts/docs_workflow.py`
 ````python
 #!/usr/bin/env python3
 # file: .github/workflows/scripts/docs_workflow.py
-# version: 1.0.0
 # guid: e4f5a6b7-c8d9-0e1f-2a3b-4c5d6e7f8a9b
 
 """Documentation generation workflow helper.
@@ -946,7 +943,6 @@ Create file: `tests/workflow_scripts/test_docs_workflow.py`
 ```python
 #!/usr/bin/env python3
 # file: tests/workflow_scripts/test_docs_workflow.py
-# version: 1.0.0
 # guid: f5a6b7c8-d9e0-1f2a-3b4c-5d6e7f8a9b0c
 
 """Unit tests for docs_workflow module."""
@@ -981,7 +977,6 @@ def test_extract_module_info_basic(tmp_path):
     module_content = dedent('''
         #!/usr/bin/env python3
         # file: test_module.py
-        # version: 1.2.3
         # guid: test-guid
 
         """Test module docstring.
@@ -1328,7 +1323,6 @@ Create file: `.github/workflows/reusable-docs.yml`
 
 ```yaml
 # file: .github/workflows/reusable-docs.yml
-# version: 1.0.0
 # guid: a6b7c8d9-e0f1-2a3b-4c5d-6e7f8a9b0c1d
 
 name: Reusable Documentation Generation
@@ -1504,7 +1498,6 @@ Create file: `.github/workflows/docs.yml`
 
 ```yaml
 # file: .github/workflows/docs.yml
-# version: 1.0.0
 # guid: b7c8d9e0-f1a2-3b4c-5d6e-7f8a9b0c1d2e
 
 name: Documentation
@@ -1619,7 +1612,6 @@ Create file: `docs-site/_config.yml`
 
 ```yaml
 # file: docs-site/_config.yml
-# version: 1.0.0
 # guid: c8d9e0f1-a2b3-4c5d-6e7f-8a9b0c1d2e3f
 
 # GitHub Pages Jekyll configuration
@@ -1698,9 +1690,7 @@ Create file: `docs-site/_layouts/default.html`
 
 ```html
 <!-- file: docs-site/_layouts/default.html -->
-<!-- version: 1.0.0 -->
 <!-- guid: d9e0f1a2-b3c4-5d6e-7f8a-9b0c1d2e3f4a -->
-<!-- last-edited: 2026-01-19 -->
 
 <!DOCTYPE html>
 <html lang="en">
@@ -1803,7 +1793,6 @@ Create file: `docs-site/assets/css/style.css`
 
 ```css
 /* file: docs-site/assets/css/style.css */
-/* version: 1.0.0 */
 /* guid: e0f1a2b3-c4d5-6e7f-8a9b-0c1d2e3f4a5b */
 
 /* Global styles */

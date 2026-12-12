@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: .github/workflows/scripts/check_protobuf_artifacts.py
-# version: 1.0.0
 # guid: 5e4d3c2b-1a09-48f7-8e6d-5c4b3a2d1f0e
 
 """Check generated protobuf artifacts and emit workflow outputs."""

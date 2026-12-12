@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-15/t15-part3.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t15-performance-monitoring-part3-c4d5e6f7-g8h9 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 15 Part 3: Prometheus Configuration and Alerting
 
@@ -11,7 +9,6 @@
 
 ```yaml
 # file: configs/prometheus.yml
-# version: 1.0.0
 # guid: prometheus-configuration
 
 global:
@@ -143,7 +140,6 @@ remote_read:
 
 ```yaml
 # file: configs/alerts/application.yml
-# version: 1.0.0
 # guid: application-alerts
 
 groups:
@@ -243,7 +239,6 @@ groups:
 
 ```yaml
 # file: configs/alerts/system.yml
-# version: 1.0.0
 # guid: system-alerts
 
 groups:
@@ -369,7 +364,6 @@ groups:
 
 ```yaml
 # file: configs/alerts/slo.yml
-# version: 1.0.0
 # guid: slo-alerts
 
 groups:
@@ -449,7 +443,6 @@ groups:
 
 ```yaml
 # file: configs/alertmanager.yml
-# version: 1.0.0
 # guid: alertmanager-configuration
 
 global:
@@ -579,9 +572,7 @@ receivers:
 
 ```go-template
 <!-- file: configs/alertmanager-templates/slack.tmpl -->
-<!-- version: 1.0.0 -->
 <!-- guid: alertmanager-slack-template -->
-<!-- last-edited: 2026-01-19 -->
 
 {{ define "slack.default.title" }}
 [{{ .Status | toUpper }}{{ if eq .Status "firing" }}:{{ .Alerts.Firing | len }}{{ end }}] {{ .GroupLabels.alertname }}

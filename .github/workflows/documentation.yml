@@ -1,5 +1,4 @@
 # file: .github/workflows/documentation.yml
-# version: 1.1.2
 # guid: docs-automation-workflow-2025
 
 name: Documentation

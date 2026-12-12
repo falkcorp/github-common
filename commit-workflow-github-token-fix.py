@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: commit-workflow-github-token-fix.py
-# version: 1.0.0
 # guid: f7e8d9c0-b1a2-3c4d-5e6f-7a8b9c0d1e2f
 
 """Script to commit the GITHUB_TOKEN workflow fix across repositories.

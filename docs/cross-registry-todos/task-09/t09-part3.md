@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-09/t09-part3.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t09-ci-migration-part3-c3d4e5f6-g7h8 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 09 Part 3: Phase 2 Repository Migration
 
@@ -73,7 +71,6 @@ ubuntu-autoinstall-agent needs more configuration than ghcommon due to Rust-spec
 # Create comprehensive config
 cat > .github/repository-config.yml << 'EOF'
 # file: .github/repository-config.yml
-# version: 1.0.0
 # guid: ubuntu-autoinstall-agent-config
 
 # Repository Configuration for ubuntu-autoinstall-agent
@@ -201,7 +198,6 @@ cp .github/workflows/ci.yml .github/workflows/ci.yml.backup
 # Create new workflow that calls reusable workflow
 cat > .github/workflows/ci.yml << 'EOF'
 # file: .github/workflows/ci.yml
-# version: 2.0.0
 # guid: ubuntu-autoinstall-agent-ci
 
 name: CI

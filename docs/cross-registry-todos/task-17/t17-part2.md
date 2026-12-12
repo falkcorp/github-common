@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-17/t17-part2.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t17-observability-logging-part2-m7n8o9p0-q1r2 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 17 Part 2: JavaScript/TypeScript Structured Logging
 
@@ -11,7 +9,6 @@
 
 ```typescript
 // file: src/logging/winston-config.ts
-// version: 1.0.0
 // guid: typescript-winston-config
 
 import winston from 'winston';
@@ -100,7 +97,6 @@ export function createChildLogger(
 
 ```typescript
 // file: src/middleware/logging.ts
-// version: 1.0.0
 // guid: typescript-express-logging-middleware
 
 import { Request, Response, NextFunction } from 'express';
@@ -233,7 +229,6 @@ export function errorLoggingMiddleware(logger: winston.Logger) {
 
 ```typescript
 // file: src/logging/pino-config.ts
-// version: 1.0.0
 // guid: typescript-pino-config
 
 import pino from 'pino';
@@ -370,7 +365,6 @@ function sanitizeHeaders(headers: any): any {
 
 ```go
 // file: logging/zap.go
-// version: 1.0.0
 // guid: go-zap-logging-config
 
 package logging
@@ -513,7 +507,6 @@ func DatabaseFields(
 
 ```go
 // file: middleware/logging.go
-// version: 1.0.0
 // guid: go-gin-logging-middleware
 
 package middleware
@@ -628,7 +621,6 @@ func GetLogger(c *gin.Context) *zap.Logger {
 
 ```typescript
 // file: src/logging/sanitization.ts
-// version: 1.0.0
 // guid: typescript-log-sanitization
 
 /**

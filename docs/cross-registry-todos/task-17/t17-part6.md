@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-17/t17-part6.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t17-observability-logging-part6-k1l2m3n4-o5p6 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 17 Part 6: Logging Best Practices and Retention Policies
 
@@ -101,7 +99,6 @@
 
 ```rust
 // file: src/logging/sanitization.rs
-// version: 1.0.0
 // guid: rust-sensitive-data-protection
 
 use regex::Regex;
@@ -200,7 +197,6 @@ pub fn sanitize_fields(fields: &mut Value) {
 
 ```python
 # file: logging/cardinality.py
-# version: 1.0.0
 # guid: python-cardinality-management
 
 import hashlib
@@ -282,7 +278,6 @@ class CardinalityManager:
 
 ```typescript
 // file: src/logging/sampling.ts
-// version: 1.0.0
 // guid: typescript-log-sampling
 
 import winston from 'winston';
@@ -406,7 +401,6 @@ for (let i = 0; i < 1000; i++) {
 
 ```yaml
 # file: config/retention-policy.yaml
-# version: 1.0.0
 # guid: log-retention-policy
 
 # Log Retention Policy
@@ -543,7 +537,6 @@ retention_policies:
 
 ```go
 // file: logging/async.go
-// version: 1.0.0
 // guid: go-async-logging
 
 package logging

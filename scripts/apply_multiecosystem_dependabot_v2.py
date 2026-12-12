@@ -130,7 +130,6 @@ def build_dependabot_config(ecosystems: list[str]) -> str:
     ecosystem_entries = build_ecosystem_entries(ecosystems)
 
     return f"""# Dependabot Configuration
-# version: 1.0.0
 # guid: a1b2c3d4-e5f6-7890-abcd-ef1234567890
 
 version: 2

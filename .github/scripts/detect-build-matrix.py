@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 # file: .github/scripts/detect-build-matrix.py
-# version: 1.1.1
 # guid: a1b2c3d4-e5f6-7890-1234-56789abcdef0
-# last-edited: 2026-10-05
 
 """Detect build matrix requirements for the repository.
 

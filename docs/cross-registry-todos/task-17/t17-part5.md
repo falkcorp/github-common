@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-17/t17-part5.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t17-observability-logging-part5-e5f6g7h8-i9j0 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 17 Part 5: Log-Based Alerting and Anomaly Detection
 
@@ -11,7 +9,6 @@
 
 ```yaml
 # file: config/loki/rules.yaml
-# version: 1.0.0
 # guid: loki-alerting-rules
 
 groups:
@@ -193,7 +190,6 @@ groups:
 
 ```yaml
 # file: config/alertmanager/alertmanager.yml
-# version: 1.0.0
 # guid: alertmanager-configuration
 
 global:
@@ -354,7 +350,6 @@ receivers:
 
 ```python
 # file: scripts/anomaly_detection.py
-# version: 1.0.0
 # guid: python-anomaly-detection
 
 import numpy as np
@@ -567,7 +562,6 @@ if __name__ == '__main__':
 
 ````yaml
 # file: docs/alerting-strategy.md
-# version: 1.0.0
 # guid: alerting-strategy-doc
 
 # Alert Throttling and Deduplication Strategy
@@ -664,7 +658,6 @@ class AlertDeduplicator:
 
 ```yaml
 # file: config/alertmanager/silences.yml
-# version: 1.0.0
 # guid: alertmanager-silences
 
 # Silence alerts during maintenance

@@ -1,7 +1,5 @@
 <!-- file: ACTION_ARCHITECTURE_DESIGN.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: 3c4d5e6f-7a8b-9c0d-1e2f-3a4b5c6d7e8f -->
-<!-- last-edited: 2026-01-19 -->
 
 # GitHub Actions Architecture Design
 
@@ -67,7 +65,6 @@ action-name/
 
 ```yaml
 # file: action.yml
-# version: 1.0.0
 # guid: <unique-uuid>
 
 name: 'Action Display Name'
@@ -116,7 +113,6 @@ lines)
 
 ```yaml
 # file: action.yml
-# version: 1.0.0
 # guid: 4d5e6f7a-8b9c-0d1e-2f3a-4b5c6d7e8f9a
 
 name: 'Load Repository Config'

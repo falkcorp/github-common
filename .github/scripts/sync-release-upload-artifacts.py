@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 # file: .github/scripts/sync-release-upload-artifacts.py
-# version: 1.0.1
 # guid: c4d5e6f7-a8b9-c0d1-e2f3-a4b5c6d7e8f9
-# last-edited: 2026-10-05
 
 """Upload release artifacts to GitHub release."""
 

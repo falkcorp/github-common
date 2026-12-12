@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-16/t16-part6.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t16-deployment-automation-part6-c6d7e8f9-g0h1 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 16 Part 6: Deployment Best Practices and Completion Checklist
 
@@ -262,7 +260,6 @@ kubectl argo rollouts status ubuntu-autoinstall-agent \
 
 ```yaml
 # file: k8s/backup/velero-schedule.yaml
-# version: 1.0.0
 # guid: velero-backup-schedule
 
 apiVersion: velero.io/v1
@@ -424,7 +421,6 @@ spec:
 
 ```yaml
 # file: k8s/multi-region/federation.yaml
-# version: 1.0.0
 # guid: multi-region-federation
 
 apiVersion: types.kubefed.io/v1beta1

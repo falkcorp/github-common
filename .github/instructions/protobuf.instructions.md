@@ -1,7 +1,5 @@
 <!-- file: .github/instructions/protobuf.instructions.md -->
-<!-- version: 3.0.1 -->
 <!-- guid: 7d6c5b4a-3c2d-1e0f-9a8b-7c6d5e4f3a2b -->
-<!-- last-edited: 2026-01-19 -->
 <!-- DO NOT EDIT: This file is managed centrally in ghcommon repository -->
 <!-- To update: Create an issue/PR in jdfalk/ghcommon -->
 
@@ -36,7 +34,6 @@ All protobuf files must begin with a standard header as described in the
 
 ```protobuf
 // file: path/to/file.proto
-// version: 1.0.0
 // guid: 123e4567-e89b-12d3-a456-426614174000
 
 edition = "2023";
@@ -399,7 +396,6 @@ int32 age = 2 [(validate.rules).int32.gte = 0];
 
 ```protobuf
 // file: pkg/auth/proto/messages/user_info.proto
-// version: 1.0.0
 // guid: 123e4567-e89b-12d3-a456-426614174000
 
 edition = "2023";

@@ -1,7 +1,5 @@
 <!-- file: README.md -->
-<!-- version: 2.0.0 -->
 <!-- guid: 1eaf4c01-aed3-438a-8df9-6904adba092c -->
-<!-- last-edited: 2026-06-09 -->
 
 # GitHub Common Workflows
 

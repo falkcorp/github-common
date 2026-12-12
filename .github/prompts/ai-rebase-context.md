@@ -1,7 +1,5 @@
 <!-- file: .github/prompts/ai-rebase-context.md -->
-<!-- version: 1.0.1 -->
 <!-- guid: 5f8e7d6c-9b8a-7c6d-5e4f-3a2b1c0d9e8f -->
-<!-- last-edited: 2026-01-19 -->
 
 # Repository Context for AI Rebase
 
@@ -18,9 +16,8 @@ common utilities for managing multiple repositories in the organization. It focu
 ## Coding Standards
 
 - Follow conventional commit message format: `type(scope): description`
-- Use proper file headers with path, version, and GUID
+- Use proper file headers with path and GUID only (no version or last-edited)
 - Maintain documentation with every code change
-- Use semantic versioning for all files
 - Follow the centralized coding instructions system in `.github/instructions/`
 
 ## Key Files to Reference
@@ -48,7 +45,7 @@ Contains reusable GitHub Actions workflows that can be used by other repositorie
 When resolving conflicts in file headers, always:
 
 - Keep the correct file path relative to repository root
-- Take the base branch's `version:`/`last-edited:` lines; do NOT increment (headers are bumped only at release)
+- Drop any `version:`/`last-edited:` line either side still has (headers carry only `file:` and `guid:`)
 - Preserve the GUID (never change it)
 - Use the correct comment format for the file type
 

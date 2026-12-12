@@ -1,6 +1,5 @@
 #!/bin/bash
 # file: .github/workflows/scripts/release-strategy.sh
-# version: 1.1.1
 # guid: 9b0c1d2e-3f4a-5b6c-7d8e-9f0a1b2c3d4e
 
 set -euo pipefail

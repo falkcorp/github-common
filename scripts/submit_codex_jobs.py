@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # file: scripts/submit_codex_jobs.py
-# version: 1.0.0
 # guid: 9c1d77e9-84a6-4b9b-9e02-d8f6c5bfa519
 """Submit codex jobs described in a JSON file.
 

@@ -1,5 +1,4 @@
 // file: .github/test-files/test.rs
-// version: 1.0.0
 // guid: e0f1a2b3-c4d5-6e7f-8a9b-0c1d2e3f4a5b
 
 //! Test Rust File

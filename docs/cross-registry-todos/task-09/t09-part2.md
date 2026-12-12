@@ -1,7 +1,5 @@
 <!-- file: docs/cross-registry-todos/task-09/t09-part2.md -->
-<!-- version: 1.0.0 -->
 <!-- guid: t09-ci-migration-testing-part2-i4j5k6l7-m8n9 -->
-<!-- last-edited: 2026-01-19 -->
 
 # Task 09 Part 2: Phase 1 - ghcommon Repository Migration
 
@@ -101,7 +99,6 @@ jobs:
 
 cat > .github/workflows/reusable-ci-consolidated.yml << 'EOF'
 # file: .github/workflows/reusable-ci-consolidated.yml
-# version: 1.0.0
 # guid: consolidated-ci-workflow-a1b2c3d4-e5f6
 
 name: Consolidated CI Workflow
@@ -149,7 +146,6 @@ echo "✅ Consolidated workflow created"
 
 ```yaml
 # file: .github/repository-config.yml
-# version: 1.0.0
 # guid: ghcommon-repo-config
 
 ci:
@@ -201,7 +197,6 @@ ci:
 ```bash
 #!/bin/bash
 # file: scripts/create-ghcommon-config.sh
-# version: 1.0.0
 # guid: create-ghcommon-config-script
 
 echo "=== Creating ghcommon Repository Config ==="
@@ -240,7 +235,6 @@ echo "✅ Configuration created successfully"
 
 ```yaml
 # file: .github/workflows/test-consolidated-ci.yml
-# version: 1.0.0
 # guid: test-consolidated-ci-ghcommon
 
 name: Test Consolidated CI
@@ -292,7 +286,6 @@ jobs:
 ```bash
 #!/bin/bash
 # file: scripts/test-ghcommon-migration.sh
-# version: 1.0.0
 # guid: test-ghcommon-migration-script
 
 set -e
@@ -382,7 +375,6 @@ fi
 ```bash
 #!/bin/bash
 # file: scripts/compare-old-new-workflow.sh
-# version: 1.0.0
 # guid: compare-old-new-workflow-script
 
 echo "=== Comparing Old vs New Workflow ==="
@@ -485,7 +477,6 @@ fi
 
 ```yaml
 # file: .github/workflows/ci-parallel.yml
-# version: 1.0.0
 # guid: ci-parallel-ghcommon
 
 name: CI (Parallel Testing)
@@ -548,7 +539,6 @@ jobs:
 ```python
 #!/usr/bin/env python3
 # file: scripts/monitor-parallel-execution.py
-# version: 1.0.0
 # guid: monitor-parallel-execution-script
 
 """
@@ -657,7 +647,6 @@ if __name__ == "__main__":
 
 ```yaml
 # file: .github/workflows/ci.yml
-# version: 2.0.0
 # guid: ghcommon-ci-workflow-v2
 
 name: CI
@@ -707,7 +696,6 @@ jobs:
 ```bash
 #!/bin/bash
 # file: scripts/verify-switchover.sh
-# version: 1.0.0
 # guid: verify-switchover-script
 
 echo "=== Verifying Switchover ==="
@@ -750,7 +738,6 @@ fi
 ```bash
 #!/bin/bash
 # file: scripts/cleanup-old-workflow.sh
-# version: 1.0.0
 # guid: cleanup-old-workflow-script
 
 echo "=== Cleaning Up Old Workflow ==="
