@@ -97,6 +97,17 @@ on:
         required: false
         type: boolean
         default: false
+      version-scheme:
+        description: >-
+          How a prerelease is numbered. 'rc' (default): vX.Y.Z-rc.N, plus a draft
+          full release for vX.Y.Z. 'plain': every release gets the next plain
+          version vX.Y.Z (patch bump, or minor/major per release-type) and keeps
+          the prerelease flag the caller asked for; no -rc tags and no draft full
+          release. For repos that promote a published build to stable instead of
+          rebuilding it.
+        required: false
+        type: string
+        default: 'rc'
       previous-version:
         description: 'Override the auto-detected previous version for changelog generation. Use when maintaining parallel release lines (e.g. 1.x, 2.x) or when auto-detection picks the wrong base. Format: vX.Y.Z'
         required: false
@@ -203,6 +214,7 @@ jobs:
       release-branch-strategy: ${{ steps.release-strategy.outputs.strategy }}
       auto-prerelease: ${{ steps.release-strategy.outputs.auto-prerelease }}
       auto-draft: ${{ steps.release-strategy.outputs.auto-draft }}
+      version-scheme: ${{ inputs.version-scheme || 'rc' }}
 
     steps:
       - name: Checkout repository
@@ -337,8 +349,14 @@ jobs:
         env:
           RELEASE_TYPE: ${{ inputs.release-type || 'auto' }}
           STABLE_RELEASE: ${{ inputs.stable }}
+          VERSION_SCHEME: ${{ inputs.version-scheme || 'rc' }}
         run: |
           set -euo pipefail
+
+          case "$VERSION_SCHEME" in
+            rc|plain) ;;
+            *) echo "::error::version-scheme must be 'rc' or 'plain', got '$VERSION_SCHEME'"; exit 1 ;;
+          esac
 
           # Find latest full (non-prerelease) release tag
           LATEST_FULL=$(git tag -l 'v*.*.*' --sort=-v:refname | grep -E '^v[0-9]+\.[0-9]+\.[0-9]+$' | head -1 || true)
@@ -378,6 +396,12 @@ jobs:
             # Stable release: use the full version directly
             VERSION_TAG="$NEXT_VERSION"
             echo "Creating stable release: $VERSION_TAG"
+          elif [ "$VERSION_SCHEME" = "plain" ]; then
+            # Plain scheme: every build is the next plain version; whether it
+            # is a prerelease is the release flag alone. The next run bumps
+            # from this tag, since "latest full release" above reads tags.
+            VERSION_TAG="$NEXT_VERSION"
+            echo "Creating plain-version release: $VERSION_TAG"
           else
             # RC release: find the next rc number
             # Same EPIPE-under-pipefail hazard as the changelog guard below:
@@ -798,7 +822,9 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Create or update draft full release
-        if: needs.detect-languages.outputs.auto-prerelease == 'true' && github.event_name != 'pull_request'
+        # The plain scheme has no RC to stand a draft full release beside: the
+        # release just created already carries the full version.
+        if: needs.detect-languages.outputs.auto-prerelease == 'true' && needs.detect-languages.outputs.version-scheme != 'plain' && github.event_name != 'pull_request'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           FULL_VERSION: ${{ needs.detect-languages.outputs.full-version }}
