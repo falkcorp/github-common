@@ -450,6 +450,8 @@ jobs:
       always() &&
       needs.detect-languages.outputs.has-go == 'true' &&
       (inputs.build-target == 'all' || inputs.build-target == 'go')
+    outputs:
+      superseded: ${{ steps.tag-check.outputs.superseded }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -530,7 +532,46 @@ jobs:
             echo "No stable tag found; leaving GORELEASER_PREVIOUS_TAG unset."
           fi
 
+      # GitHub refuses a tag on a commit whose workflow files differ from the
+      # default branch's, unless the token has the `workflows` permission. That
+      # happens when a workflow change lands while this run waits or builds.
+      # Try the tag now in that case, before the build. If it is refused, end
+      # without a release: the push that changed the workflows has its own run.
+      - name: Check that the release tag can still be pushed
+        id: tag-check
+        if: github.event_name == 'push' && github.ref_type == 'branch'
+        env:
+          TAG: ${{ needs.detect-languages.outputs.release-tag }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          PUSH_TOKEN: ${{ steps.app-token.outputs.token || secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          git fetch --quiet --no-tags origin "+refs/heads/${DEFAULT_BRANCH}:refs/remotes/origin/${DEFAULT_BRANCH}"
+          if [ -z "$TAG" ] || git diff --quiet HEAD "origin/${DEFAULT_BRANCH}" -- .github/workflows; then
+            exit 0
+          fi
+          if git rev-parse -q --verify "refs/tags/${TAG}" >/dev/null; then
+            exit 0
+          fi
+          echo "Workflow files on ${DEFAULT_BRANCH} changed since ${GITHUB_SHA}; trying ${TAG} before the build."
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git tag -a "$TAG" -m "Release $TAG"
+          if out="$(git push "https://x-access-token:${PUSH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "refs/tags/${TAG}" 2>&1)"; then
+            echo "Pushed ${TAG}."
+            exit 0
+          fi
+          printf '%s\n' "$out"
+          git tag -d "$TAG"
+          case "$out" in
+            *"without \`workflows\` permission"*) ;;
+            *) exit 1 ;;
+          esac
+          echo "superseded=true" >> "$GITHUB_OUTPUT"
+          echo "::notice title=No release from this commit::GitHub refused ${TAG} because ${DEFAULT_BRANCH}'s workflow files changed since this commit. The release run of the newer commit covers it."
+
       - name: Build Go
+        if: steps.tag-check.outputs.superseded != 'true'
         uses: falkcorp/gha-release-go@cf4aea678c05f80410cd468683f38bd782f7915e # v1.0.3 -- creates the tag; does NOT export GORELEASER_CURRENT_TAG (set above)
         with:
           protobuf-artifacts: ${{ needs.detect-languages.outputs.protobuf-needed }}
@@ -635,6 +676,7 @@ jobs:
     if: |
       always() &&
       !failure() &&
+      needs.build-go.outputs.superseded != 'true' &&
       (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
     outputs:
       version: ${{ steps.version.outputs.version }}
