@@ -113,6 +113,15 @@ on:
         required: false
         type: boolean
         default: false
+      go-cache:
+        description: >-
+          Let setup-go restore and save the Go build and module caches in Go CI.
+          Set false in a repository that manages its own Go caches: setup-go
+          saves a full copy (about 1 GB in a large repository) for each go.sum
+          and ref, which counts against the 10 GB cache limit. Default true.
+        required: false
+        type: boolean
+        default: true
       force-all:
         description: >-
           Run every CI job whose language the repository contains, instead of only
@@ -702,7 +711,7 @@ jobs:
         uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version: ${{ matrix.go-version }}
-          cache: true
+          cache: ${{ inputs.go-cache }}
 
       - name: Install system packages
         if: inputs.system-packages != ''
