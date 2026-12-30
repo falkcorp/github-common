@@ -80,7 +80,10 @@ permissions:
   contents: read
 
 concurrency:
-  group: ci-minimal-${{ github.workflow }}-${{ github.ref }}
+  # A push groups by commit: a group holds one waiting run, so with github.ref
+  # quick pushes to one branch cancelled each other's jobs here and the calling
+  # run ended as cancelled.
+  group: ci-minimal-${{ github.workflow }}-${{ github.event_name == 'push' && github.sha || github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
